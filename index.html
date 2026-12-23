@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bills Replay Vault — Free Full-Game Replays</title>
+  <meta name="description" content="Every free, official full-game Buffalo Bills replay, filterable by season, opponent and player.">
+  <meta name="theme-color" content="#0a0f24">
+  <link rel="icon" href="assets/bills-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="sparkles" aria-hidden="true"></canvas>
+  <div class="spotlight" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true"><span class="orb red"></span><span class="orb blue"></span></div>
+
+  <header class="hero">
+    <img class="logo" src="assets/bills-logo.png" alt="Buffalo Bills logo" width="96" height="96">
+    <div>
+      <p class="eyebrow">Unofficial fan index · official sources only</p>
+      <h1>Bills Replay Vault</h1>
+      <p class="sub">Every free, full-length Buffalo Bills game the NFL has posted — from the Kelly era to Josh Allen.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats" id="stats" aria-label="Summary"></section>
+
+    <section class="panel filters" aria-label="Filters">
+      <label class="field search">
+        <span>Search</span>
+        <input id="q" type="search" placeholder="Team, player, game name…" autocomplete="off">
+      </label>
+      <div class="row">
+        <label class="field"><span>Season</span><select id="season"><option value="">All seasons</option></select></label>
+        <label class="field"><span>Opponent</span><select id="opp"><option value="">All opponents</option></select></label>
+        <label class="field"><span>Player</span><select id="player"><option value="">All players</option></select></label>
+        <label class="field"><span>Game type</span>
+          <select id="type">
+            <option value="">All games</option>
+            <option value="regular">Regular season</option>
+            <option value="post">Playoffs (incl. Super Bowl)</option>
+            <option value="superbowl">Super Bowl only</option>
+          </select></label>
+        <label class="field"><span>Result</span>
+          <select id="result">
+            <option value="">Wins and losses</option>
+            <option value="W">Wins</option>
+            <option value="L">Losses</option>
+          </select></label>
+        <label class="field"><span>Location</span>
+          <select id="loc">
+            <option value="">Home, away and neutral</option>
+            <option value="home">Home</option>
+            <option value="away">Away</option>
+            <option value="neutral">Neutral site</option>
+          </select></label>
+        <label class="field"><span>Sort</span>
+          <select id="sort">
+            <option value="asc">Oldest first</option>
+            <option value="desc">Newest first</option>
+          </select></label>
+        <button id="clear" class="btn-clear" type="button">Clear filters</button>
+      </div>
+    </section>
+
+    <p class="count" id="count" aria-live="polite"></p>
+    <section class="grid" id="grid"></section>
+
+    <section class="panel note">
+      <h2>About these replays</h2>
+      <p>Only full games posted by the NFL itself (<a href="https://www.youtube.com/@NFL" target="_blank" rel="noopener">youtube.com/@NFL</a>) are listed — no fan re-uploads. Condensed games aren't included because the NFL keeps those behind NFL+ Premium. Key players are editorial picks (starting QB plus stars and top performers), not an official list.</p>
+      <p class="fine">Unofficial fan page. Not affiliated with, endorsed by, or sponsored by the Buffalo Bills or the NFL. Team names and logos are trademarks of their owners; videos and thumbnails are hosted by YouTube.</p>
+    </section>
+  </main>
+
+  <script src="games.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
