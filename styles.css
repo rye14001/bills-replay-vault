@@ -174,7 +174,6 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 .field { position: relative; }
 .field > span { transition: color 0.2s; }
 .field.is-active > span { color: #ffb3c0; }
-select.native { position: absolute; opacity: 0; pointer-events: none; width: 1px; height: 1px; }
 .dd { position: relative; }
 .dd-btn {
   width: 100%; display: flex; align-items: center; gap: 8px; min-height: 42px; padding: 0 12px;
@@ -199,7 +198,7 @@ select.native { position: absolute; opacity: 0; pointer-events: none; width: 1px
 
 .dd-panel {
   position: absolute; z-index: 40; left: 0; top: calc(100% + 6px); min-width: 100%; width: max-content; max-width: min(340px, 90vw);
-  padding: 6px; border-radius: 12px; background: rgba(12, 15, 32, 0.97); border: 1px solid rgba(255,255,255,0.12);
+  padding: 6px; border-radius: 12px; background: #0c0f20; border: 1px solid rgba(255,255,255,0.12);
   box-shadow: 0 24px 60px rgba(0,0,0,0.6), 0 0 0 1px rgba(0,0,0,0.3), 0 0 40px rgba(0,51,141,0.25);
   transform-origin: top center; animation: ddIn 0.16s cubic-bezier(.2,.8,.2,1);
 }
@@ -210,6 +209,8 @@ select.native { position: absolute; opacity: 0; pointer-events: none; width: 1px
 @keyframes ddIn { from { opacity: 0; transform: translateY(-4px) scale(0.98); } }
 .dd-search { display: flex; align-items: center; gap: 8px; margin: 4px 2px 6px; padding: 0 10px; color: var(--muted);
   border-radius: 8px; background: rgba(255,255,255,0.05); border: 1px solid var(--line); }
+.dd-search:focus-within { border-color: rgba(255,255,255,0.22); background: rgba(255,255,255,0.08); }
+.field .dd-search input, .field .dd-search input:focus { background: none; outline: none; border: 0; box-shadow: none; border-radius: 0; padding: 9px 0; }
 .dd-search input { flex: 1; min-width: 0; font: inherit; font-size: 14px; color: var(--text); background: none; border: 0; outline: none; padding: 9px 0; }
 .dd-list { list-style: none; margin: 0; padding: 0; max-height: 300px; overflow-y: auto; overscroll-behavior: contain;
   scrollbar-width: thin; scrollbar-color: rgba(255,255,255,0.2) transparent; }
@@ -221,14 +222,31 @@ select.native { position: absolute; opacity: 0; pointer-events: none; width: 1px
 .dd-count { font-size: 11px; font-weight: 600; color: var(--muted); padding: 2px 7px; border-radius: 999px;
   background: rgba(255,255,255,0.07); font-variant-numeric: tabular-nums; }
 .dd-opt.hi .dd-count { color: #fff; background: rgba(255,255,255,0.14); }
-.dd-check { flex-shrink: 0; color: #ff6b85; opacity: 0; transform: scale(0.6); transition: opacity 0.15s, transform 0.15s; }
+.dd-check { flex-shrink: 0; display: grid; color: #ff6b85; opacity: 0; transform: scale(0.6); transition: opacity 0.15s, transform 0.15s; }
 .dd-opt[aria-selected="true"] .dd-check { opacity: 1; transform: none; }
+/* multi-select checkboxes */
+.dd-box { flex-shrink: 0; width: 18px; height: 18px; display: grid; place-items: center; border-radius: 5px;
+  border: 1.5px solid rgba(255,255,255,0.3); color: transparent; transition: background 0.15s, border-color 0.15s, color 0.15s; }
+.dd-box svg { width: 12px; height: 12px; transform: scale(0.5); transition: transform 0.15s; }
+.dd-opt[aria-selected="true"] .dd-box { background: linear-gradient(135deg, var(--red), #8a1030); border-color: transparent; color: #fff; }
+.dd-opt[aria-selected="true"] .dd-box svg { transform: none; }
+.dd-all { border-bottom: 1px solid var(--line); border-radius: 8px 8px 0 0; margin-bottom: 4px; }
+.dd-n { flex-shrink: 0; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; background: rgba(255,255,255,0.16); }
+.dd-n:empty { display: none; }
+.dd-foot { display: flex; align-items: center; gap: 8px; margin: 6px 2px 2px; padding-top: 8px; border-top: 1px solid var(--line); }
+.dd-sum { flex: 1; font-size: 12px; color: var(--muted); }
+.dd-foot button { font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; padding: 7px 12px; border-radius: 8px; color: #fff;
+  border: 1px solid rgba(255,255,255,0.16); background: rgba(255,255,255,0.05); transition: background 0.15s; }
+.dd-foot button:hover { background: rgba(255,255,255,0.12); }
+.dd-foot .dd-done { background: #f4f6fb; color: #0a0d18; border-color: transparent; }
+.dd-foot .dd-done:hover { background: #fff; }
 .dd-ico { flex-shrink: 0; width: 22px; height: 22px; display: grid; place-items: center; border-radius: 6px;
   font-size: 11px; font-weight: 800; background: rgba(255,255,255,0.08); color: #c5cce0; }
 .dd-ico.ico-W, .dd-ico.ico-youtube { background: var(--win); color: #06210f; }
 .dd-ico.ico-L { background: var(--loss); color: #2a0a0d; }
 .dd-ico.ico-nflplus { background: #fff; color: #0a1a4a; }
 .dd-ico.ico-post, .dd-ico.ico-superbowl { background: rgba(0,51,141,0.6); color: #fff; }
+.dd-list [hidden], .dd-panel[hidden] { display: none !important; }
 .dd-empty { padding: 12px; text-align: center; color: var(--muted); font-size: 13px; }
 
 /* ---------- badges / NFL+ matchup art ---------- */
@@ -265,7 +283,6 @@ select.native { position: absolute; opacity: 0; pointer-events: none; width: 1px
   .btn-clear { grid-column: 1 / -1; }
   .field input, .field select, .dd-btn, .dd-search input { font-size: 16px; } /* prevents iOS zoom */
   .dd-panel { max-width: calc(100vw - 28px); }
-  .dd-list { max-height: 50vh; }
   .grid { grid-template-columns: 1fr; }
   .spotlight { display: none; }
 }
