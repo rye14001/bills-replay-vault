@@ -22,7 +22,7 @@
     <div>
       <p class="eyebrow">Unofficial fan index · official sources only</p>
       <h1>Bills Replay Vault</h1>
-      <p class="sub">Every free, full-length Buffalo Bills game the NFL has posted — from the Kelly era to Josh Allen.</p>
+      <p class="sub">Every free, full-length Buffalo Bills game the NFL has posted, plus every Bills game since 2009 on NFL+ — from the Kelly era to Josh Allen.</p>
     </div>
   </header>
 
@@ -45,6 +45,12 @@
             <option value="post">Playoffs (incl. Super Bowl)</option>
             <option value="superbowl">Super Bowl only</option>
           </select></label>
+        <label class="field"><span>Availability</span>
+          <select id="avail">
+            <option value="">Free and NFL+</option>
+            <option value="youtube">Free on YouTube</option>
+            <option value="nflplus">NFL+ only</option>
+          </select></label>
         <label class="field"><span>Result</span>
           <select id="result">
             <option value="">Wins and losses</option>
@@ -60,8 +66,8 @@
           </select></label>
         <label class="field"><span>Sort</span>
           <select id="sort">
-            <option value="asc">Oldest first</option>
             <option value="desc">Newest first</option>
+            <option value="asc">Oldest first</option>
           </select></label>
         <button id="clear" class="btn-clear" type="button">Clear filters</button>
       </div>
@@ -69,10 +75,12 @@
 
     <p class="count" id="count" aria-live="polite"></p>
     <section class="grid" id="grid"></section>
+    <button id="more" class="btn-more" type="button" hidden>Show more</button>
 
     <section class="panel note">
       <h2>About these replays</h2>
-      <p>Only full games posted by the NFL itself (<a href="https://www.youtube.com/@NFL" target="_blank" rel="noopener">youtube.com/@NFL</a>) are listed — no fan re-uploads. Condensed games aren't included because the NFL keeps those behind NFL+ Premium. Key players are editorial picks (starting QB plus stars and top performers), not an official list.</p>
+      <p><b>Free</b> cards are full games posted by the NFL itself on YouTube (<a href="https://www.youtube.com/@NFL" target="_blank" rel="noopener">youtube.com/@NFL</a>) — no fan re-uploads. <b>NFL+</b> cards link to the game's page on NFL.com, where the full replay plays for <a href="https://plus.nfl.com" target="_blank" rel="noopener">NFL+ Premium</a> subscribers; NFL+ replays reach back to 2009.</p>
+      <p>Key players for 2009-and-later games come from <a href="https://github.com/nflverse" target="_blank" rel="noopener">nflverse</a> box-score stats (QB, top rusher and receiver, multi-TD and defensive standouts); older games are editorial picks.</p>
       <p class="fine">Unofficial fan page. Not affiliated with, endorsed by, or sponsored by the Buffalo Bills or the NFL. Team names and logos are trademarks of their owners; videos and thumbnails are hosted by YouTube.</p>
     </section>
   </main>

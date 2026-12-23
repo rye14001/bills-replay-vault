@@ -1,17 +1,22 @@
 # Bills Replay Vault
 
-A mobile-friendly dashboard of every free, official full-game Buffalo Bills replay — 23 games from the 1989 AFC Divisional to the 2026 season.
+A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games the NFL posted on YouTube (1989 to 2026), plus every Bills game since 2009 that's available on NFL+ (314 games total).
 
-- Filters: search, season, opponent, key player, game type, result, location, sort (filters are kept in the URL, so filtered views can be shared)
+- Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, sort (filters are kept in the URL, so filtered views can be shared)
 - YouTube thumbnails, score, date, key players and a direct Watch link on every card
 - Dark red / royal blue theme with cursor spotlight and sparkle trail (off on touch devices and for reduced-motion users)
 
 ## Sources
-Only full games posted by the NFL's own YouTube channel ([@NFL](https://www.youtube.com/@NFL)) are listed. No fan uploads.
-Key players are editorial picks, not an official list.
+- **Free:** full games posted on the NFL's own YouTube channel ([@NFL](https://www.youtube.com/@NFL)). No fan uploads.
+- **NFL+:** each card links to the game's NFL.com game center, where the replay plays for NFL+ Premium subscribers.
+- Schedules, scores and key players (2009+) come from [nflverse](https://github.com/nflverse). Pre-2009 key players are editorial picks.
 
-## Adding a game
-Add an entry to `games.js` (YouTube video ID, date, season, opponent, score, location, key players) and its runtime to the `DUR` map in `app.js`.
+## Updating the data
+`games.js` is generated. To add a free replay, add it to `tools/free_games.json`; then rebuild (this also picks up new games each week):
+
+    python tools/build_games.py --check-links
+
+The script downloads nflverse data into `tools/.cache/` and checks every NFL.com link.
 
 ## Run locally
 Open `index.html` in a browser, or serve the folder: `python -m http.server`.
