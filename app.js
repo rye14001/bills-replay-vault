@@ -121,76 +121,95 @@
   $("clear").addEventListener("click", () => { KEYS.forEach(k => (el[k].value = k === "sort" ? "asc" : "")); render(); });
   render();
 
-  // ---- card cursor glow ----
-  el.grid.addEventListener("pointermove", e => {
-    const c = e.target.closest(".card"); if (!c) return;
-    const r = c.getBoundingClientRect();
-    c.style.setProperty("--cx", `${e.clientX - r.left}px`);
-    c.style.setProperty("--cy", `${e.clientY - r.top}px`);
-  });
-
-  // ---- dazzle: page spotlight + sparkle trail ----
+  // ---- dazzle: spotlight, sparkle trail, card glow (one rAF loop, no per-event DOM writes) ----
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(pointer: fine)").matches;
   if (reduce || !fine) return;
 
-  const root = document.documentElement;
+  const spot = document.querySelector(".spotlight");
   const cv = $("sparkles"), ctx = cv.getContext("2d");
-  const COLORS = ["#ffffff", "#c60c30", "#ff4d6d", "#00338d", "#6f9bff", "#ffd6de"];
-  let W, H, dpr, parts = [], last = null, raf = null;
+  const COLORS = ["#ffffff", "#c60c30", "#ff4d6d", "#3d6bff", "#6f9bff", "#ffd6de"];
+  const MAX = 220;
+  let W, H, dpr, parts = [], raf = 0;
+  let mx = -999, my = -999, lx = null, ly = null, moved = false, hoverCard = null, burst = null;
+
+  // Pre-render each glow dot / star once; drawing a sprite is far cheaper than shadowBlur.
+  const SPR = 32;
+  function sprite(color, isStar) {
+    const c = document.createElement("canvas"); c.width = c.height = SPR;
+    const g = c.getContext("2d"), m = SPR / 2;
+    const grd = g.createRadialGradient(m, m, 0, m, m, m);
+    grd.addColorStop(0, "#fff"); grd.addColorStop(0.18, color); grd.addColorStop(1, "rgba(0,0,0,0)");
+    g.fillStyle = grd;
+    if (isStar) {
+      g.beginPath();
+      for (let i = 0; i < 8; i++) { const r = i % 2 ? m * 0.22 : m, a = (i * Math.PI) / 4; g.lineTo(m + Math.cos(a) * r, m + Math.sin(a) * r); }
+      g.closePath(); g.fill();
+    } else g.fillRect(0, 0, SPR, SPR);
+    return c;
+  }
+  const SPRITES = COLORS.flatMap(c => [sprite(c, false), sprite(c, true)]);
 
   function resize() {
-    dpr = Math.min(window.devicePixelRatio || 1, 2);
-    W = cv.width = innerWidth * dpr; H = cv.height = innerHeight * dpr;
-    cv.style.width = innerWidth + "px"; cv.style.height = innerHeight + "px";
+    dpr = Math.min(window.devicePixelRatio || 1, 1.5);
+    W = cv.width = Math.round(innerWidth * dpr); H = cv.height = Math.round(innerHeight * dpr);
   }
   resize(); addEventListener("resize", resize);
 
-  function spawn(x, y, n, burst) {
+  function spawn(x, y, n, big) {
     for (let i = 0; i < n; i++) {
-      const a = Math.random() * Math.PI * 2, s = (burst ? 2.5 : 0.6) + Math.random() * (burst ? 4 : 1.4);
-      parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - (burst ? 0 : 0.4),
-                   life: 1, decay: 0.012 + Math.random() * 0.02, size: 1 + Math.random() * (burst ? 3 : 2.4),
-                   color: COLORS[(Math.random() * COLORS.length) | 0], star: Math.random() < 0.35, rot: Math.random() * Math.PI });
+      const a = Math.random() * Math.PI * 2, s = (big ? 2.5 : 0.5) + Math.random() * (big ? 4 : 1.3);
+      parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - (big ? 0 : 0.3), life: 1,
+                   decay: 0.016 + Math.random() * 0.02, size: (big ? 10 : 7) + Math.random() * (big ? 14 : 10),
+                   img: SPRITES[(Math.random() * SPRITES.length) | 0] });
     }
-    if (parts.length > 500) parts.splice(0, parts.length - 500);
-    if (!raf) raf = requestAnimationFrame(tick);
+    if (parts.length > MAX) parts.splice(0, parts.length - MAX);
   }
 
-  function star(x, y, r, rot) {
-    ctx.beginPath();
-    for (let i = 0; i < 8; i++) {
-      const rr = i % 2 ? r * 0.35 : r, a = rot + (i * Math.PI) / 4;
-      ctx.lineTo(x + Math.cos(a) * rr, y + Math.sin(a) * rr);
+  function frame() {
+    raf = 0;
+    if (moved) {
+      moved = false;
+      spot.style.transform = `translate3d(${mx}px, ${my}px, 0)`;
+      if (lx !== null) {
+        const d = Math.hypot(mx - lx, my - ly);
+        const n = Math.min(Math.ceil(d / 18), 4);
+        for (let k = 1; k <= n; k++) spawn(lx + ((mx - lx) * k) / n, ly + ((my - ly) * k) / n, 1, false);
+      }
+      lx = mx; ly = my;
+      if (hoverCard) {
+        const r = hoverCard.getBoundingClientRect();
+        hoverCard.style.setProperty("--cx", `${mx - r.left}px`);
+        hoverCard.style.setProperty("--cy", `${my - r.top}px`);
+      }
     }
-    ctx.closePath(); ctx.fill();
-  }
+    if (burst) { spawn(burst[0], burst[1], 26, true); burst = null; }
 
-  function tick() {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, W, H);
     ctx.globalCompositeOperation = "lighter";
-    for (let i = parts.length - 1; i >= 0; i--) {
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    let j = 0;
+    for (let i = 0; i < parts.length; i++) {
       const p = parts[i];
-      p.x += p.vx; p.y += p.vy; p.vx *= 0.96; p.vy = p.vy * 0.96 + 0.03; p.life -= p.decay; p.rot += 0.08;
-      if (p.life <= 0) { parts.splice(i, 1); continue; }
+      p.x += p.vx; p.y += p.vy; p.vx *= 0.95; p.vy = p.vy * 0.95 + 0.03; p.life -= p.decay;
+      if (p.life <= 0) continue;
+      parts[j++] = p;
+      const s = p.size * (0.5 + p.life * 0.5);
       ctx.globalAlpha = p.life;
-      ctx.fillStyle = p.color;
-      ctx.shadowColor = p.color; ctx.shadowBlur = 12 * dpr;
-      const r = p.size * dpr * (0.6 + p.life * 0.6);
-      if (p.star) star(p.x * dpr, p.y * dpr, r * 2.2, p.rot);
-      else { ctx.beginPath(); ctx.arc(p.x * dpr, p.y * dpr, r, 0, Math.PI * 2); ctx.fill(); }
+      ctx.drawImage(p.img, p.x - s / 2, p.y - s / 2, s, s);
     }
-    ctx.globalAlpha = 1; ctx.shadowBlur = 0;
-    raf = parts.length ? requestAnimationFrame(tick) : null;
-    if (!raf) ctx.clearRect(0, 0, W, H);
+    parts.length = j;
+    ctx.globalAlpha = 1;
+    if (parts.length) raf = requestAnimationFrame(frame);
   }
+  const kick = () => { if (!raf) raf = requestAnimationFrame(frame); };
 
   addEventListener("pointermove", e => {
-    root.style.setProperty("--mx", e.clientX + "px");
-    root.style.setProperty("--my", e.clientY + "px");
-    const d = last ? Math.hypot(e.clientX - last.x, e.clientY - last.y) : 0;
-    last = { x: e.clientX, y: e.clientY };
-    spawn(e.clientX, e.clientY, Math.min(1 + (d / 14) | 0, 5), false);
+    mx = e.clientX; my = e.clientY; moved = true;
+    hoverCard = e.target.closest ? e.target.closest(".card") : null;
+    kick();
   }, { passive: true });
-  addEventListener("pointerdown", e => spawn(e.clientX, e.clientY, 28, true), { passive: true });
+  addEventListener("pointerdown", e => { burst = [e.clientX, e.clientY]; kick(); }, { passive: true });
+  document.addEventListener("pointerleave", () => { lx = null; });
 })();
