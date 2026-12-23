@@ -19,18 +19,118 @@
 
   // ---- populate dropdowns ----
   const uniq = arr => [...new Set(arr)];
-  const fill = (sel, values) => values.forEach(v => sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}">${esc(v)}</option>`));
-  fill(el.season, uniq(GAMES.map(g => g.season)).sort((a, b) => b - a));
-  fill(el.opp, uniq(GAMES.map(g => g.fr)).sort());
-  const pc = {};   // players ordered by number of replays, then name
-  GAMES.forEach(g => g.players.forEach(p => (pc[p] = (pc[p] || 0) + 1)));
-  Object.keys(pc).sort((a, b) => pc[b] - pc[a] || a.localeCompare(b))
-    .forEach(p => el.player.insertAdjacentHTML("beforeend", `<option value="${esc(p)}">${esc(p)} (${pc[p]})</option>`));
+  const countBy = fn => GAMES.reduce((m, g) => { [].concat(fn(g)).forEach(k => (m[k] = (m[k] || 0) + 1)); return m; }, {});
+  const fill = (sel, counts, order) => order.forEach(v =>
+    sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}" data-count="${counts[v]}">${esc(v)}</option>`));
+  const sc = countBy(g => g.season), oc = countBy(g => g.fr), pc = countBy(g => g.players);
+  fill(el.season, sc, Object.keys(sc).sort((a, b) => b - a));
+  fill(el.opp, oc, Object.keys(oc).sort());
+  fill(el.player, pc, Object.keys(pc).sort((a, b) => pc[b] - pc[a] || a.localeCompare(b)));   // most replays first
+
+  // ---- custom dropdowns: the native <select> stays the source of truth (hidden), this is the skin ----
+  const OPT_ICONS = { youtube: "▶", nflplus: "+", W: "W", L: "L", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
+  const dropdowns = [];
+  let openDD = null;
+  function enhance(sel) {
+    const field = sel.closest(".field");
+    const searchable = sel.options.length > 12;
+    sel.classList.add("native"); sel.tabIndex = -1; sel.setAttribute("aria-hidden", "true");
+    const dd = document.createElement("div");
+    dd.className = "dd";
+    dd.innerHTML = `
+      <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false">
+        <span class="dd-val"></span><span class="dd-x" role="button" aria-label="Reset" title="Reset">×</span>
+        <svg class="dd-chev" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+      <div class="dd-panel" role="listbox" hidden>
+        ${searchable ? `<div class="dd-search"><svg width="14" height="14" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2"/></svg><input type="text" placeholder="Search ${esc(field.querySelector("span").textContent.toLowerCase())}…" autocomplete="off"></div>` : ""}
+        <ul class="dd-list"></ul>
+      </div>`;
+    field.appendChild(dd);
+    const btn = dd.querySelector(".dd-btn"), panel = dd.querySelector(".dd-panel"), ul = dd.querySelector(".dd-list");
+    const input = dd.querySelector(".dd-search input"), valEl = dd.querySelector(".dd-val");
+    const def = DEFAULTS[sel.id] || "";
+    const opts = [...sel.options].map((o, i) => ({ value: o.value, text: o.textContent, count: o.dataset.count, i }));
+    ul.innerHTML = opts.map(o => `
+      <li role="option" class="dd-opt" data-v="${esc(o.value)}" data-t="${esc(o.text.toLowerCase())}">
+        ${OPT_ICONS[o.value] ? `<span class="dd-ico ico-${esc(o.value)}">${OPT_ICONS[o.value]}</span>` : ""}
+        <span class="dd-text">${esc(o.text)}</span>
+        ${o.count ? `<span class="dd-count">${o.count}</span>` : ""}
+        <svg class="dd-check" width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </li>`).join("") + `<li class="dd-empty" hidden>No matches</li>`;
+    const items = [...ul.querySelectorAll(".dd-opt")];
+    let hi = -1;
+
+    const visible = () => items.filter(li => !li.hidden);
+    function highlight(idx) {
+      const v = visible(); if (!v.length) return;
+      hi = (idx + v.length) % v.length;
+      items.forEach(li => li.classList.remove("hi"));
+      v[hi].classList.add("hi"); v[hi].scrollIntoView({ block: "nearest" });
+    }
+    function sync() {
+      const o = sel.options[sel.selectedIndex];
+      valEl.textContent = o ? o.textContent : "";
+      const active = sel.value !== def;
+      field.classList.toggle("is-active", active);
+      items.forEach(li => li.setAttribute("aria-selected", li.dataset.v === sel.value));
+    }
+    function open() {
+      if (openDD && openDD !== api) openDD.close();
+      openDD = api; dd.classList.add("open"); panel.hidden = false; btn.setAttribute("aria-expanded", "true");
+      const r = btn.getBoundingClientRect();
+      dd.classList.toggle("up", innerHeight - r.bottom < 300 && r.top > innerHeight - r.bottom);
+      dd.classList.remove("right");
+      if (panel.getBoundingClientRect().right > document.documentElement.clientWidth - 8) dd.classList.add("right");
+      if (input) { input.value = ""; filter(""); input.focus(); }
+      const cur = visible().findIndex(li => li.dataset.v === sel.value);
+      highlight(cur < 0 ? 0 : cur);
+    }
+    function close(refocus) {
+      dd.classList.remove("open"); panel.hidden = true; btn.setAttribute("aria-expanded", "false");
+      if (openDD === api) openDD = null;
+      if (refocus) btn.focus();
+    }
+    function choose(v) {
+      if (sel.value !== v) { sel.value = v; sel.dispatchEvent(new Event("change")); }
+      sync(); close(true);
+    }
+    function filter(q) {
+      q = q.trim().toLowerCase();
+      items.forEach(li => (li.hidden = q && !li.dataset.t.includes(q)));
+      ul.querySelector(".dd-empty").hidden = visible().length > 0;
+      highlight(0);
+    }
+    btn.addEventListener("click", e => {
+      if (e.target.closest(".dd-x")) { e.stopPropagation(); choose(def); return; }
+      dd.classList.contains("open") ? close() : open();
+    });
+    ul.addEventListener("click", e => { const li = e.target.closest(".dd-opt"); if (li) choose(li.dataset.v); });
+    ul.addEventListener("pointermove", e => { const li = e.target.closest(".dd-opt"); if (li) highlight(visible().indexOf(li)); });
+    if (input) input.addEventListener("input", () => filter(input.value));
+    dd.addEventListener("keydown", e => {
+      const isOpen = dd.classList.contains("open");
+      if (!isOpen && ["ArrowDown", "ArrowUp", "Enter", " "].includes(e.key) && e.target === btn) { e.preventDefault(); open(); return; }
+      if (!isOpen) return;
+      if (e.key === "ArrowDown") { e.preventDefault(); highlight(hi + 1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); highlight(hi - 1); }
+      else if (e.key === "Home") { e.preventDefault(); highlight(0); }
+      else if (e.key === "End") { e.preventDefault(); highlight(visible().length - 1); }
+      else if (e.key === "Enter") { e.preventDefault(); const v = visible()[hi]; if (v) choose(v.dataset.v); }
+      else if (e.key === "Escape") { e.preventDefault(); close(true); }
+      else if (e.key === "Tab") close();
+    });
+    const api = { sync, close };
+    dropdowns.push(api); sync();
+  }
+  document.addEventListener("pointerdown", e => { if (openDD && !e.target.closest(".dd.open")) openDD.close(); });
+  const syncDropdowns = () => dropdowns.forEach(d => d.sync());
 
   // ---- URL state (shareable filters) ----
   const KEYS = ["q", "season", "opp", "player", "type", "avail", "result", "loc", "sort"];
   const params = new URLSearchParams(location.search);
   KEYS.forEach(k => { el[k].value = params.has(k) ? params.get(k) : (DEFAULTS[k] || ""); });
+  document.querySelectorAll(".filters select").forEach(enhance);
   const current = () => Object.fromEntries(KEYS.map(k => [k, el[k].value.trim()]));
 
   function matches(g, f) {
@@ -81,7 +181,6 @@
           <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
           <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
           <span class="badge plus">NFL+</span>
-          <span class="dur">${esc(g.label)}</span>
         </a>`;
   }
 
@@ -114,6 +213,7 @@
   let list = [];
   function render(keepPage) {
     const f = current();
+    syncDropdowns();
     if (!keepPage) shown = PAGE;
     list = GAMES.filter(g => matches(g, f)).sort((a, b) => (f.sort === "asc" ? 1 : -1) * a.date.localeCompare(b.date));
     renderStats(list);
