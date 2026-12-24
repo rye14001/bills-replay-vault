@@ -10,7 +10,7 @@ A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games th
 
 ## Sources
 - **Free:** full games posted on the NFL's own YouTube channel ([@NFL](https://www.youtube.com/@NFL)). No fan uploads.
-- **NFL+:** each card links to the game's NFL.com game center, where the replay plays for NFL+ Premium subscribers.
+- **NFL+:** the "Full game NFL+" button uses NFL's own replay link (sign in or subscribe, then it opens that game's replay).
 - Schedules, scores and key players (2009+) come from [nflverse](https://github.com/nflverse). Pre-2009 key players are editorial picks.
 
 ## Updating the data

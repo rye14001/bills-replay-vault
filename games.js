@@ -206,7 +206,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2009-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2009-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2009-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -230,7 +231,8 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/buccaneers-at-bills-2009-reg-2"
+  "url": "https://www.nfl.com/games/buccaneers-at-bills-2009-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2009-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -252,7 +254,8 @@ window.GAMES = [
   ],
   "logo": "no",
   "fr": "New Orleans Saints",
-  "url": "https://www.nfl.com/games/saints-at-bills-2009-reg-3"
+  "url": "https://www.nfl.com/games/saints-at-bills-2009-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2009-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -275,7 +278,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2009-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2009-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2009-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -297,7 +301,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/browns-at-bills-2009-reg-5"
+  "url": "https://www.nfl.com/games/browns-at-bills-2009-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2009-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -322,7 +327,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2009-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-jets-2009-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2009-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -346,7 +352,8 @@ window.GAMES = [
   ],
   "logo": "car",
   "fr": "Carolina Panthers",
-  "url": "https://www.nfl.com/games/bills-at-panthers-2009-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-panthers-2009-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2009-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -368,7 +375,8 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/texans-at-bills-2009-reg-8"
+  "url": "https://www.nfl.com/games/texans-at-bills-2009-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2009-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -392,7 +400,8 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/bills-at-titans-2009-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-titans-2009-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2009-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -414,7 +423,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2009-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2009-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2009-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -439,7 +449,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2009-reg-12"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2009-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2009-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -461,7 +472,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2009-reg-13"
+  "url": "https://www.nfl.com/games/jets-at-bills-2009-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2009-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -486,7 +498,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2009-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2009-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2009-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -509,7 +522,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2009-reg-15"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2009-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2009-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -531,7 +545,8 @@ window.GAMES = [
   ],
   "logo": "atl",
   "fr": "Atlanta Falcons",
-  "url": "https://www.nfl.com/games/bills-at-falcons-2009-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-falcons-2009-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2009-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -554,7 +569,8 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/colts-at-bills-2009-reg-17"
+  "url": "https://www.nfl.com/games/colts-at-bills-2009-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2009-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -575,7 +591,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2010-reg-1"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2010-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2010-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -596,7 +613,8 @@ window.GAMES = [
   ],
   "logo": "gb",
   "fr": "Green Bay Packers",
-  "url": "https://www.nfl.com/games/bills-at-packers-2010-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-packers-2010-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2010-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -618,7 +636,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2010-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2010-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2010-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -639,7 +658,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2010-reg-4"
+  "url": "https://www.nfl.com/games/jets-at-bills-2010-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2010-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -663,7 +683,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2010-reg-5"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2010-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2010-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -686,7 +707,8 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/bills-at-ravens-2010-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-ravens-2010-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2010-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -709,7 +731,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2010-reg-8"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2010-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2010-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -730,7 +753,8 @@ window.GAMES = [
   ],
   "logo": "chi",
   "fr": "Chicago Bears",
-  "url": "https://www.nfl.com/games/bears-at-bills-2010-reg-9"
+  "url": "https://www.nfl.com/games/bears-at-bills-2010-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2010-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -753,7 +777,8 @@ window.GAMES = [
   ],
   "logo": "det",
   "fr": "Detroit Lions",
-  "url": "https://www.nfl.com/games/lions-at-bills-2010-reg-10"
+  "url": "https://www.nfl.com/games/lions-at-bills-2010-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2010-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -777,7 +802,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bills-at-bengals-2010-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-bengals-2010-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2010-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -799,7 +825,8 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2010-reg-12"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2010-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2010-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -824,7 +851,8 @@ window.GAMES = [
   ],
   "logo": "min",
   "fr": "Minnesota Vikings",
-  "url": "https://www.nfl.com/games/bills-at-vikings-2010-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-vikings-2010-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2010-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -847,7 +875,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/browns-at-bills-2010-reg-14"
+  "url": "https://www.nfl.com/games/browns-at-bills-2010-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2010-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -869,7 +898,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2010-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2010-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2010-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -891,7 +921,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2010-reg-16"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2010-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2010-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -913,7 +944,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2010-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-jets-2010-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2010-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -937,7 +969,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2011-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2011-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2011-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -960,7 +993,8 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/raiders-at-bills-2011-reg-2"
+  "url": "https://www.nfl.com/games/raiders-at-bills-2011-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2011-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+2&upsellType=replay-card"
  },
  {
   "id": "lS4H_FyeLXk",
@@ -1008,7 +1042,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bills-at-bengals-2011-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-bengals-2011-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2011-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1032,7 +1067,8 @@ window.GAMES = [
   ],
   "logo": "phi",
   "fr": "Philadelphia Eagles",
-  "url": "https://www.nfl.com/games/eagles-at-bills-2011-reg-5"
+  "url": "https://www.nfl.com/games/eagles-at-bills-2011-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2011-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1054,7 +1090,8 @@ window.GAMES = [
   ],
   "logo": "nyg",
   "fr": "New York Giants",
-  "url": "https://www.nfl.com/games/bills-at-giants-2011-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-giants-2011-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2011-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1079,7 +1116,8 @@ window.GAMES = [
   ],
   "logo": "wsh",
   "fr": "Washington Commanders",
-  "url": "https://www.nfl.com/games/redskins-at-bills-2011-reg-8"
+  "url": "https://www.nfl.com/games/redskins-at-bills-2011-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2011-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1102,7 +1140,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2011-reg-9"
+  "url": "https://www.nfl.com/games/jets-at-bills-2011-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2011-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1124,7 +1163,8 @@ window.GAMES = [
   ],
   "logo": "dal",
   "fr": "Dallas Cowboys",
-  "url": "https://www.nfl.com/games/bills-at-cowboys-2011-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-cowboys-2011-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cowboys-2011-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DAL&homeTeamName=Cowboys&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1145,7 +1185,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2011-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2011-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2011-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1168,7 +1209,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2011-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-jets-2011-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2011-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1190,7 +1232,8 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/titans-at-bills-2011-reg-13"
+  "url": "https://www.nfl.com/games/titans-at-bills-2011-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2011-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1212,7 +1255,8 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/bills-at-chargers-2011-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-chargers-2011-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2011-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SD&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1234,7 +1278,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2011-reg-15"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2011-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2011-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1259,7 +1304,8 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/broncos-at-bills-2011-reg-16"
+  "url": "https://www.nfl.com/games/broncos-at-bills-2011-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2011-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1283,7 +1329,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2011-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2011-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2011-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1306,7 +1353,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2012-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-jets-2012-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2012-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1330,7 +1378,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2012-reg-2"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2012-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2012-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1354,7 +1403,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/bills-at-browns-2012-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-browns-2012-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2012-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1376,7 +1426,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2012-reg-4"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2012-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2012-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1397,7 +1448,8 @@ window.GAMES = [
   ],
   "logo": "sf",
   "fr": "San Francisco 49ers",
-  "url": "https://www.nfl.com/games/bills-at-49ers-2012-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-49ers-2012-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2012-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1422,7 +1474,8 @@ window.GAMES = [
   ],
   "logo": "ari",
   "fr": "Arizona Cardinals",
-  "url": "https://www.nfl.com/games/bills-at-cardinals-2012-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-cardinals-2012-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2012-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1444,7 +1497,8 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/titans-at-bills-2012-reg-7"
+  "url": "https://www.nfl.com/games/titans-at-bills-2012-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2012-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1465,7 +1519,8 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2012-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-texans-2012-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2012-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1487,7 +1542,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2012-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2012-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2012-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1511,7 +1567,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2012-reg-11"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2012-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2012-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1535,7 +1592,8 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/bills-at-colts-2012-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-colts-2012-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2012-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1558,7 +1616,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2012-reg-13"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2012-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2012-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1580,7 +1639,8 @@ window.GAMES = [
   ],
   "logo": "lar",
   "fr": "Los Angeles Rams",
-  "url": "https://www.nfl.com/games/rams-at-bills-2012-reg-14"
+  "url": "https://www.nfl.com/games/rams-at-bills-2012-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2012-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=STL&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1602,7 +1662,8 @@ window.GAMES = [
   ],
   "logo": "sea",
   "fr": "Seattle Seahawks",
-  "url": "https://www.nfl.com/games/seahawks-at-bills-2012-reg-15"
+  "url": "https://www.nfl.com/games/seahawks-at-bills-2012-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2012-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1625,7 +1686,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2012-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2012-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2012-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1648,7 +1710,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2012-reg-17"
+  "url": "https://www.nfl.com/games/jets-at-bills-2012-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2012-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1670,7 +1733,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2013-reg-1"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2013-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2013-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1694,7 +1758,8 @@ window.GAMES = [
   ],
   "logo": "car",
   "fr": "Carolina Panthers",
-  "url": "https://www.nfl.com/games/panthers-at-bills-2013-reg-2"
+  "url": "https://www.nfl.com/games/panthers-at-bills-2013-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2013-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1718,7 +1783,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2013-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-jets-2013-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2013-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1743,7 +1809,8 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/ravens-at-bills-2013-reg-4"
+  "url": "https://www.nfl.com/games/ravens-at-bills-2013-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2013-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1767,7 +1834,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/bills-at-browns-2013-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-browns-2013-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2013-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1790,7 +1858,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bengals-at-bills-2013-reg-6"
+  "url": "https://www.nfl.com/games/bengals-at-bills-2013-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2013-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1814,7 +1883,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2013-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2013-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2013-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1836,7 +1906,8 @@ window.GAMES = [
   ],
   "logo": "no",
   "fr": "New Orleans Saints",
-  "url": "https://www.nfl.com/games/bills-at-saints-2013-reg-8"
+  "url": "https://www.nfl.com/games/bills-at-saints-2013-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2013-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1858,7 +1929,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2013-reg-9"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2013-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2013-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1882,7 +1954,8 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/bills-at-steelers-2013-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-steelers-2013-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2013-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1906,7 +1979,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2013-reg-11"
+  "url": "https://www.nfl.com/games/jets-at-bills-2013-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2013-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1930,7 +2004,8 @@ window.GAMES = [
   ],
   "logo": "atl",
   "fr": "Atlanta Falcons",
-  "url": "https://www.nfl.com/games/falcons-at-bills-2013-reg-13"
+  "url": "https://www.nfl.com/games/falcons-at-bills-2013-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2013-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1953,7 +2028,8 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/bills-at-buccaneers-2013-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-buccaneers-2013-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2013-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -1977,7 +2053,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2013-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2013-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2013-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2002,7 +2079,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2013-reg-16"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2013-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2013-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2025,7 +2103,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2013-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2013-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2013-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2049,7 +2128,8 @@ window.GAMES = [
   ],
   "logo": "chi",
   "fr": "Chicago Bears",
-  "url": "https://www.nfl.com/games/bills-at-bears-2014-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-bears-2014-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2014-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2072,7 +2152,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2014-reg-2"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2014-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2014-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2093,7 +2174,8 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/chargers-at-bills-2014-reg-3"
+  "url": "https://www.nfl.com/games/chargers-at-bills-2014-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2014-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SD&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2117,7 +2199,8 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2014-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-texans-2014-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2014-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2142,7 +2225,8 @@ window.GAMES = [
   ],
   "logo": "det",
   "fr": "Detroit Lions",
-  "url": "https://www.nfl.com/games/bills-at-lions-2014-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-lions-2014-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2014-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2163,7 +2247,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2014-reg-6"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2014-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2014-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2187,7 +2272,8 @@ window.GAMES = [
   ],
   "logo": "min",
   "fr": "Minnesota Vikings",
-  "url": "https://www.nfl.com/games/vikings-at-bills-2014-reg-7"
+  "url": "https://www.nfl.com/games/vikings-at-bills-2014-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2014-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2212,7 +2298,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2014-reg-8"
+  "url": "https://www.nfl.com/games/bills-at-jets-2014-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2014-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2236,7 +2323,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2014-reg-10"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2014-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2014-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2258,7 +2346,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2014-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2014-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2014-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2283,7 +2372,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2014-reg-12"
+  "url": "https://www.nfl.com/games/jets-at-bills-2014-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2014-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2306,7 +2396,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/browns-at-bills-2014-reg-13"
+  "url": "https://www.nfl.com/games/browns-at-bills-2014-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2014-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2329,7 +2420,8 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/bills-at-broncos-2014-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-broncos-2014-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2014-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2352,7 +2444,8 @@ window.GAMES = [
   ],
   "logo": "gb",
   "fr": "Green Bay Packers",
-  "url": "https://www.nfl.com/games/packers-at-bills-2014-reg-15"
+  "url": "https://www.nfl.com/games/packers-at-bills-2014-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2014-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2373,7 +2466,8 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/bills-at-raiders-2014-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-raiders-2014-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2014-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2395,7 +2489,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2014-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2014-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2014-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2419,7 +2514,8 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/colts-at-bills-2015-reg-1"
+  "url": "https://www.nfl.com/games/colts-at-bills-2015-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2015-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2441,7 +2537,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2015-reg-2"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2015-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2015-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2465,7 +2562,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2015-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2015-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2015-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2488,7 +2586,8 @@ window.GAMES = [
   ],
   "logo": "nyg",
   "fr": "New York Giants",
-  "url": "https://www.nfl.com/games/giants-at-bills-2015-reg-4"
+  "url": "https://www.nfl.com/games/giants-at-bills-2015-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2015-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2510,7 +2609,8 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/bills-at-titans-2015-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-titans-2015-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2015-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2532,7 +2632,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bengals-at-bills-2015-reg-6"
+  "url": "https://www.nfl.com/games/bengals-at-bills-2015-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2015-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2555,7 +2656,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2015-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2015-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2015-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2579,7 +2681,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2015-reg-9"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2015-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2015-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2603,7 +2706,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2015-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-jets-2015-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2015-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2626,7 +2730,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2015-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2015-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2015-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2648,7 +2753,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2015-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2015-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2015-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2671,7 +2777,8 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/texans-at-bills-2015-reg-13"
+  "url": "https://www.nfl.com/games/texans-at-bills-2015-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2015-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2694,7 +2801,8 @@ window.GAMES = [
   ],
   "logo": "phi",
   "fr": "Philadelphia Eagles",
-  "url": "https://www.nfl.com/games/bills-at-eagles-2015-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-eagles-2015-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-eagles-2015-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PHI&homeTeamName=Eagles&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2716,7 +2824,8 @@ window.GAMES = [
   ],
   "logo": "wsh",
   "fr": "Washington Commanders",
-  "url": "https://www.nfl.com/games/bills-at-redskins-2015-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-redskins-2015-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-redskins-2015-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Redskins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2739,7 +2848,8 @@ window.GAMES = [
   ],
   "logo": "dal",
   "fr": "Dallas Cowboys",
-  "url": "https://www.nfl.com/games/cowboys-at-bills-2015-reg-16"
+  "url": "https://www.nfl.com/games/cowboys-at-bills-2015-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2015-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2763,7 +2873,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2015-reg-17"
+  "url": "https://www.nfl.com/games/jets-at-bills-2015-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2015-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2786,7 +2897,8 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/bills-at-ravens-2016-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-ravens-2016-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2016-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2808,7 +2920,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2016-reg-2"
+  "url": "https://www.nfl.com/games/jets-at-bills-2016-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2016-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2833,7 +2946,8 @@ window.GAMES = [
   ],
   "logo": "ari",
   "fr": "Arizona Cardinals",
-  "url": "https://www.nfl.com/games/cardinals-at-bills-2016-reg-3"
+  "url": "https://www.nfl.com/games/cardinals-at-bills-2016-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2016-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2855,7 +2969,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2016-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2016-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2016-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2879,7 +2994,8 @@ window.GAMES = [
   ],
   "logo": "lar",
   "fr": "Los Angeles Rams",
-  "url": "https://www.nfl.com/games/bills-at-rams-2016-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-rams-2016-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2016-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2901,7 +3017,8 @@ window.GAMES = [
   ],
   "logo": "sf",
   "fr": "San Francisco 49ers",
-  "url": "https://www.nfl.com/games/49ers-at-bills-2016-reg-6"
+  "url": "https://www.nfl.com/games/49ers-at-bills-2016-reg-6",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2016-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2922,7 +3039,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2016-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2016-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2016-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2944,7 +3062,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2016-reg-8"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2016-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2016-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2966,7 +3085,8 @@ window.GAMES = [
   ],
   "logo": "sea",
   "fr": "Seattle Seahawks",
-  "url": "https://www.nfl.com/games/bills-at-seahawks-2016-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-seahawks-2016-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2016-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -2989,7 +3109,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bills-at-bengals-2016-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-bengals-2016-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2016-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3012,7 +3133,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2016-reg-12"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2016-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2016-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3034,7 +3156,8 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/bills-at-raiders-2016-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-raiders-2016-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2016-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3058,7 +3181,8 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2016-reg-14"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2016-reg-14",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2016-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3080,7 +3204,8 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/browns-at-bills-2016-reg-15"
+  "url": "https://www.nfl.com/games/browns-at-bills-2016-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2016-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3104,7 +3229,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2016-reg-16"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2016-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2016-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3126,7 +3252,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2016-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-jets-2016-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2016-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3150,7 +3277,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2017-reg-1"
+  "url": "https://www.nfl.com/games/jets-at-bills-2017-reg-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2017-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3171,7 +3299,8 @@ window.GAMES = [
   ],
   "logo": "car",
   "fr": "Carolina Panthers",
-  "url": "https://www.nfl.com/games/bills-at-panthers-2017-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-panthers-2017-reg-2",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2017-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3195,7 +3324,8 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/broncos-at-bills-2017-reg-3"
+  "url": "https://www.nfl.com/games/broncos-at-bills-2017-reg-3",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2017-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3218,7 +3348,8 @@ window.GAMES = [
   ],
   "logo": "atl",
   "fr": "Atlanta Falcons",
-  "url": "https://www.nfl.com/games/bills-at-falcons-2017-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-falcons-2017-reg-4",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2017-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3242,7 +3373,8 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bills-at-bengals-2017-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-bengals-2017-reg-5",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2017-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3265,7 +3397,8 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/buccaneers-at-bills-2017-reg-7"
+  "url": "https://www.nfl.com/games/buccaneers-at-bills-2017-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2017-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3289,7 +3422,8 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/raiders-at-bills-2017-reg-8"
+  "url": "https://www.nfl.com/games/raiders-at-bills-2017-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2017-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3310,7 +3444,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2017-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-jets-2017-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2017-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3332,7 +3467,8 @@ window.GAMES = [
   ],
   "logo": "no",
   "fr": "New Orleans Saints",
-  "url": "https://www.nfl.com/games/saints-at-bills-2017-reg-10"
+  "url": "https://www.nfl.com/games/saints-at-bills-2017-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2017-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3354,7 +3490,8 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/bills-at-chargers-2017-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-chargers-2017-reg-11",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2017-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3377,7 +3514,8 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2017-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2017-reg-12",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2017-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3399,7 +3537,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2017-reg-13"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2017-reg-13",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2017-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+13&upsellType=replay-card"
  },
  {
   "id": "wuwstYEhAwc",
@@ -3447,7 +3586,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2017-reg-15"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2017-reg-15",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2017-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3470,7 +3610,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2017-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2017-reg-16",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2017-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3493,7 +3634,8 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2017-reg-17"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2017-reg-17",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2017-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3514,7 +3656,8 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2017-post-1"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2017-post-1",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2017-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3APOST+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3540,7 +3683,8 @@ window.GAMES = [
   "hl": {
    "id": "zG5E6b5YXRw",
    "secs": 342
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2018-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3567,7 +3711,8 @@ window.GAMES = [
   "hl": {
    "id": "MvRkva4Ru6M",
    "secs": 687
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2018-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3595,7 +3740,8 @@ window.GAMES = [
   "hl": {
    "id": "nlMZ45b1cJY",
    "secs": 513
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2018-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3623,7 +3769,8 @@ window.GAMES = [
   "hl": {
    "id": "K3QT_Q9yg-U",
    "secs": 577
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2018-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3651,7 +3798,8 @@ window.GAMES = [
   "hl": {
    "id": "EBGwzystiEU",
    "secs": 489
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2018-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3682,7 +3830,8 @@ window.GAMES = [
   "hl": {
    "id": "BR6PqD7nKws",
    "secs": 699
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2018-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3704,7 +3853,8 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/bills-at-colts-2018-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-colts-2018-reg-7",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2018-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3726,7 +3876,8 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2018-reg-8"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2018-reg-8",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2018-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3748,7 +3899,8 @@ window.GAMES = [
   ],
   "logo": "chi",
   "fr": "Chicago Bears",
-  "url": "https://www.nfl.com/games/bears-at-bills-2018-reg-9"
+  "url": "https://www.nfl.com/games/bears-at-bills-2018-reg-9",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2018-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3772,7 +3924,8 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2018-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-jets-2018-reg-10",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2018-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3801,7 +3954,8 @@ window.GAMES = [
   "hl": {
    "id": "QAFpklao8Ac",
    "secs": 604
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2018-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3829,7 +3983,8 @@ window.GAMES = [
   "hl": {
    "id": "3N0uYyMYT5g",
    "secs": 545
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2018-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3857,7 +4012,8 @@ window.GAMES = [
   "hl": {
    "id": "Qh6TMav8txc",
    "secs": 820
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2018-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3885,7 +4041,8 @@ window.GAMES = [
   "hl": {
    "id": "xVzhNpw3Eio",
    "secs": 520
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2018-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3914,7 +4071,8 @@ window.GAMES = [
   "hl": {
    "id": "mSA_H7EFMgQ",
    "secs": 618
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2018-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3944,7 +4102,8 @@ window.GAMES = [
   "hl": {
    "id": "RQVqViCqBYA",
    "secs": 431
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2018-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -3972,7 +4131,8 @@ window.GAMES = [
   "hl": {
    "id": "oCZk9D7pcmA",
    "secs": 597
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2019-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4002,7 +4162,8 @@ window.GAMES = [
   "hl": {
    "id": "KavGZDEgjog",
    "secs": 595
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2019-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4031,7 +4192,8 @@ window.GAMES = [
   "hl": {
    "id": "QJCiobVLuKI",
    "secs": 705
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2019-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4060,7 +4222,8 @@ window.GAMES = [
   "hl": {
    "id": "cjbLae9Wsfg",
    "secs": 804
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2019-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4089,7 +4252,8 @@ window.GAMES = [
   "hl": {
    "id": "dpqPzJ4tosM",
    "secs": 645
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2019-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4118,7 +4282,8 @@ window.GAMES = [
   "hl": {
    "id": "BsqBfYVtt2A",
    "secs": 511
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2019-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4145,7 +4310,8 @@ window.GAMES = [
   "hl": {
    "id": "aP2SwXULebg",
    "secs": 575
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2019-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4173,7 +4339,8 @@ window.GAMES = [
   "hl": {
    "id": "0jZJ71hZmgI",
    "secs": 668
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2019-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4201,7 +4368,8 @@ window.GAMES = [
   "hl": {
    "id": "7Uv9sYiEscU",
    "secs": 769
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2019-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4229,7 +4397,8 @@ window.GAMES = [
   "hl": {
    "id": "xyK9zmFBSsM",
    "secs": 540
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2019-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4259,7 +4428,8 @@ window.GAMES = [
   "hl": {
    "id": "vYAxuLqcMy8",
    "secs": 434
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2019-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+12&upsellType=replay-card"
  },
  {
   "id": "zRl3W7xWTUs",
@@ -4317,7 +4487,8 @@ window.GAMES = [
   "hl": {
    "id": "0u_nrju8Ohw",
    "secs": 564
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2019-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4348,7 +4519,8 @@ window.GAMES = [
   "hl": {
    "id": "M96905O7H_8",
    "secs": 659
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2019-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4376,7 +4548,8 @@ window.GAMES = [
   "hl": {
    "id": "y2BldpOYW_0",
    "secs": 734
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2019-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4405,7 +4578,8 @@ window.GAMES = [
   "hl": {
    "id": "B64ZvK45lr0",
    "secs": 465
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2019-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4434,7 +4608,8 @@ window.GAMES = [
   "hl": {
    "id": "OiSv4ReZj7A",
    "secs": 1091
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2019-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3APOST+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4462,7 +4637,8 @@ window.GAMES = [
   "hl": {
    "id": "U-EvIfO1TRA",
    "secs": 774
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2020-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4490,7 +4666,8 @@ window.GAMES = [
   "hl": {
    "id": "17JpOLg3FbY",
    "secs": 761
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2020-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4520,7 +4697,8 @@ window.GAMES = [
   "hl": {
    "id": "ylRLV_SsXNA",
    "secs": 866
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2020-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LA&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4548,7 +4726,8 @@ window.GAMES = [
   "hl": {
    "id": "Px6DGYx7DK0",
    "secs": 626
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2020-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4576,7 +4755,8 @@ window.GAMES = [
   "hl": {
    "id": "cXzlc-iKfEQ",
    "secs": 901
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2020-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4603,7 +4783,8 @@ window.GAMES = [
   "hl": {
    "id": "Hq73Ql_MrGY",
    "secs": 920
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2020-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4632,7 +4813,8 @@ window.GAMES = [
   "hl": {
    "id": "efCEnvvPCdQ",
    "secs": 834
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2020-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4661,7 +4843,8 @@ window.GAMES = [
   "hl": {
    "id": "9OyEi0MHIIw",
    "secs": 608
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2020-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4691,7 +4874,8 @@ window.GAMES = [
   "hl": {
    "id": "OuFp_eDls54",
    "secs": 949
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2020-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4719,7 +4903,8 @@ window.GAMES = [
   "hl": {
    "id": "VQsemjPaCjU",
    "secs": 842
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2020-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4748,7 +4933,8 @@ window.GAMES = [
   "hl": {
    "id": "lFZo7oIMlsw",
    "secs": 771
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2020-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4778,7 +4964,8 @@ window.GAMES = [
   "hl": {
    "id": "HBsOYvCTsH0",
    "secs": 811
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2020-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4808,7 +4995,8 @@ window.GAMES = [
   "hl": {
    "id": "S0eIKWFgIT0",
    "secs": 657
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2020-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4836,7 +5024,8 @@ window.GAMES = [
   "hl": {
    "id": "JzveW8IUKcU",
    "secs": 769
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2020-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4864,7 +5053,8 @@ window.GAMES = [
   "hl": {
    "id": "zki-HDVDhc8",
    "secs": 479
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2020-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4895,7 +5085,8 @@ window.GAMES = [
   "hl": {
    "id": "9szcmHGXdJk",
    "secs": 667
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2020-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4922,7 +5113,8 @@ window.GAMES = [
   "hl": {
    "id": "zHpKu-LFD64",
    "secs": 745
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2020-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4951,7 +5143,8 @@ window.GAMES = [
   "hl": {
    "id": "jdw2LwLAMas",
    "secs": 670
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2020-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -4978,7 +5171,8 @@ window.GAMES = [
   "hl": {
    "id": "_FojDFDN99U",
    "secs": 708
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2020-post-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5006,7 +5200,8 @@ window.GAMES = [
   "hl": {
    "id": "1eAqi8fwzD8",
    "secs": 791
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2021-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5037,7 +5232,8 @@ window.GAMES = [
   "hl": {
    "id": "kyiRCLREpmU",
    "secs": 665
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2021-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5068,7 +5264,8 @@ window.GAMES = [
   "hl": {
    "id": "quV0TIKAf14",
    "secs": 726
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffootball-team-at-bills-2021-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Football+Team&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5099,7 +5296,8 @@ window.GAMES = [
   "hl": {
    "id": "88h-jaMN_tE",
    "secs": 597
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2021-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5129,7 +5327,8 @@ window.GAMES = [
   "hl": {
    "id": "yxiOnaTUows",
    "secs": 1004
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2021-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5157,7 +5356,8 @@ window.GAMES = [
   "hl": {
    "id": "-HJeSs2XquQ",
    "secs": 775
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2021-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5185,7 +5385,8 @@ window.GAMES = [
   "hl": {
    "id": "9xmB74NFIik",
    "secs": 722
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2021-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5212,7 +5413,8 @@ window.GAMES = [
   "hl": {
    "id": "AaaDe6Z5vOM",
    "secs": 777
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2021-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5243,7 +5445,8 @@ window.GAMES = [
   "hl": {
    "id": "QBBlkCmfY2Y",
    "secs": 676
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2021-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5272,7 +5475,8 @@ window.GAMES = [
   "hl": {
    "id": "eHYp8Rok82M",
    "secs": 769
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2021-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5302,7 +5506,8 @@ window.GAMES = [
   "hl": {
    "id": "O6-na2b4RYU",
    "secs": 763
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2021-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5329,7 +5534,8 @@ window.GAMES = [
   "hl": {
    "id": "XGYL-2zZdyY",
    "secs": 710
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5356,7 +5562,8 @@ window.GAMES = [
   "hl": {
    "id": "2JRXRHDBkJE",
    "secs": 974
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2021-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5386,7 +5593,8 @@ window.GAMES = [
   "hl": {
    "id": "gtn_gGGn204",
    "secs": 735
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2021-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5414,7 +5622,8 @@ window.GAMES = [
   "hl": {
    "id": "JnK20rOEaic",
    "secs": 879
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2021-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5442,7 +5651,8 @@ window.GAMES = [
   "hl": {
    "id": "bnMWh2CIz0Y",
    "secs": 874
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2021-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5472,7 +5682,8 @@ window.GAMES = [
   "hl": {
    "id": "pxjMOaV7I9k",
    "secs": 783
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2021-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+18&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5502,7 +5713,8 @@ window.GAMES = [
   "hl": {
    "id": "VyDQdswNNK8",
    "secs": 842
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3APOST+1&upsellType=replay-card"
  },
  {
   "id": "KgxGVUlKv7E",
@@ -5561,7 +5773,8 @@ window.GAMES = [
   "hl": {
    "id": "eWPijiN3vGU",
    "secs": 691
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2022-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5591,7 +5804,8 @@ window.GAMES = [
   "hl": {
    "id": "XDvsaZHpt50",
    "secs": 562
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2022-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5618,7 +5832,8 @@ window.GAMES = [
   "hl": {
    "id": "gUvHlA1-JWQ",
    "secs": 812
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2022-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5646,7 +5861,8 @@ window.GAMES = [
   "hl": {
    "id": "a_xvUuFHotQ",
    "secs": 720
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2022-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5674,7 +5890,8 @@ window.GAMES = [
   "hl": {
    "id": "OhgPS3s1TO8",
    "secs": 711
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2022-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5705,7 +5922,8 @@ window.GAMES = [
   "hl": {
    "id": "iWJO6oiV7NI",
    "secs": 958
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2022-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5734,7 +5952,8 @@ window.GAMES = [
   "hl": {
    "id": "1WwBq42po14",
    "secs": 802
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2022-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5761,7 +5980,8 @@ window.GAMES = [
   "hl": {
    "id": "-mMjBSavIzk",
    "secs": 849
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2022-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5791,7 +6011,8 @@ window.GAMES = [
   "hl": {
    "id": "Fg8T_xuOvPA",
    "secs": 1211
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2022-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5819,7 +6040,8 @@ window.GAMES = [
   "hl": {
    "id": "WcVZO752ujI",
    "secs": 995
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2022-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5846,7 +6068,8 @@ window.GAMES = [
   "hl": {
    "id": "hROU2VNy6Vk",
    "secs": 961
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2022-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5874,7 +6097,8 @@ window.GAMES = [
   "hl": {
    "id": "QVNULUu4xrs",
    "secs": 606
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2022-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+13&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5902,7 +6126,8 @@ window.GAMES = [
   "hl": {
    "id": "3Qs7lyDvtqI",
    "secs": 603
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2022-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5929,7 +6154,8 @@ window.GAMES = [
   "hl": {
    "id": "KiIiJMS4Yo0",
    "secs": 919
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5958,7 +6184,8 @@ window.GAMES = [
   "hl": {
    "id": "Ww_T5edZeKQ",
    "secs": 783
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2022-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -5981,7 +6208,8 @@ window.GAMES = [
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bills-at-bengals-2022-reg-17",
   "summary": "MNF game declared a no contest after Damar Hamlin suffered cardiac arrest on the field in the first quarter and was resuscitated by medical staff.",
-  "allen": ""
+  "allen": "",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2022-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6012,7 +6240,8 @@ window.GAMES = [
   "hl": {
    "id": "8AefVowMiaQ",
    "secs": 815
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2022-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+18&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6043,7 +6272,8 @@ window.GAMES = [
   "hl": {
    "id": "wBxAMoJw_Rw",
    "secs": 986
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6070,7 +6300,8 @@ window.GAMES = [
   "hl": {
    "id": "BDPOZjNE8iI",
    "secs": 851
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2022-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6099,7 +6330,8 @@ window.GAMES = [
   "hl": {
    "id": "Zk8DnHKqBRg",
    "secs": 788
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2023-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6129,7 +6361,8 @@ window.GAMES = [
   "hl": {
    "id": "UdDHY5AUAKg",
    "secs": 663
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2023-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LV&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6160,7 +6393,8 @@ window.GAMES = [
   "hl": {
    "id": "nXkyPkOEA0E",
    "secs": 692
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-commanders-2023-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Commanders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6189,7 +6423,8 @@ window.GAMES = [
   "hl": {
    "id": "oX-Szmb3Ils",
    "secs": 714
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2023-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6218,7 +6453,8 @@ window.GAMES = [
   "hl": {
    "id": "_Yp6Sq30eJA",
    "secs": 726
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2023-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6246,7 +6482,8 @@ window.GAMES = [
   "hl": {
    "id": "XSXvxJOpapc",
    "secs": 775
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2023-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6274,7 +6511,8 @@ window.GAMES = [
   "hl": {
    "id": "JjxdKGOwYr0",
    "secs": 803
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2023-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6298,7 +6536,8 @@ window.GAMES = [
   "fr": "Tampa Bay Buccaneers",
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2023-reg-8",
   "summary": "TNF. Allen threw 2 TDs (incl. Dalton Kincaid's first NFL TD) and ran for one while playing through an aggravated throwing-shoulder injury. Buffalo led 24-10 before Tampa's 17-play TD drive; Baker Mayfield's final Hail Mary fell incomplete. Allen 6-0 on TNF.",
-  "allen": "31/40, 324 yds, 2 TD, 1 INT; rush TD"
+  "allen": "31/40, 324 yds, 2 TD, 1 INT; rush TD",
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2023-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6325,7 +6564,8 @@ window.GAMES = [
   "hl": {
    "id": "vgbwUSb3q8k",
    "secs": 784
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2023-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6353,7 +6593,8 @@ window.GAMES = [
   "hl": {
    "id": "88CVD5a9OpQ",
    "secs": 866
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2023-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6383,7 +6624,8 @@ window.GAMES = [
   "hl": {
    "id": "1IdXSsK6IPo",
    "secs": 708
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2023-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+11&upsellType=replay-card"
  },
  {
   "id": "CSx-hbOD-dg",
@@ -6441,7 +6683,8 @@ window.GAMES = [
   "hl": {
    "id": "aYvAakypELE",
    "secs": 946
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2023-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+14&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6470,7 +6713,8 @@ window.GAMES = [
   "hl": {
    "id": "qc7PxMEPP5M",
    "secs": 724
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2023-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6499,7 +6743,8 @@ window.GAMES = [
   "hl": {
    "id": "vqiGrrmpL34",
    "secs": 769
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2023-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6530,7 +6775,8 @@ window.GAMES = [
   "hl": {
    "id": "6SGIF0At2yg",
    "secs": 778
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2023-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+17&upsellType=replay-card"
  },
  {
   "id": "c1dcPID8Rxg",
@@ -6587,7 +6833,8 @@ window.GAMES = [
   "hl": {
    "id": "9_4Ybszo0lk",
    "secs": 804
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2023-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6614,7 +6861,8 @@ window.GAMES = [
   "hl": {
    "id": "Clj_Bdf6toA",
    "secs": 860
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2023-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6643,7 +6891,8 @@ window.GAMES = [
   "hl": {
    "id": "XlSupuCMM4Q",
    "secs": 795
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2024-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6673,7 +6922,8 @@ window.GAMES = [
   "hl": {
    "id": "CCI3XPFjqn8",
    "secs": 668
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2024-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6701,7 +6951,8 @@ window.GAMES = [
   "hl": {
    "id": "06I2wsBWe5U",
    "secs": 744
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2024-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6728,7 +6979,8 @@ window.GAMES = [
   "hl": {
    "id": "drNw6IAsK5E",
    "secs": 716
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2024-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6757,7 +7009,8 @@ window.GAMES = [
   "hl": {
    "id": "yeVMkqh_rwE",
    "secs": 770
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2024-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6786,7 +7039,8 @@ window.GAMES = [
   "hl": {
    "id": "wAa9tGUdTM4",
    "secs": 755
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2024-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6815,7 +7069,8 @@ window.GAMES = [
   "hl": {
    "id": "kc7tZxwKadU",
    "secs": 670
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2024-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+7&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6844,7 +7099,8 @@ window.GAMES = [
   "hl": {
    "id": "P1VGmink1X0",
    "secs": 711
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2024-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+8&upsellType=replay-card"
  },
  {
   "id": "iIlNNJy1VJw",
@@ -6903,7 +7159,8 @@ window.GAMES = [
   "hl": {
    "id": "M0hCwOqL5_A",
    "secs": 831
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2024-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6933,7 +7190,8 @@ window.GAMES = [
   "hl": {
    "id": "Miiu7KT2328",
    "secs": 834
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2024-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -6961,7 +7219,8 @@ window.GAMES = [
   "hl": {
    "id": "XrOIYYT8e94",
    "secs": 826
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2024-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+13&upsellType=replay-card"
  },
  {
   "id": "xaLPZvkWSsU",
@@ -7044,7 +7303,8 @@ window.GAMES = [
   "hl": {
    "id": "XSjfrXwcrdw",
    "secs": 950
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2024-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7074,7 +7334,8 @@ window.GAMES = [
   "hl": {
    "id": "2BgmVqaBj0M",
    "secs": 880
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2024-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7102,7 +7363,8 @@ window.GAMES = [
   "hl": {
    "id": "sDE_C1_TY0I",
    "secs": 608
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2024-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+18&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7130,7 +7392,8 @@ window.GAMES = [
   "hl": {
    "id": "wlRhI-wY0C0",
    "secs": 783
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2024-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3APOST+1&upsellType=replay-card"
  },
  {
   "id": "-p4F0l0Bw8w",
@@ -7243,7 +7506,8 @@ window.GAMES = [
   "hl": {
    "id": "VUUAjfWorNc",
    "secs": 628
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2025-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7272,7 +7536,8 @@ window.GAMES = [
   "hl": {
    "id": "ctvBmmLkC1k",
    "secs": 1010
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2025-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7301,7 +7566,8 @@ window.GAMES = [
   "hl": {
    "id": "jxZLukUcBDM",
    "secs": 891
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2025-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+4&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7328,7 +7594,8 @@ window.GAMES = [
   "hl": {
    "id": "hFfx8yGw34Q",
    "secs": 1230
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2025-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+5&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7356,7 +7623,8 @@ window.GAMES = [
   "hl": {
    "id": "7igpt0dW1Uw",
    "secs": 1133
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2025-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7385,7 +7653,8 @@ window.GAMES = [
   "hl": {
    "id": "wuJGt_Z81sI",
    "secs": 710
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2025-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+8&upsellType=replay-card"
  },
  {
   "id": "4gxq8Na22nA",
@@ -7444,7 +7713,8 @@ window.GAMES = [
   "hl": {
    "id": "F7LaFBcpJvM",
    "secs": 735
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2025-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7473,7 +7743,8 @@ window.GAMES = [
   "hl": {
    "id": "CpxkriQh6DM",
    "secs": 1098
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2025-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7501,7 +7772,8 @@ window.GAMES = [
   "hl": {
    "id": "nwWQvs4NlJA",
    "secs": 1101
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2025-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+12&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7529,7 +7801,8 @@ window.GAMES = [
   "hl": {
    "id": "nOkuO7Yat90",
    "secs": 757
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2025-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+13&upsellType=replay-card"
  },
  {
   "id": "8QPDsrpMh9o",
@@ -7589,7 +7862,8 @@ window.GAMES = [
   "hl": {
    "id": "ayjLNfBRZ1I",
    "secs": 783
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2025-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+15&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7619,7 +7893,8 @@ window.GAMES = [
   "hl": {
    "id": "aJNfBaKhus4",
    "secs": 920
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2025-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+16&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7647,7 +7922,8 @@ window.GAMES = [
   "hl": {
    "id": "HetvEG7ndGQ",
    "secs": 722
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2025-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+17&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7676,7 +7952,8 @@ window.GAMES = [
   "hl": {
    "id": "ZzMyyUsDgx0",
    "secs": 735
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2025-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+18&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7706,7 +7983,8 @@ window.GAMES = [
   "hl": {
    "id": "OZrEboMLou4",
    "secs": 1034
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2025-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3APOST+1&upsellType=replay-card"
  },
  {
   "id": "JMZDdob8W8s",
@@ -7764,7 +8042,8 @@ window.GAMES = [
   "hl": {
    "id": "X3AZfHgZXFE",
    "secs": 886
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2026-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+1&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7793,7 +8072,8 @@ window.GAMES = [
   "hl": {
    "id": "ULjOfKcZl4o",
    "secs": 913
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2026-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+2&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7823,7 +8103,8 @@ window.GAMES = [
   "hl": {
    "id": "v__pg6qIYL4",
    "secs": 919
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2026-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+3&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7852,7 +8133,8 @@ window.GAMES = [
   "hl": {
    "id": "Z5zAM_GLGI0",
    "secs": 901
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2026-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+4&upsellType=replay-card"
  },
  {
   "id": "7TyuCc1VfUw",
@@ -7910,7 +8192,8 @@ window.GAMES = [
   "hl": {
    "id": "JCwv4Mrkdd8",
    "secs": 909
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2026-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+6&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7939,7 +8222,8 @@ window.GAMES = [
   "hl": {
    "id": "3xMS3qL2KwY",
    "secs": 1019
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2026-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+8&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7969,7 +8253,8 @@ window.GAMES = [
   "hl": {
    "id": "2_ruHrqYSI4",
    "secs": 997
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2026-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+9&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -7999,7 +8284,8 @@ window.GAMES = [
   "hl": {
    "id": "Ix5ccUgKSh4",
    "secs": 979
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2026-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+10&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -8029,7 +8315,8 @@ window.GAMES = [
   "hl": {
    "id": "F69kepglAY0",
    "secs": 919
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2026-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+11&upsellType=replay-card"
  },
  {
   "src": "nflplus",
@@ -8056,7 +8343,8 @@ window.GAMES = [
   "hl": {
    "id": "WDYynoHb2Bs",
    "secs": 780
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2026-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+12&upsellType=replay-card"
  },
  {
   "id": "3f6nuoB9228",
@@ -8138,6 +8426,7 @@ window.GAMES = [
   "hl": {
    "id": "V1hrKd8DQQU",
    "secs": 1242
-  }
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2026-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+15&upsellType=replay-card"
  }
 ];
