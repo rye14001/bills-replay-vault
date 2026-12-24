@@ -1,4 +1,4 @@
-"""Find the official NFL YouTube highlight video for each game in the spreadsheet.
+"""Find the official NFL YouTube highlight video for each Josh Allen-era game in tools/summaries.csv.
 
 Searches the @NFL channel for each game, keeps only videos whose title names both teams, the season
 and the week/round, and prefers "Extended" / "Game Highlights" cuts. Results are cached in
@@ -6,8 +6,7 @@ tools/highlights.json (hand-edit that file to fix or add a match; re-runs keep e
 
 Usage:  python tools/find_highlights.py [--redo]
 """
-import io, json, os, re, sys, time, urllib.parse, urllib.request
-import openpyxl
+import csv, io, json, os, re, sys, time, urllib.parse, urllib.request
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -66,10 +65,8 @@ def score(title, secs, opp, season, week):
     return s
 
 def main():
-    wb = openpyxl.load_workbook(os.path.join(ROOT, "Bills_Josh_Allen_Games.xlsx"), data_only=True)
-    ws = wb.worksheets[0]
-    hdr = [c.value for c in ws[1]]
-    rows = [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]]
+    rows = [r for r in csv.DictReader(open(os.path.join(ROOT, "tools", "summaries.csv"), encoding="utf-8-sig"))
+            if r["Season"] and r["Era"] == "Allen"]
     found = {} if "--redo" in sys.argv or not os.path.exists(OUT) else json.load(open(OUT, encoding="utf-8"))
     for r in rows:
         season, week, opp = r["Season"], str(r["Week"]), r["Opponent"]

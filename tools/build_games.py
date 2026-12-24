@@ -173,15 +173,11 @@ for g in games:
         g["url"] = url or f"https://www.nfl.com/games/{g['slugs'][0]}"
         del g["slugs"]
 
-# ---- spreadsheet summaries + official highlight videos (Josh Allen era) ------
-SHEET = os.path.join(ROOT, "Bills_Josh_Allen_Games.xlsx")
+# ---- game summaries (tools/summaries.csv) + official highlight videos -----------
+SHEET = os.path.join(ROOT, "tools", "summaries.csv")
 HL = os.path.join(ROOT, "tools", "highlights.json")
 if os.path.exists(SHEET):
-    import openpyxl
-    sheet = []
-    for ws in openpyxl.load_workbook(SHEET, data_only=True).worksheets:   # "Allen Era Games" + "Earlier Games"
-        hdr = [c.value for c in ws[1]]
-        sheet += [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]]
+    sheet = [r for r in csv.DictReader(open(SHEET, encoding="utf-8-sig")) if r["Season"]]
     hl = json.load(open(HL, encoding="utf-8")) if os.path.exists(HL) else {}
     RND = {"WC": "AFC Wild Card", "DIV": "AFC Divisional", "AFC": "AFC Championship"}
     ALIAS = {"Washington": {"Football Team", "Redskins", "Commanders"}, "Redskins": {"Redskins"}, "Commanders": {"Commanders"}}
@@ -192,12 +188,12 @@ if os.path.exists(SHEET):
         names = ALIAS.get(opp, {opp})
         m = [g for g in games if g["season"] == season and g["oppShort"] in names
              and (g["label"] == label or (week == "SB" and g["type"] == "superbowl"))]
-        if not m and r["Result"] == "NC" and "Allen Line" in r:
+        if not m and r["Result"] == "NC" and r["Era"] == "Allen":
             # Suspended/cancelled game (no final score in the schedule data): add a card for it.
             loc = "home" if r["Home/Away"] == "Home" else "away"
             g = {"src": "nflplus", "date": "", "season": season, "type": "regular", "label": label, "loc": loc, "ot": False,
                  "title": f"Bills {'vs.' if loc == 'home' else 'at'} {opp}", "opp": full(next(k for k, v in NICK.items() if v == opp), season),
-                 "oppShort": opp, "bills": r["Bills Pts"], "them": r["Opp Pts"], "players": [], "result": "NC",
+                 "oppShort": opp, "bills": int(r["Bills Pts"]), "them": int(r["Opp Pts"]), "players": [], "result": "NC",
                  "logo": LOGO[next(k for k, v in NICK.items() if v == opp)]}
             g["fr"] = g["opp"]
             sched = next((x for x in csv.DictReader(open(games_csv, encoding="utf-8")) if x["season"] == str(season)
@@ -217,11 +213,11 @@ if os.path.exists(SHEET):
             unmatched.append((season, week, opp)); continue
         g = m[0]
         g["summary"] = (r["Summary"] or "").strip()
-        if "Allen Line" in r: g["allen"] = (r["Allen Line"] or "").strip().strip("-").strip()
+        if r["Era"] == "Allen": g["allen"] = (r["Allen Line"] or "").strip().strip("-").strip()
         if r.get("QB Line"): g["qb"] = r["QB Line"].strip()
         h = hl.get(f"{season}|{week}|{opp}")
         if h: g["hl"] = {"id": h["id"], "secs": h["secs"]}
-    if unmatched: print("spreadsheet rows with no matching game:", unmatched, file=sys.stderr)
+    if unmatched: print("summaries.csv rows with no matching game:", unmatched, file=sys.stderr)
 
 # ---- NFL+ replay link (NFL's own "watch replay" sign-in/subscribe link, which redirects to the game) ----
 import urllib.parse
