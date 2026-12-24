@@ -178,19 +178,21 @@ SHEET = os.path.join(ROOT, "Bills_Josh_Allen_Games.xlsx")
 HL = os.path.join(ROOT, "tools", "highlights.json")
 if os.path.exists(SHEET):
     import openpyxl
-    ws = openpyxl.load_workbook(SHEET, data_only=True).worksheets[0]
-    hdr = [c.value for c in ws[1]]
-    sheet = [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]]
+    sheet = []
+    for ws in openpyxl.load_workbook(SHEET, data_only=True).worksheets:   # "Allen Era Games" + "Earlier Games"
+        hdr = [c.value for c in ws[1]]
+        sheet += [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]]
     hl = json.load(open(HL, encoding="utf-8")) if os.path.exists(HL) else {}
     RND = {"WC": "AFC Wild Card", "DIV": "AFC Divisional", "AFC": "AFC Championship"}
     ALIAS = {"Washington": {"Football Team", "Redskins", "Commanders"}, "Redskins": {"Redskins"}, "Commanders": {"Commanders"}}
     unmatched = []
     for r in sheet:
         season, week, opp = int(r["Season"]), str(r["Week"]), r["Opponent"]
-        label = f"Week {week}" if week.isdigit() else RND[week]
+        label = f"Week {week}" if week.isdigit() else RND.get(week)
         names = ALIAS.get(opp, {opp})
-        m = [g for g in games if g["season"] == season and g["label"] == label and g["oppShort"] in names]
-        if not m and r["Result"] == "NC":
+        m = [g for g in games if g["season"] == season and g["oppShort"] in names
+             and (g["label"] == label or (week == "SB" and g["type"] == "superbowl"))]
+        if not m and r["Result"] == "NC" and "Allen Line" in r:
             # Suspended/cancelled game (no final score in the schedule data): add a card for it.
             loc = "home" if r["Home/Away"] == "Home" else "away"
             g = {"src": "nflplus", "date": "", "season": season, "type": "regular", "label": label, "loc": loc, "ot": False,
@@ -215,7 +217,8 @@ if os.path.exists(SHEET):
             unmatched.append((season, week, opp)); continue
         g = m[0]
         g["summary"] = (r["Summary"] or "").strip()
-        g["allen"] = (r["Allen Line"] or "").strip().strip("-").strip()
+        if "Allen Line" in r: g["allen"] = (r["Allen Line"] or "").strip().strip("-").strip()
+        if r.get("QB Line"): g["qb"] = r["QB Line"].strip()
         h = hl.get(f"{season}|{week}|{opp}")
         if h: g["hl"] = {"id": h["id"], "secs": h["secs"]}
     if unmatched: print("spreadsheet rows with no matching game:", unmatched, file=sys.stderr)
