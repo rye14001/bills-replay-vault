@@ -1,13 +1,1 @@
-{
- "TESTxxxxxxx": {
-  "title": "TEST - ignore: pipeline check (Bills vs. Jets FULL GAME)",
-  "secs": 9000,
-  "season": null,
-  "week": null,
-  "opp": "NYJ",
-  "date": null,
-  "why": "test of the review pipeline",
-  "status": "rejected",
-  "issue": 1
- }
-}
+{}
