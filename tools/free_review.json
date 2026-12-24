@@ -8,6 +8,6 @@
   "date": null,
   "why": "test of the review pipeline",
   "status": "pending",
-  "issue": null
+  "issue": 1
  }
 }
