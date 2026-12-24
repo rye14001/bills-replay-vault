@@ -288,6 +288,7 @@
             ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : `<p class="summary none">No game summary yet.</p>`}
             <dl class="statline">
               ${g.allen ? `<dt>Josh Allen</dt><dd>${esc(g.allen)}</dd>` : ""}
+              ${g.qb ? `<dt>${esc(g.qb.split(":")[0])}</dt><dd>${esc(g.qb.split(":").slice(1).join(":").trim() || "")}</dd>` : ""}
               <dt>Result</dt><dd>${RESULT_WORD[g.result]}${g.ot ? " (OT)" : ""}, ${g.bills}–${g.them}</dd>
               <dt>Where</dt><dd>${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}${g.loc === "neutral" ? " (neutral site)" : ""}</dd>
               ${g.players.length ? `<dt>Key players</dt><dd>${esc(g.players.join(", "))}</dd>` : ""}

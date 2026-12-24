@@ -20,8 +20,9 @@ A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games th
 
 The script downloads nflverse data into `tools/.cache/` and checks every NFL.com link.
 
-Game summaries and Allen stat lines come from `Bills_Josh_Allen_Games.xlsx`. Highlight videos are looked up on the NFL's YouTube channel and saved in `tools/highlights.json` (hand-edit to fix a match):
+Game summaries and stat lines come from `Bills_Josh_Allen_Games.xlsx` (sheets "Allen Era Games" and "Earlier Games"). `tools/make_summaries.py` adds a row for any replay missing from the workbook, written from nflverse play-by-play and stats; it never changes rows that are already there, so hand edits stick. Highlight videos are looked up on the NFL's YouTube channel and saved in `tools/highlights.json` (hand-edit to fix a match):
 
+    python tools/make_summaries.py       # only adds games not already in the workbook
     python tools/find_highlights.py      # only searches games not already in highlights.json
     python tools/build_games.py
 

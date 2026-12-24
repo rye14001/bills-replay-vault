@@ -22,7 +22,9 @@ window.GAMES = [
   ],
   "dur": "2:52:16",
   "src": "youtube",
-  "fr": "Cleveland Browns"
+  "fr": "Cleveland Browns",
+  "summary": "Kelly threw for 405 yds and 4 TD in a back-and-forth shootout; Thurman Thomas caught 13 passes. Ronnie Harmon dropped a go-ahead TD in the end zone and Clay Matthews intercepted Kelly in the final seconds.",
+  "qb": "Jim Kelly: 405 yds, 4 TD"
  },
  {
   "id": "JdLBeM9cvhY",
@@ -44,7 +46,8 @@ window.GAMES = [
   ],
   "dur": "2:31:52",
   "src": "youtube",
-  "fr": "Miami Dolphins"
+  "fr": "Miami Dolphins",
+  "summary": "Kelly outdueled Dan Marino in a snowy shootout at Rich Stadium. Buffalo's no-huddle K-Gun offense piled up 44 points to send the Bills to the AFC Championship."
  },
  {
   "id": "6DsO7n52GcI",
@@ -68,7 +71,8 @@ window.GAMES = [
   ],
   "dur": "1:59:47",
   "src": "youtube",
-  "fr": "Las Vegas Raiders"
+  "fr": "Las Vegas Raiders",
+  "summary": "Buffalo led 41-3 at halftime. Darryl Talley returned an interception for a TD as the Bills clinched their first Super Bowl trip."
  },
  {
   "id": "XxsZf9G_W14",
@@ -91,7 +95,8 @@ window.GAMES = [
   ],
   "dur": "1:59:57",
   "src": "youtube",
-  "fr": "New York Giants"
+  "fr": "New York Giants",
+  "summary": "Scott Norwood's 47-yd FG try sailed wide right with 4 sec left. The Giants held the ball for over 40 minutes and Ottis Anderson won MVP; Bruce Smith sacked Jeff Hostetler for a safety."
  },
  {
   "id": "Y1kipcNnlpQ",
@@ -113,7 +118,9 @@ window.GAMES = [
   ],
   "dur": "2:08:13",
   "src": "youtube",
-  "fr": "San Francisco 49ers"
+  "fr": "San Francisco 49ers",
+  "summary": "First NFL game in which neither team punted. Kelly threw for 403 yds and Steve Young answered with 449; the teams combined for more than 1,000 yds of offense.",
+  "qb": "Jim Kelly: 403 yds, 3 TD"
  },
  {
   "id": "7NwCCrzarZs",
@@ -137,7 +144,9 @@ window.GAMES = [
   ],
   "dur": "2:30:48",
   "src": "youtube",
-  "fr": "Tennessee Titans"
+  "fr": "Tennessee Titans",
+  "summary": "Down 35-3 early in the 3rd quarter, backup Frank Reich threw 4 second-half TDs, 3 to Andre Reed. Nate Odomes picked off Warren Moon in OT and Steve Christie's 32-yd FG won it, then the biggest comeback in NFL history.",
+  "qb": "Frank Reich: 21/34, 289 yds, 4 TD, 1 INT"
  },
  {
   "id": "qMmcIR9maQs",
@@ -161,7 +170,8 @@ window.GAMES = [
   ],
   "dur": "2:13:24",
   "src": "youtube",
-  "fr": "Dallas Cowboys"
+  "fr": "Dallas Cowboys",
+  "summary": "Buffalo turned it over a Super Bowl-record nine times. Kelly left hurt in the 2nd quarter and Frank Reich finished; Don Beebe chased down Leon Lett to knock away a sure fumble-return TD."
  },
  {
   "id": "eoE0VLUz00o",
@@ -184,7 +194,8 @@ window.GAMES = [
   ],
   "dur": "2:10:37",
   "src": "youtube",
-  "fr": "Tennessee Titans"
+  "fr": "Tennessee Titans",
+  "summary": "Steve Christie's FG put Buffalo up 16-15 with 16 sec left. On the kickoff, Frank Wycheck's cross-field lateral to Kevin Dyson went 75 yds for the winning TD: the Music City Miracle. Rob Johnson started over Doug Flutie."
  },
  {
   "src": "nflplus",
@@ -207,6 +218,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2009-reg-1",
+  "summary": "Brady's 16-yd TD pass to Benjamin Watson with 0:55 left beat Buffalo after the Bills led by 11. Jackson 5-83, TD; Schobel INT, TD. Tom Brady threw for 378. Fell to 0-1.",
+  "qb": "Trent Edwards: 15/25, 212 yds, 2 TD, 0 INT; 25 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2009-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+1&upsellType=replay-card"
  },
  {
@@ -232,6 +245,8 @@ window.GAMES = [
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2009-reg-2",
+  "summary": "Edwards' 32-yd TD pass to Lee Evans in the 1st quarter put Buffalo ahead for good. Jackson 163 rush yds; Whitner INT, TD; Scott INT. Moved to 1-1.",
+  "qb": "Trent Edwards: 21/31, 230 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2009-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+2&upsellType=replay-card"
  },
  {
@@ -255,6 +270,8 @@ window.GAMES = [
   "logo": "no",
   "fr": "New Orleans Saints",
   "url": "https://www.nfl.com/games/saints-at-bills-2009-reg-3",
+  "summary": "Trailed 10-7 at half before the Saints pulled away. Fell to 1-2.",
+  "qb": "Trent Edwards: 20/35, 156 yds, 0 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2009-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+3&upsellType=replay-card"
  },
  {
@@ -279,6 +296,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2009-reg-4",
+  "summary": "Trailed 17-3 at half and never threatened. Wilson 2 sacks. Fell to 1-3.",
+  "qb": "Trent Edwards: 14/26, 192 yds, 1 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2009-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+4&upsellType=replay-card"
  },
  {
@@ -302,6 +321,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/browns-at-bills-2009-reg-5",
+  "summary": "Billy Cundiff's 18-yd FG with 0:26 left beat Buffalo. Byrd INT. Fell to 1-4.",
+  "qb": "Trent Edwards: 16/31, 152 yds, 0 TD, 1 INT; 40 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2009-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+5&upsellType=replay-card"
  },
  {
@@ -328,6 +349,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2009-reg-6",
+  "summary": "Rian Lindell's 47-yd FG in overtime won it, capping a comeback from 13-3 down. Byrd 2 INT; Wilson INT. Thomas Jones ran for 210. Moved to 2-4.",
+  "qb": "Ryan Fitzpatrick: 10/25, 116 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2009-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+6&upsellType=replay-card"
  },
  {
@@ -353,6 +376,8 @@ window.GAMES = [
   "logo": "car",
   "fr": "Carolina Panthers",
   "url": "https://www.nfl.com/games/bills-at-panthers-2009-reg-7",
+  "summary": "Marshawn Lynch's 7-yd TD run in the 1st quarter put Buffalo ahead for good. Byrd 2 INT; Wilson INT. Jake Delhomme threw for 325. Moved to 3-4.",
+  "qb": "Ryan Fitzpatrick: 11/22, 123 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2009-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+7&upsellType=replay-card"
  },
  {
@@ -376,6 +401,8 @@ window.GAMES = [
   "logo": "hou",
   "fr": "Houston Texans",
   "url": "https://www.nfl.com/games/texans-at-bills-2009-reg-8",
+  "summary": "Led 10-6 at half, then the Texans took over. Byrd 2 INT. Fell to 3-5.",
+  "qb": "Ryan Fitzpatrick: 15/23, 117 yds, 0 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2009-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+8&upsellType=replay-card"
  },
  {
@@ -401,6 +428,8 @@ window.GAMES = [
   "logo": "ten",
   "fr": "Tennessee Titans",
   "url": "https://www.nfl.com/games/bills-at-titans-2009-reg-10",
+  "summary": "Trailed 17-14 at half before the Titans pulled away. Owens 3-85; Evans 2 TD; Byrd INT. Chris Johnson ran for 132. Fell to 3-6.",
+  "qb": "Trent Edwards: 18/28, 185 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2009-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+10&upsellType=replay-card"
  },
  {
@@ -424,6 +453,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/bills-at-jaguars-2009-reg-11",
+  "summary": "Garrard's 3-yd TD pass to Mike Sims-Walker with 1:02 left beat Buffalo. Owens 9-197, TD; Wilson INT. Fell to 3-7.",
+  "qb": "Ryan Fitzpatrick: 18/31, 297 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2009-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+11&upsellType=replay-card"
  },
  {
@@ -450,6 +481,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2009-reg-12",
+  "summary": "Rian Lindell's 56-yd FG in the 4th quarter put Buffalo ahead for good. Owens 5-96, TD; Draft INT; Florence INT. Moved to 4-7.",
+  "qb": "Ryan Fitzpatrick: 17/26, 246 yds, 1 TD, 1 INT; 50 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2009-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+12&upsellType=replay-card"
  },
  {
@@ -473,6 +506,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2009-reg-13",
+  "summary": "Sanchez's 13-yd TD pass to Braylon Edwards in the 2nd quarter put the Jets ahead for good. Williams 2 sacks. Fell to 4-8.",
+  "qb": "Ryan Fitzpatrick: 9/23, 98 yds, 0 TD, 1 INT; 32 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2009-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+13&upsellType=replay-card"
  },
  {
@@ -499,6 +534,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/bills-at-chiefs-2009-reg-14",
+  "summary": "Fitzpatrick's 9-yd TD pass to Terrell Owens in the 1st quarter put Buffalo ahead for good. Jackson 99 rush yds; McGee INT; Wilson INT. Jamaal Charles ran for 143. Moved to 5-8.",
+  "qb": "Ryan Fitzpatrick: 12/20, 86 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2009-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+14&upsellType=replay-card"
  },
  {
@@ -523,6 +560,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2009-reg-15",
+  "summary": "Brady's 13-yd TD pass to Randy Moss in the 2nd quarter put the Patriots ahead for good. Jackson 80 rush yds; Posluszny INT. Fell to 5-9.",
+  "qb": "Ryan Fitzpatrick: 17/25, 178 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2009-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+15&upsellType=replay-card"
  },
  {
@@ -546,6 +585,8 @@ window.GAMES = [
   "logo": "atl",
   "fr": "Atlanta Falcons",
   "url": "https://www.nfl.com/games/bills-at-falcons-2009-reg-16",
+  "summary": "Trailed 10-0 at half before the Falcons pulled away. Schobel 3 sacks. Fell to 5-10.",
+  "qb": "Brian Brohm: 17/29, 146 yds, 0 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2009-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+16&upsellType=replay-card"
  },
  {
@@ -570,6 +611,8 @@ window.GAMES = [
   "logo": "ind",
   "fr": "Indianapolis Colts",
   "url": "https://www.nfl.com/games/colts-at-bills-2009-reg-17",
+  "summary": "Led 24-7 at half and rolled. Jackson 212 rush yds; Harris 2 INT. Moved to 6-10.",
+  "qb": "Ryan Fitzpatrick: 16/25, 155 yds, 3 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2009-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+17&upsellType=replay-card"
  },
  {
@@ -592,6 +635,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2010-reg-1",
+  "summary": "Dan Carpenter's 32-yd FG in the 1st quarter put the Dolphins ahead for good. Fell to 0-1.",
+  "qb": "Trent Edwards: 18/34, 139 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2010-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+1&upsellType=replay-card"
  },
  {
@@ -614,6 +659,8 @@ window.GAMES = [
   "logo": "gb",
   "fr": "Green Bay Packers",
   "url": "https://www.nfl.com/games/bills-at-packers-2010-reg-2",
+  "summary": "Trailed 13-7 at half before the Packers pulled away. Fell to 0-2.",
+  "qb": "Trent Edwards: 11/18, 102 yds, 0 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2010-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+2&upsellType=replay-card"
  },
  {
@@ -637,6 +684,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2010-reg-3",
+  "summary": "Stephen Gostkowski's 43-yd FG in the 2nd quarter put the Patriots ahead for good. Parrish 5-83; Spiller return TD. Fell to 0-3.",
+  "qb": "Ryan Fitzpatrick: 20/28, 247 yds, 2 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2010-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+3&upsellType=replay-card"
  },
  {
@@ -659,6 +708,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2010-reg-4",
+  "summary": "Trailed 17-7 at half before the Jets pulled away. LaDainian Tomlinson ran for 133. Fell to 0-4.",
+  "qb": "Ryan Fitzpatrick: 12/27, 128 yds, 2 TD, 0 INT; 74 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2010-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+4&upsellType=replay-card"
  },
  {
@@ -684,6 +735,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/jaguars-at-bills-2010-reg-5",
+  "summary": "Blew a 10-point lead. Evans 5-87, TD; Johnson 2 TD; Davis INT. Fell to 0-5.",
+  "qb": "Ryan Fitzpatrick: 20/30, 220 yds, 3 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2010-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+5&upsellType=replay-card"
  },
  {
@@ -708,6 +761,8 @@ window.GAMES = [
   "logo": "bal",
   "fr": "Baltimore Ravens",
   "url": "https://www.nfl.com/games/bills-at-ravens-2010-reg-7",
+  "summary": "Billy Cundiff's 38-yd FG in overtime beat Buffalo after the Bills led by 14. Johnson 8-158, TD; Evans 3 TD. Fell to 0-6.",
+  "qb": "Ryan Fitzpatrick: 29/43, 374 yds, 4 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2010-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+7&upsellType=replay-card"
  },
  {
@@ -732,6 +787,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/bills-at-chiefs-2010-reg-8",
+  "summary": "Ryan Succop's 35-yd FG in overtime beat Buffalo. Williams 2 sacks. Jamaal Charles ran for 177. Fell to 0-7.",
+  "qb": "Ryan Fitzpatrick: 24/48, 223 yds, 1 TD, 1 INT; 43 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2010-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+8&upsellType=replay-card"
  },
  {
@@ -754,6 +811,8 @@ window.GAMES = [
   "logo": "chi",
   "fr": "Chicago Bears",
   "url": "https://www.nfl.com/games/bears-at-bills-2010-reg-9",
+  "summary": "Cutler's 2-yd TD pass to Earl Bennett in the 4th quarter put the Bears ahead for good. Johnson 11-145. Fell to 0-8.",
+  "qb": "Ryan Fitzpatrick: 31/51, 299 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2010-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+9&upsellType=replay-card"
  },
  {
@@ -778,6 +837,8 @@ window.GAMES = [
   "logo": "det",
   "fr": "Detroit Lions",
   "url": "https://www.nfl.com/games/lions-at-bills-2010-reg-10",
+  "summary": "A Fred Jackson TD plunge in the 2nd quarter put Buffalo ahead for good. Jackson 133 rush yds, TD; Edwards INT. Shaun Hill threw for 323. Moved to 1-8.",
+  "qb": "Ryan Fitzpatrick: 12/24, 146 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2010-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+10&upsellType=replay-card"
  },
  {
@@ -803,6 +864,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bills-at-bengals-2010-reg-11",
+  "summary": "Rallied from 28-7 down to win. Jackson 116 rush yds, 2 TD; Johnson 8-137, 3 TD; Florence INT; Wilson INT. Moved to 2-8.",
+  "qb": "Ryan Fitzpatrick: 21/34, 316 yds, 4 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2010-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+11&upsellType=replay-card"
  },
  {
@@ -826,6 +889,8 @@ window.GAMES = [
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
   "url": "https://www.nfl.com/games/steelers-at-bills-2010-reg-12",
+  "summary": "Shaun Suisham's 41-yd FG in overtime beat Buffalo. Jackson 5-104, TD; Williams 2 sacks. Rashard Mendenhall ran for 151. Fell to 2-9.",
+  "qb": "Ryan Fitzpatrick: 23/45, 265 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2010-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+12&upsellType=replay-card"
  },
  {
@@ -852,6 +917,8 @@ window.GAMES = [
   "logo": "min",
   "fr": "Minnesota Vikings",
   "url": "https://www.nfl.com/games/bills-at-vikings-2010-reg-13",
+  "summary": "Trailed 31-7 at half and never threatened. Florence 2 INT, TD; Whitner INT. Fell to 2-10.",
+  "qb": "Ryan Fitzpatrick: 15/25, 158 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2010-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+13&upsellType=replay-card"
  },
  {
@@ -876,6 +943,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/browns-at-bills-2010-reg-14",
+  "summary": "Fitzpatrick's 11-yd TD pass to David Nelson in the 2nd quarter put Buffalo ahead for good. Jackson 112 rush yds; McKelvin INT. Moved to 3-10.",
+  "qb": "Ryan Fitzpatrick: 14/23, 142 yds, 1 TD, 0 INT; 49 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2010-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+14&upsellType=replay-card"
  },
  {
@@ -899,6 +968,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2010-reg-15",
+  "summary": "Fitzpatrick's 18-yd TD pass to David Nelson in the 2nd quarter put Buffalo ahead for good. Wilson INT. Moved to 4-10.",
+  "qb": "Ryan Fitzpatrick: 16/26, 223 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2010-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+15&upsellType=replay-card"
  },
  {
@@ -922,6 +993,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2010-reg-16",
+  "summary": "Trailed 24-3 at half and never threatened. Jackson 81 rush yds. Fell to 4-11.",
+  "qb": "Ryan Fitzpatrick: 18/37, 251 yds, 0 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2010-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+16&upsellType=replay-card"
  },
  {
@@ -945,6 +1018,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2010-reg-17",
+  "summary": "Trailed 17-0 at half and never threatened. Byrd INT, TD. Joe McKnight ran for 158. Fell to 4-12.",
+  "qb": "Brian Brohm: 10/23, 106 yds, 0 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2010-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+17&upsellType=replay-card"
  },
  {
@@ -970,6 +1045,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/bills-at-chiefs-2011-reg-1",
+  "summary": "Led 20-7 at half and pulled away. Jackson 112 rush yds; Chandler 2 TD; Florence INT. Moved to 1-0.",
+  "qb": "Ryan Fitzpatrick: 17/25, 208 yds, 4 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2011-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+1&upsellType=replay-card"
  },
  {
@@ -994,6 +1071,8 @@ window.GAMES = [
   "logo": "lv",
   "fr": "Las Vegas Raiders",
   "url": "https://www.nfl.com/games/raiders-at-bills-2011-reg-2",
+  "summary": "Fitzpatrick's 6-yd TD pass to David Nelson with 0:18 left won it, capping a comeback from 21-3 down. Jackson 117 rush yds, 2 TD; Johnson 8-96, TD; Searcy INT. Moved to 2-0.",
+  "qb": "Ryan Fitzpatrick: 28/46, 264 yds, 3 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2011-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+2&upsellType=replay-card"
  },
  {
@@ -1018,7 +1097,9 @@ window.GAMES = [
   ],
   "dur": "2:26:04",
   "src": "youtube",
-  "fr": "New England Patriots"
+  "fr": "New England Patriots",
+  "summary": "Rian Lindell's 28-yd FG with 0:03 left won it, capping a comeback from 21-0 down. Jones 5-101; Florence INT, TD; Scott INT. Tom Brady threw for 387. Moved to 3-0. Ended a 15-game losing streak to New England.",
+  "qb": "Ryan Fitzpatrick: 27/40, 369 yds, 2 TD, 2 INT"
  },
  {
   "src": "nflplus",
@@ -1043,6 +1124,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bills-at-bengals-2011-reg-4",
+  "summary": "Mike Nugent's 43-yd FG with 0:04 left beat Buffalo after the Bills led by 14. Scott INT, TD; Wilson INT. Fell to 3-1.",
+  "qb": "Ryan Fitzpatrick: 20/34, 199 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2011-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+4&upsellType=replay-card"
  },
  {
@@ -1068,6 +1151,8 @@ window.GAMES = [
   "logo": "phi",
   "fr": "Philadelphia Eagles",
   "url": "https://www.nfl.com/games/eagles-at-bills-2011-reg-5",
+  "summary": "Fitzpatrick's 6-yd TD pass to David Nelson in the 2nd quarter put Buffalo ahead for good. Jackson 111 rush yds, TD; 6-85 rec; Barnett 2 INT, TD; Wilson INT. Mike Vick threw for 315. Moved to 4-1.",
+  "qb": "Ryan Fitzpatrick: 21/27, 193 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2011-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+5&upsellType=replay-card"
  },
  {
@@ -1091,6 +1176,8 @@ window.GAMES = [
   "logo": "nyg",
   "fr": "New York Giants",
   "url": "https://www.nfl.com/games/bills-at-giants-2011-reg-6",
+  "summary": "Lawrence Tynes' 23-yd FG with 1:35 left beat Buffalo. Jackson 121 rush yds, TD. Fell to 4-2.",
+  "qb": "Ryan Fitzpatrick: 21/30, 244 yds, 2 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2011-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+6&upsellType=replay-card"
  },
  {
@@ -1117,6 +1204,8 @@ window.GAMES = [
   "logo": "wsh",
   "fr": "Washington Commanders",
   "url": "https://www.nfl.com/games/redskins-at-bills-2011-reg-8",
+  "summary": "Led 13-0 at half and pulled away. Jackson 120 rush yds; Chandler 2 TD; Byrd INT; Dareus 2.5 sacks. Moved to 5-2.",
+  "qb": "Ryan Fitzpatrick: 21/27, 262 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2011-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+8&upsellType=replay-card"
  },
  {
@@ -1141,6 +1230,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2011-reg-9",
+  "summary": "Nick Folk's 49-yd FG in the 2nd quarter put the Jets ahead for good. Jackson 82 rush yds; Johnson 3-84; Byrd INT. Fell to 5-3.",
+  "qb": "Ryan Fitzpatrick: 15/31, 191 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2011-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+9&upsellType=replay-card"
  },
  {
@@ -1164,6 +1255,8 @@ window.GAMES = [
   "logo": "dal",
   "fr": "Dallas Cowboys",
   "url": "https://www.nfl.com/games/bills-at-cowboys-2011-reg-10",
+  "summary": "Trailed 28-7 at half and never threatened. Jackson 114 rush yds. DeMarco Murray ran for 135. Fell to 5-4.",
+  "qb": "Ryan Fitzpatrick: 20/31, 146 yds, 1 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cowboys-2011-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DAL&homeTeamName=Cowboys&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+10&upsellType=replay-card"
  },
  {
@@ -1186,6 +1279,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2011-reg-11",
+  "summary": "Trailed 28-6 at half and never threatened. Fell to 5-5.",
+  "qb": "Ryan Fitzpatrick: 20/39, 209 yds, 0 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2011-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+11&upsellType=replay-card"
  },
  {
@@ -1210,6 +1305,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2011-reg-12",
+  "summary": "Sanchez's 16-yd TD pass to Santonio Holmes with 1:09 left beat Buffalo. Florence INT. Fell to 5-6.",
+  "qb": "Ryan Fitzpatrick: 26/39, 264 yds, 3 TD, 0 INT; 34 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2011-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+12&upsellType=replay-card"
  },
  {
@@ -1233,6 +1330,8 @@ window.GAMES = [
   "logo": "ten",
   "fr": "Tennessee Titans",
   "url": "https://www.nfl.com/games/titans-at-bills-2011-reg-13",
+  "summary": "Chris Johnson's 48-yd TD run in the 1st quarter put the Titans ahead for good. Spiller 83 rush yds, TD. Chris Johnson ran for 153. Fell to 5-7.",
+  "qb": "Ryan Fitzpatrick: 29/46, 288 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2011-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+13&upsellType=replay-card"
  },
  {
@@ -1256,6 +1355,8 @@ window.GAMES = [
   "logo": "lac",
   "fr": "Los Angeles Chargers",
   "url": "https://www.nfl.com/games/bills-at-chargers-2011-reg-14",
+  "summary": "Trailed 16-0 at half and never threatened. Johnson 4-116. Fell to 5-8.",
+  "qb": "Ryan Fitzpatrick: 13/34, 176 yds, 0 TD, 2 INT; 26 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2011-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SD&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+14&upsellType=replay-card"
  },
  {
@@ -1279,6 +1380,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2011-reg-15",
+  "summary": "Dan Carpenter's 20-yd FG in the 2nd quarter put the Dolphins ahead for good. Spiller 91 rush yds, TD; Johnson 5-82. Reggie Bush ran for 203. Fell to 5-9.",
+  "qb": "Ryan Fitzpatrick: 31/47, 316 yds, 2 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2011-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+15&upsellType=replay-card"
  },
  {
@@ -1305,6 +1408,8 @@ window.GAMES = [
   "logo": "den",
   "fr": "Denver Broncos",
   "url": "https://www.nfl.com/games/broncos-at-bills-2011-reg-16",
+  "summary": "Led 17-7 at half and pulled away. Spiller 111 rush yds, TD; Johnson 4-92; Byrd INT, TD; Kelsay 3 sacks. Moved to 6-9.",
+  "qb": "Ryan Fitzpatrick: 15/27, 196 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2011-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+16&upsellType=replay-card"
  },
  {
@@ -1330,6 +1435,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2011-reg-17",
+  "summary": "Blew a 21-point lead. Hagan 7-89; Heard 2 sacks; Barnett INT. Tom Brady threw for 338. Fell to 6-10.",
+  "qb": "Ryan Fitzpatrick: 29/46, 307 yds, 2 TD, 4 INT; 36 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2011-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+17&upsellType=replay-card"
  },
  {
@@ -1354,6 +1461,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2012-reg-1",
+  "summary": "Trailed 27-7 at half and never threatened. Spiller 169 rush yds, TD; Scott INT. Fell to 0-1.",
+  "qb": "Ryan Fitzpatrick: 18/32, 195 yds, 3 TD, 3 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2012-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+1&upsellType=replay-card"
  },
  {
@@ -1379,6 +1488,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/chiefs-at-bills-2012-reg-2",
+  "summary": "Led 21-0 at half and rolled. Spiller 123 rush yds, 2 TD; Williams 2 sacks; Byrd INT. Matt Cassel threw for 301. Moved to 1-1.",
+  "qb": "Ryan Fitzpatrick: 10/19, 178 yds, 2 TD, 0 INT; 34 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2012-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+2&upsellType=replay-card"
  },
  {
@@ -1404,6 +1515,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/bills-at-browns-2012-reg-3",
+  "summary": "Fitzpatrick's 9-yd TD pass to Trevor Graham in the 1st quarter put Buffalo ahead for good. Choice 91 rush yds; Scott INT; McKelvin INT. Moved to 2-1.",
+  "qb": "Ryan Fitzpatrick: 22/35, 208 yds, 3 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2012-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+3&upsellType=replay-card"
  },
  {
@@ -1427,6 +1540,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2012-reg-4",
+  "summary": "Blew a 14-point lead. Jones 2-90, TD; Chandler 2 TD. Tom Brady threw for 340. Fell to 2-2.",
+  "qb": "Ryan Fitzpatrick: 22/39, 350 yds, 4 TD, 4 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2012-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+4&upsellType=replay-card"
  },
  {
@@ -1449,6 +1564,8 @@ window.GAMES = [
   "logo": "sf",
   "fr": "San Francisco 49ers",
   "url": "https://www.nfl.com/games/bills-at-49ers-2012-reg-5",
+  "summary": "Trailed 17-3 at half and never threatened. Alex Smith threw for 303. Fell to 2-3.",
+  "qb": "Ryan Fitzpatrick: 16/26, 126 yds, 0 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2012-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+5&upsellType=replay-card"
  },
  {
@@ -1475,6 +1592,8 @@ window.GAMES = [
   "logo": "ari",
   "fr": "Arizona Cardinals",
   "url": "https://www.nfl.com/games/bills-at-cardinals-2012-reg-6",
+  "summary": "Rian Lindell's 25-yd FG in overtime won it. Spiller 88 rush yds, TD; Johnson 6-82; Byrd 2 INT; Barnett 2 sacks. Moved to 3-3.",
+  "qb": "Ryan Fitzpatrick: 18/32, 153 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2012-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+6&upsellType=replay-card"
  },
  {
@@ -1498,6 +1617,8 @@ window.GAMES = [
   "logo": "ten",
   "fr": "Tennessee Titans",
   "url": "https://www.nfl.com/games/titans-at-bills-2012-reg-7",
+  "summary": "Hasselbeck's 15-yd TD pass to Nate Washington with 1:08 left beat Buffalo. Smith return TD. Chris Johnson ran for 195. Fell to 3-4.",
+  "qb": "Ryan Fitzpatrick: 27/35, 225 yds, 3 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2012-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+7&upsellType=replay-card"
  },
  {
@@ -1520,6 +1641,8 @@ window.GAMES = [
   "logo": "hou",
   "fr": "Houston Texans",
   "url": "https://www.nfl.com/games/bills-at-texans-2012-reg-9",
+  "summary": "Schaub's 39-yd TD pass to Owen Daniels in the 1st quarter put the Texans ahead for good. Fell to 3-5.",
+  "qb": "Ryan Fitzpatrick: 25/38, 239 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2012-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+9&upsellType=replay-card"
  },
  {
@@ -1543,6 +1666,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2012-reg-10",
+  "summary": "Stephen Gostkowski's 43-yd FG in the 1st quarter put the Patriots ahead for good. Jackson 80 rush yds, 2 TD; Johnson 6-86. Fell to 3-6.",
+  "qb": "Ryan Fitzpatrick: 27/40, 337 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2012-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+10&upsellType=replay-card"
  },
  {
@@ -1568,6 +1693,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2012-reg-11",
+  "summary": "Leodis McKelvin's 79-yd punt return TD in the 1st quarter put Buffalo ahead for good. Spiller 91 rush yds; Scott INT; Byrd INT. Moved to 4-6.",
+  "qb": "Ryan Fitzpatrick: 17/27, 168 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2012-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+11&upsellType=replay-card"
  },
  {
@@ -1593,6 +1720,8 @@ window.GAMES = [
   "logo": "ind",
   "fr": "Indianapolis Colts",
   "url": "https://www.nfl.com/games/bills-at-colts-2012-reg-12",
+  "summary": "T.Y. Hilton's 75-yd punt return TD in the 1st quarter put the Colts ahead for good. Spiller 107 rush yds; Johnson 6-106; Williams 3 sacks; Rogers INT. Fell to 4-7.",
+  "qb": "Ryan Fitzpatrick: 17/33, 180 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2012-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+12&upsellType=replay-card"
  },
  {
@@ -1617,6 +1746,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/jaguars-at-bills-2012-reg-13",
+  "summary": "Fitzpatrick's 11-yd TD pass to Scott Chandler in the 2nd quarter put Buffalo ahead for good. Jackson 109 rush yds; Byrd INT. Moved to 5-7.",
+  "qb": "Ryan Fitzpatrick: 9/17, 112 yds, 2 TD, 1 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2012-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+13&upsellType=replay-card"
  },
  {
@@ -1640,6 +1771,8 @@ window.GAMES = [
   "logo": "lar",
   "fr": "Los Angeles Rams",
   "url": "https://www.nfl.com/games/rams-at-bills-2012-reg-14",
+  "summary": "Bradford's 13-yd TD pass to Brandon Gibson with 0:54 left beat Buffalo. Gilmore INT. Fell to 5-8.",
+  "qb": "Ryan Fitzpatrick: 25/33, 247 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2012-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=STL&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+14&upsellType=replay-card"
  },
  {
@@ -1663,6 +1796,8 @@ window.GAMES = [
   "logo": "sea",
   "fr": "Seattle Seahawks",
   "url": "https://www.nfl.com/games/seahawks-at-bills-2012-reg-15",
+  "summary": "Trailed 31-17 at half and never threatened. Spiller 103 rush yds, TD; Johnson 8-115, TD. Fell to 5-9.",
+  "qb": "Ryan Fitzpatrick: 21/38, 217 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2012-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+15&upsellType=replay-card"
  },
  {
@@ -1687,6 +1822,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2012-reg-16",
+  "summary": "Tannehill's 17-yd TD pass to Reggie Bush in the 1st quarter put the Dolphins ahead for good. Spiller 138 rush yds; Dareus 2 sacks. Fell to 5-10.",
+  "qb": "Ryan Fitzpatrick: 20/35, 240 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2012-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+16&upsellType=replay-card"
  },
  {
@@ -1711,6 +1848,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2012-reg-17",
+  "summary": "Led 14-9 at half and pulled away. Johnson 6-111; Scott INT, TD. Moved to 6-10.",
+  "qb": "Ryan Fitzpatrick: 12/26, 225 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2012-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+17&upsellType=replay-card"
  },
  {
@@ -1734,6 +1873,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2013-reg-1",
+  "summary": "Stephen Gostkowski's 35-yd FG with 0:09 left beat Buffalo. Rogers INT. Fell to 0-1.",
+  "qb": "EJ Manuel: 18/27, 150 yds, 2 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2013-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+1&upsellType=replay-card"
  },
  {
@@ -1759,6 +1900,8 @@ window.GAMES = [
   "logo": "car",
   "fr": "Carolina Panthers",
   "url": "https://www.nfl.com/games/panthers-at-bills-2013-reg-2",
+  "summary": "Manuel's 2-yd TD pass to Steve Johnson with 0:06 left won it. Spiller 103 rush yds; Johnson 8-111, TD; Williams 4.5 sacks; Alonso INT. Moved to 1-1.",
+  "qb": "EJ Manuel: 27/39, 296 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2013-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+2&upsellType=replay-card"
  },
  {
@@ -1784,6 +1927,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2013-reg-3",
+  "summary": "Smith's 69-yd TD pass to Santonio Holmes in the 4th quarter put the Jets ahead for good. Johnson 6-86; Leonhard INT; Alonso INT. Geno Smith threw for 331. Fell to 1-2.",
+  "qb": "EJ Manuel: 19/42, 243 yds, 1 TD, 0 INT; 40 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2013-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+3&upsellType=replay-card"
  },
  {
@@ -1810,6 +1955,8 @@ window.GAMES = [
   "logo": "bal",
   "fr": "Baltimore Ravens",
   "url": "https://www.nfl.com/games/ravens-at-bills-2013-reg-4",
+  "summary": "Manuel's 42-yd TD pass to Robert Woods in the 2nd quarter put Buffalo ahead for good. Jackson 87 rush yds, TD; Woods 4-80, TD; Williams 2 INT; Alonso 2 INT. Joe Flacco threw for 347. Moved to 2-2.",
+  "qb": "EJ Manuel: 10/22, 167 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2013-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+4&upsellType=replay-card"
  },
  {
@@ -1835,6 +1982,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/bills-at-browns-2013-reg-5",
+  "summary": "Blew a 10-point lead. Jackson 2 TD; Williams 2 sacks. Fell to 2-3.",
+  "qb": "Jeff Tuel: 8/20, 80 yds, 0 TD, 1 INT (Manuel also played)",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2013-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+5&upsellType=replay-card"
  },
  {
@@ -1859,6 +2008,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bengals-at-bills-2013-reg-6",
+  "summary": "Mike Nugent's 43-yd FG in overtime beat Buffalo. Leonhard INT. Andy Dalton threw for 337. Fell to 2-4.",
+  "qb": "Thad Lewis: 19/32, 216 yds, 2 TD, 0 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2013-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+6&upsellType=replay-card"
  },
  {
@@ -1884,6 +2035,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2013-reg-7",
+  "summary": "Dan Carpenter's 31-yd FG with 0:36 left won it. Robey-Coleman INT, TD; Williams 2 sacks. Moved to 3-4.",
+  "qb": "Thad Lewis: 21/32, 202 yds, 0 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2013-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+7&upsellType=replay-card"
  },
  {
@@ -1907,6 +2060,8 @@ window.GAMES = [
   "logo": "no",
   "fr": "New Orleans Saints",
   "url": "https://www.nfl.com/games/bills-at-saints-2013-reg-8",
+  "summary": "Trailed 21-10 at half before the Saints pulled away. Drew Brees threw for 332. Fell to 3-5.",
+  "qb": "Thad Lewis: 22/39, 234 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2013-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+8&upsellType=replay-card"
  },
  {
@@ -1930,6 +2085,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/chiefs-at-bills-2013-reg-9",
+  "summary": "Tamba Hali's fumble return TD in the 4th quarter put the Chiefs ahead for good. Spiller 116 rush yds. Fell to 3-6.",
+  "qb": "Jeff Tuel: 18/39, 229 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2013-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+9&upsellType=replay-card"
  },
  {
@@ -1955,6 +2112,8 @@ window.GAMES = [
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
   "url": "https://www.nfl.com/games/bills-at-steelers-2013-reg-10",
+  "summary": "Roethlisberger's 5-yd TD pass to Jerricho Cotchery in the 2nd quarter put the Steelers ahead for good. Hughes 2 sacks; Byrd INT. Fell to 3-7.",
+  "qb": "EJ Manuel: 22/39, 155 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2013-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+10&upsellType=replay-card"
  },
  {
@@ -1980,6 +2139,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2013-reg-11",
+  "summary": "Led 20-0 at half and rolled. Goodwin 6-81, TD; Searcy INT, TD; Byrd 2 INT. Moved to 4-7.",
+  "qb": "EJ Manuel: 20/28, 245 yds, 2 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2013-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+11&upsellType=replay-card"
  },
  {
@@ -2005,6 +2166,8 @@ window.GAMES = [
   "logo": "atl",
   "fr": "Atlanta Falcons",
   "url": "https://www.nfl.com/games/falcons-at-bills-2013-reg-13",
+  "summary": "Matt Bryant's 36-yd FG in overtime beat Buffalo after the Bills led by 14. Spiller 149 rush yds, TD; Jackson 2 TD; Hughes 2 sacks. Matt Ryan threw for 311. Fell to 4-8.",
+  "qb": "EJ Manuel: 18/32, 210 yds, 1 TD, 0 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2013-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+13&upsellType=replay-card"
  },
  {
@@ -2029,6 +2192,8 @@ window.GAMES = [
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
   "url": "https://www.nfl.com/games/bills-at-buccaneers-2013-reg-14",
+  "summary": "Trailed 24-3 at half and never threatened. Byrd INT; Gilmore INT. Fell to 4-9.",
+  "qb": "EJ Manuel: 18/33, 184 yds, 0 TD, 4 INT; 29 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2013-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+14&upsellType=replay-card"
  },
  {
@@ -2054,6 +2219,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/bills-at-jaguars-2013-reg-15",
+  "summary": "Manuel's TD pass to Frank Summers in the 4th quarter put Buffalo ahead for good. Jackson 80 rush yds; Woods 5-82, TD; Williams INT; Gilmore INT. Moved to 5-9.",
+  "qb": "EJ Manuel: 17/24, 193 yds, 2 TD, 1 INT; 37 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2013-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+15&upsellType=replay-card"
  },
  {
@@ -2080,6 +2247,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2013-reg-16",
+  "summary": "Led 10-0 at half and pulled away. Jackson 105 rush yds, TD; Williams 2 sacks; Robey-Coleman 2 sacks. Moved to 6-9.",
+  "qb": "Thad Lewis: 15/25, 193 yds, 0 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2013-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+16&upsellType=replay-card"
  },
  {
@@ -2104,6 +2273,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2013-reg-17",
+  "summary": "Stephen Gostkowski's 35-yd FG in the 1st quarter put the Patriots ahead for good. Spiller 105 rush yds; Lawson INT. LeGarrette Blount ran for 189. Fell to 6-10.",
+  "qb": "Thad Lewis: 16/29, 247 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2013-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+17&upsellType=replay-card"
  },
  {
@@ -2129,6 +2300,8 @@ window.GAMES = [
   "logo": "chi",
   "fr": "Chicago Bears",
   "url": "https://www.nfl.com/games/bills-at-bears-2014-reg-1",
+  "summary": "Dan Carpenter's 27-yd FG in overtime won it. Williams INT; Graham INT. Jay Cutler threw for 349. Moved to 1-0.",
+  "qb": "EJ Manuel: 16/22, 173 yds, 1 TD, 1 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2014-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+1&upsellType=replay-card"
  },
  {
@@ -2153,6 +2326,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2014-reg-2",
+  "summary": "Led 9-0 at half and pulled away. Watkins 8-117, TD; McKelvin INT; Spiller return TD. Moved to 2-0.",
+  "qb": "EJ Manuel: 16/26, 202 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2014-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+2&upsellType=replay-card"
  },
  {
@@ -2175,6 +2350,8 @@ window.GAMES = [
   "logo": "lac",
   "fr": "Los Angeles Chargers",
   "url": "https://www.nfl.com/games/chargers-at-bills-2014-reg-3",
+  "summary": "Rivers' 3-yd TD pass to Eddie Royal in the 1st quarter put the Chargers ahead for good. Fell to 2-1.",
+  "qb": "EJ Manuel: 23/39, 238 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2014-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SD&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+3&upsellType=replay-card"
  },
  {
@@ -2200,6 +2377,8 @@ window.GAMES = [
   "logo": "hou",
   "fr": "Houston Texans",
   "url": "https://www.nfl.com/games/bills-at-texans-2014-reg-4",
+  "summary": "Blew a 10-point lead. Williams 2-84, TD; Bradham INT; McKelvin INT. Fell to 2-2.",
+  "qb": "EJ Manuel: 21/44, 225 yds, 2 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2014-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+4&upsellType=replay-card"
  },
  {
@@ -2226,6 +2405,8 @@ window.GAMES = [
   "logo": "det",
   "fr": "Detroit Lions",
   "url": "https://www.nfl.com/games/bills-at-lions-2014-reg-5",
+  "summary": "Dan Carpenter's 58-yd FG with 0:09 left won it, capping a comeback from 14-0 down. Watkins 7-87; Dareus 3 sacks; Hughes 2 sacks. Moved to 3-2.",
+  "qb": "Kyle Orton: 30/43, 308 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2014-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+5&upsellType=replay-card"
  },
  {
@@ -2248,6 +2429,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2014-reg-6",
+  "summary": "Stephen Gostkowski's 42-yd FG in the 2nd quarter put the Patriots ahead for good. Chandler 6-105. Tom Brady threw for 361. Fell to 3-3.",
+  "qb": "Kyle Orton: 24/38, 299 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2014-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+6&upsellType=replay-card"
  },
  {
@@ -2273,6 +2456,8 @@ window.GAMES = [
   "logo": "min",
   "fr": "Minnesota Vikings",
   "url": "https://www.nfl.com/games/vikings-at-bills-2014-reg-7",
+  "summary": "Orton's 2-yd TD pass to Sammy Watkins with 0:01 left won it. Watkins 9-122, 2 TD; McKelvin 2 INT; Dareus 2 sacks. Moved to 4-3.",
+  "qb": "Kyle Orton: 31/43, 283 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2014-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+7&upsellType=replay-card"
  },
  {
@@ -2299,6 +2484,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2014-reg-8",
+  "summary": "Led 24-17 at half and pulled away. Watkins 3-157, TD; Williams 2 sacks; Williams INT. Moved to 5-3.",
+  "qb": "Kyle Orton: 10/17, 238 yds, 4 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2014-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+8&upsellType=replay-card"
  },
  {
@@ -2324,6 +2511,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/chiefs-at-bills-2014-reg-10",
+  "summary": "Blew a 10-point lead. Dareus 3 sacks; Hughes 2 sacks. Fell to 5-4.",
+  "qb": "Kyle Orton: 29/48, 259 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2014-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+10&upsellType=replay-card"
  },
  {
@@ -2347,6 +2536,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2014-reg-11",
+  "summary": "Tannehill's 7-yd TD pass to Brandon Gibson in the 3rd quarter put the Dolphins ahead for good. Williams 3.5 sacks. Fell to 5-5.",
+  "qb": "Kyle Orton: 22/39, 193 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2014-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+11&upsellType=replay-card"
  },
  {
@@ -2373,6 +2564,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2014-reg-12",
+  "summary": "Led 14-3 at half and pulled away. Woods 9-118, TD; Williams 2 sacks; Hughes 2 sacks. Moved to 6-5.",
+  "qb": "Kyle Orton: 24/32, 230 yds, 2 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2014-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+12&upsellType=replay-card"
  },
  {
@@ -2397,6 +2590,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/browns-at-bills-2014-reg-13",
+  "summary": "Orton's 3-yd TD pass to Chris Hogan in the 3rd quarter put Buffalo ahead for good. Searcy 2 INT. Moved to 7-5.",
+  "qb": "Kyle Orton: 17/31, 190 yds, 1 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2014-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+13&upsellType=replay-card"
  },
  {
@@ -2421,6 +2616,8 @@ window.GAMES = [
   "logo": "den",
   "fr": "Denver Broncos",
   "url": "https://www.nfl.com/games/bills-at-broncos-2014-reg-14",
+  "summary": "C.J. Anderson's 6-yd TD run in the 1st quarter put the Broncos ahead for good. Watkins 7-127; Graham INT; Gilmore INT. Fell to 7-6.",
+  "qb": "Kyle Orton: 38/57, 355 yds, 1 TD, 2 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2014-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+14&upsellType=replay-card"
  },
  {
@@ -2445,6 +2642,8 @@ window.GAMES = [
   "logo": "gb",
   "fr": "Green Bay Packers",
   "url": "https://www.nfl.com/games/packers-at-bills-2014-reg-15",
+  "summary": "Dan Carpenter's 51-yd FG in the 3rd quarter put Buffalo ahead for good. Rambo 2 INT; Thigpen return TD. Moved to 8-6.",
+  "qb": "Kyle Orton: 14/27, 158 yds, 0 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2014-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+15&upsellType=replay-card"
  },
  {
@@ -2467,6 +2666,8 @@ window.GAMES = [
   "logo": "lv",
   "fr": "Las Vegas Raiders",
   "url": "https://www.nfl.com/games/bills-at-raiders-2014-reg-16",
+  "summary": "Sebastian Janikowski's 45-yd FG in the 2nd quarter put the Raiders ahead for good. Jackson 9-93. Fell to 8-7.",
+  "qb": "Kyle Orton: 32/49, 329 yds, 3 TD, 2 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2014-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+16&upsellType=replay-card"
  },
  {
@@ -2490,6 +2691,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2014-reg-17",
+  "summary": "Orton's 6-yd TD pass to Robert Woods in the 1st quarter put Buffalo ahead for good. Moved to 9-7.",
+  "qb": "Kyle Orton: 16/23, 176 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2014-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+17&upsellType=replay-card"
  },
  {
@@ -2515,6 +2718,8 @@ window.GAMES = [
   "logo": "ind",
   "fr": "Indianapolis Colts",
   "url": "https://www.nfl.com/games/colts-at-bills-2015-reg-1",
+  "summary": "Taylor's 51-yd TD pass to Percy Harvin in the 1st quarter put Buffalo ahead for good. Williams INT; Darby INT. Moved to 1-0.",
+  "qb": "Tyrod Taylor: 14/19, 195 yds, 1 TD, 0 INT; 41 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2015-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+1&upsellType=replay-card"
  },
  {
@@ -2538,6 +2743,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2015-reg-2",
+  "summary": "Dion Lewis' 6-yd TD run in the 1st quarter put the Patriots ahead for good. McCoy 89 rush yds. Tom Brady threw for 466. Fell to 1-1.",
+  "qb": "Tyrod Taylor: 23/30, 242 yds, 3 TD, 3 INT; 43 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2015-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+2&upsellType=replay-card"
  },
  {
@@ -2563,6 +2770,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2015-reg-3",
+  "summary": "Led 27-0 at half and rolled. Williams 110 rush yds, TD; Clay 5-82, TD; Brown 2 INT, TD; Darby INT. Moved to 2-1.",
+  "qb": "Tyrod Taylor: 21/29, 277 yds, 3 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2015-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+3&upsellType=replay-card"
  },
  {
@@ -2587,6 +2796,8 @@ window.GAMES = [
   "logo": "nyg",
   "fr": "New York Giants",
   "url": "https://www.nfl.com/games/giants-at-bills-2015-reg-4",
+  "summary": "Manning's 21-yd TD pass to Dwayne Harris in the 1st quarter put the Giants ahead for good. Clay 9-111; Gilmore INT. Fell to 2-2.",
+  "qb": "Tyrod Taylor: 28/42, 274 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2015-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+4&upsellType=replay-card"
  },
  {
@@ -2610,6 +2821,8 @@ window.GAMES = [
   "logo": "ten",
   "fr": "Tennessee Titans",
   "url": "https://www.nfl.com/games/bills-at-titans-2015-reg-5",
+  "summary": "Rallied from 10-0 down to win. Gilmore INT. Moved to 3-2.",
+  "qb": "Tyrod Taylor: 10/17, 109 yds, 1 TD, 0 INT; 76 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2015-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+5&upsellType=replay-card"
  },
  {
@@ -2633,6 +2846,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bengals-at-bills-2015-reg-6",
+  "summary": "Giovani Bernard's 17-yd TD run in the 2nd quarter put the Bengals ahead for good. McCoy 90 rush yds, TD. Fell to 3-3.",
+  "qb": "EJ Manuel: 28/42, 263 yds, 1 TD, 1 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2015-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+6&upsellType=replay-card"
  },
  {
@@ -2657,6 +2872,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/bills-at-jaguars-2015-reg-7",
+  "summary": "Bortles' 31-yd TD pass to Allen Hurns with 2:25 left beat Buffalo. Woods 9-84, TD; Graham INT, TD. Fell to 3-4.",
+  "qb": "EJ Manuel: 24/42, 298 yds, 2 TD, 2 INT; 38 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2015-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+7&upsellType=replay-card"
  },
  {
@@ -2682,6 +2899,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2015-reg-9",
+  "summary": "A safety in the 1st quarter put Buffalo ahead for good. McCoy 112 rush yds, TD; Watkins 8-168, TD; Williams 2 TD; Hughes 2 sacks. Ryan Tannehill threw for 307. Moved to 4-4.",
+  "qb": "Tyrod Taylor: 11/12, 181 yds, 1 TD, 0 INT; 44 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2015-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+9&upsellType=replay-card"
  },
  {
@@ -2707,6 +2926,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2015-reg-10",
+  "summary": "Duke Williams' 21-yd fumble return TD in the 2nd quarter put Buffalo ahead for good. McCoy 112 rush yds; Graham INT; Rambo INT. Moved to 5-4.",
+  "qb": "Tyrod Taylor: 17/27, 158 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2015-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+10&upsellType=replay-card"
  },
  {
@@ -2731,6 +2952,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2015-reg-11",
+  "summary": "James White's 6-yd TD run in the 3rd quarter put the Patriots ahead for good. McCoy 82 rush yds, TD; Hogan 6-95; Gilmore INT. Fell to 5-5.",
+  "qb": "Tyrod Taylor: 20/36, 233 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2015-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+11&upsellType=replay-card"
  },
  {
@@ -2754,6 +2977,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/bills-at-chiefs-2015-reg-12",
+  "summary": "Blew a 10-point lead. Watkins 6-158, 2 TD. Fell to 5-6.",
+  "qb": "Tyrod Taylor: 21/38, 291 yds, 3 TD, 0 INT; 46 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2015-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+12&upsellType=replay-card"
  },
  {
@@ -2778,6 +3003,8 @@ window.GAMES = [
   "logo": "hou",
   "fr": "Houston Texans",
   "url": "https://www.nfl.com/games/texans-at-bills-2015-reg-13",
+  "summary": "Taylor's 40-yd TD pass to Charles Clay with 2:00 left won it. McCoy 112 rush yds; Watkins 3-109, TD; Easley INT. Moved to 6-6.",
+  "qb": "Tyrod Taylor: 11/21, 211 yds, 3 TD, 0 INT; 28 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2015-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+13&upsellType=replay-card"
  },
  {
@@ -2802,6 +3029,8 @@ window.GAMES = [
   "logo": "phi",
   "fr": "Philadelphia Eagles",
   "url": "https://www.nfl.com/games/bills-at-eagles-2015-reg-14",
+  "summary": "Caleb Sturgis' 30-yd FG in the 4th quarter put the Eagles ahead for good. Woods 5-106; McKelvin INT. Fell to 6-7.",
+  "qb": "Tyrod Taylor: 19/36, 268 yds, 1 TD, 1 INT; 53 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-eagles-2015-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PHI&homeTeamName=Eagles&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+14&upsellType=replay-card"
  },
  {
@@ -2825,6 +3054,8 @@ window.GAMES = [
   "logo": "wsh",
   "fr": "Washington Commanders",
   "url": "https://www.nfl.com/games/bills-at-redskins-2015-reg-15",
+  "summary": "Cousins' 3-yd TD pass to Jordan Reed in the 1st quarter put the Redskins ahead for good. Gillislee 81 rush yds, TD; Watkins 5-111, 2 TD. Kirk Cousins threw for 319. Fell to 6-8.",
+  "qb": "Tyrod Taylor: 16/27, 235 yds, 2 TD, 0 INT; 79 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-redskins-2015-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Redskins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+15&upsellType=replay-card"
  },
  {
@@ -2849,6 +3080,8 @@ window.GAMES = [
   "logo": "dal",
   "fr": "Dallas Cowboys",
   "url": "https://www.nfl.com/games/cowboys-at-bills-2015-reg-16",
+  "summary": "Dan Carpenter's 32-yd FG in the 3rd quarter put Buffalo ahead for good. Gillislee 93 rush yds, TD; Watkins 5-84; Tarpley INT. Moved to 7-8.",
+  "qb": "Tyrod Taylor: 13/18, 179 yds, 0 TD, 1 INT; 67 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2015-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+16&upsellType=replay-card"
  },
  {
@@ -2874,6 +3107,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2015-reg-17",
+  "summary": "Tyrod Taylor's 18-yd TD run in the 1st quarter put Buffalo ahead for good. Watkins 11-136; Lawson INT; McKelvin INT. Moved to 8-8.",
+  "qb": "Tyrod Taylor: 18/28, 182 yds, 0 TD, 0 INT; 51 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2015-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+17&upsellType=replay-card"
  },
  {
@@ -2898,6 +3133,8 @@ window.GAMES = [
   "logo": "bal",
   "fr": "Baltimore Ravens",
   "url": "https://www.nfl.com/games/bills-at-ravens-2016-reg-1",
+  "summary": "Justin Tucker's 50-yd FG in the 1st quarter put the Ravens ahead for good. Hughes 2 sacks. Fell to 0-1.",
+  "qb": "Tyrod Taylor: 15/22, 111 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2016-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+1&upsellType=replay-card"
  },
  {
@@ -2921,6 +3158,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2016-reg-2",
+  "summary": "Matt Forte's 3-yd TD run in the 3rd quarter put the Jets ahead for good. Goodwin 2-112, TD. Ryan Fitzpatrick threw for 374. Fell to 0-2.",
+  "qb": "Tyrod Taylor: 18/30, 297 yds, 3 TD, 1 INT; 25 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2016-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+2&upsellType=replay-card"
  },
  {
@@ -2947,6 +3186,8 @@ window.GAMES = [
   "logo": "ari",
   "fr": "Arizona Cardinals",
   "url": "https://www.nfl.com/games/cardinals-at-bills-2016-reg-3",
+  "summary": "Dan Carpenter's 19-yd FG in the 1st quarter put Buffalo ahead for good. McCoy 110 rush yds, 2 TD; Gilmore 2 INT; Graham INT. Moved to 1-2.",
+  "qb": "Tyrod Taylor: 14/25, 119 yds, 0 TD, 1 INT; 76 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2016-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+3&upsellType=replay-card"
  },
  {
@@ -2970,6 +3211,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2016-reg-4",
+  "summary": "Taylor's 7-yd TD pass to LeSean McCoy in the 1st quarter put Buffalo ahead for good. Woods 7-89. Moved to 2-2.",
+  "qb": "Tyrod Taylor: 27/39, 246 yds, 1 TD, 0 INT; 28 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2016-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+4&upsellType=replay-card"
  },
  {
@@ -2995,6 +3238,8 @@ window.GAMES = [
   "logo": "lar",
   "fr": "Los Angeles Rams",
   "url": "https://www.nfl.com/games/bills-at-rams-2016-reg-5",
+  "summary": "Nickell Robey-Coleman's 41-yd interception return TD in the 3rd quarter put Buffalo ahead for good. McCoy 150 rush yds; Robey-Coleman 2 INT, TD; Alexander 3 sacks. Moved to 3-2.",
+  "qb": "Tyrod Taylor: 12/23, 124 yds, 2 TD, 0 INT; 28 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2016-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+5&upsellType=replay-card"
  },
  {
@@ -3018,6 +3263,8 @@ window.GAMES = [
   "logo": "sf",
   "fr": "San Francisco 49ers",
   "url": "https://www.nfl.com/games/49ers-at-bills-2016-reg-6",
+  "summary": "Led 17-13 at half and pulled away. McCoy 140 rush yds, 3 TD. Moved to 4-2.",
+  "qb": "Tyrod Taylor: 16/25, 179 yds, 2 TD, 0 INT; 68 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2016-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+6&upsellType=replay-card"
  },
  {
@@ -3040,6 +3287,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2016-reg-7",
+  "summary": "Blew an 11-point lead. Goodwin 4-93, TD. Jay Ajayi ran for 214. Fell to 4-3.",
+  "qb": "Tyrod Taylor: 14/28, 221 yds, 1 TD, 0 INT; 35 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2016-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+7&upsellType=replay-card"
  },
  {
@@ -3063,6 +3312,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2016-reg-8",
+  "summary": "Brady's 9-yd TD pass to Danny Amendola in the 1st quarter put the Patriots ahead for good. Gillislee 85 rush yds, TD. Tom Brady threw for 315. Fell to 4-4.",
+  "qb": "Tyrod Taylor: 19/38, 183 yds, 0 TD, 0 INT; 48 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2016-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+8&upsellType=replay-card"
  },
  {
@@ -3086,6 +3337,8 @@ window.GAMES = [
   "logo": "sea",
   "fr": "Seattle Seahawks",
   "url": "https://www.nfl.com/games/bills-at-seahawks-2016-reg-9",
+  "summary": "Christine Michael's 3-yd TD run in the 2nd quarter put the Seahawks ahead for good. McCoy 85 rush yds; Woods 10-162. Fell to 4-5.",
+  "qb": "Tyrod Taylor: 27/38, 289 yds, 1 TD, 1 INT; 43 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2016-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+9&upsellType=replay-card"
  },
  {
@@ -3110,6 +3363,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bills-at-bengals-2016-reg-11",
+  "summary": "Dan Carpenter's 54-yd FG in the 3rd quarter put Buffalo ahead for good. Gilmore 2 INT. Moved to 5-5.",
+  "qb": "Tyrod Taylor: 19/27, 166 yds, 0 TD, 1 INT; 39 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2016-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+11&upsellType=replay-card"
  },
  {
@@ -3134,6 +3389,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/jaguars-at-bills-2016-reg-12",
+  "summary": "Taylor's 16-yd TD pass to Justin Hunter in the 4th quarter put Buffalo ahead for good. McCoy 103 rush yds, 2 TD; Watkins 3-80; Dareus 2 sacks. Moved to 6-5.",
+  "qb": "Tyrod Taylor: 12/18, 166 yds, 1 TD, 0 INT; 38 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2016-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+12&upsellType=replay-card"
  },
  {
@@ -3157,6 +3414,8 @@ window.GAMES = [
   "logo": "lv",
   "fr": "Las Vegas Raiders",
   "url": "https://www.nfl.com/games/bills-at-raiders-2016-reg-13",
+  "summary": "Blew a 15-point lead. McCoy 130 rush yds; Gillislee 2 TD. Fell to 6-6.",
+  "qb": "Tyrod Taylor: 18/35, 191 yds, 0 TD, 1 INT; 30 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2016-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+13&upsellType=replay-card"
  },
  {
@@ -3182,6 +3441,8 @@ window.GAMES = [
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
   "url": "https://www.nfl.com/games/steelers-at-bills-2016-reg-14",
+  "summary": "Le'Veon Bell's 3-yd TD run in the 1st quarter put the Steelers ahead for good. McCoy 6-81; Alexander INT; Gilmore INT. Le'Veon Bell ran for 236. Fell to 6-7.",
+  "qb": "Tyrod Taylor: 15/25, 228 yds, 2 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2016-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+14&upsellType=replay-card"
  },
  {
@@ -3205,6 +3466,8 @@ window.GAMES = [
   "logo": "cle",
   "fr": "Cleveland Browns",
   "url": "https://www.nfl.com/games/browns-at-bills-2016-reg-15",
+  "summary": "Led 17-3 at half and rolled. McCoy 153 rush yds, 2 TD. Moved to 7-7.",
+  "qb": "Tyrod Taylor: 17/24, 174 yds, 1 TD, 0 INT; 49 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2016-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+15&upsellType=replay-card"
  },
  {
@@ -3230,6 +3493,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2016-reg-16",
+  "summary": "Andrew Franks' 27-yd FG in overtime beat Buffalo. McCoy 128 rush yds, TD; Watkins 7-154, TD; Clay 2 TD; White INT. Jay Ajayi ran for 206. Fell to 7-8.",
+  "qb": "Tyrod Taylor: 26/39, 329 yds, 3 TD, 0 INT; 60 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2016-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+16&upsellType=replay-card"
  },
  {
@@ -3253,6 +3518,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2016-reg-17",
+  "summary": "Trailed 10-3 at half before the Jets pulled away. Fell to 7-9.",
+  "qb": "EJ Manuel: 9/20, 86 yds, 0 TD, 0 INT (Jones also played)",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2016-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+17&upsellType=replay-card"
  },
  {
@@ -3278,6 +3545,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/jets-at-bills-2017-reg-1",
+  "summary": "Taylor's TD pass to Charles Clay in the 2nd quarter put Buffalo ahead for good. McCoy 110 rush yds; Poyer INT; Hyde INT. Moved to 1-0.",
+  "qb": "Tyrod Taylor: 16/28, 224 yds, 2 TD, 1 INT; 38 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2017-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+1&upsellType=replay-card"
  },
  {
@@ -3300,6 +3569,8 @@ window.GAMES = [
   "logo": "car",
   "fr": "Carolina Panthers",
   "url": "https://www.nfl.com/games/bills-at-panthers-2017-reg-2",
+  "summary": "Graham Gano's 34-yd FG in the 1st quarter put the Panthers ahead for good. Hughes 2 sacks. Fell to 1-1.",
+  "qb": "Tyrod Taylor: 17/25, 125 yds, 0 TD, 0 INT; 55 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2017-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+2&upsellType=replay-card"
  },
  {
@@ -3325,6 +3596,8 @@ window.GAMES = [
   "logo": "den",
   "fr": "Denver Broncos",
   "url": "https://www.nfl.com/games/broncos-at-bills-2017-reg-3",
+  "summary": "Taylor's 6-yd TD pass to Charles Clay in the 3rd quarter put Buffalo ahead for good. Gaines INT; White INT. Moved to 2-1.",
+  "qb": "Tyrod Taylor: 20/26, 213 yds, 2 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2017-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+3&upsellType=replay-card"
  },
  {
@@ -3349,6 +3622,8 @@ window.GAMES = [
   "logo": "atl",
   "fr": "Atlanta Falcons",
   "url": "https://www.nfl.com/games/bills-at-falcons-2017-reg-4",
+  "summary": "Steven Hauschka's 56-yd FG in the 4th quarter put Buffalo ahead for good. Clay 5-112; Hyde 2 INT. Moved to 3-1.",
+  "qb": "Tyrod Taylor: 12/20, 182 yds, 1 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2017-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+4&upsellType=replay-card"
  },
  {
@@ -3374,6 +3649,8 @@ window.GAMES = [
   "logo": "cin",
   "fr": "Cincinnati Bengals",
   "url": "https://www.nfl.com/games/bills-at-bengals-2017-reg-5",
+  "summary": "Joe Mixon's 5-yd TD run in the 4th quarter put the Bengals ahead for good. Hyde INT; Poyer INT. Andy Dalton threw for 328. Fell to 3-2.",
+  "qb": "Tyrod Taylor: 20/37, 166 yds, 1 TD, 1 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2017-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+5&upsellType=replay-card"
  },
  {
@@ -3398,6 +3675,8 @@ window.GAMES = [
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2017-reg-7",
+  "summary": "Steven Hauschka's 30-yd FG with 0:18 left won it. McCoy 91 rush yds, 2 TD; Thompson 4-107; Milano INT. Jameis Winston threw for 384. Moved to 4-2.",
+  "qb": "Tyrod Taylor: 20/33, 268 yds, 1 TD, 0 INT; 53 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2017-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+7&upsellType=replay-card"
  },
  {
@@ -3423,6 +3702,8 @@ window.GAMES = [
   "logo": "lv",
   "fr": "Las Vegas Raiders",
   "url": "https://www.nfl.com/games/raiders-at-bills-2017-reg-8",
+  "summary": "Led 14-7 at half and pulled away. McCoy 151 rush yds, TD; Hyde INT; Elston INT. Moved to 5-2.",
+  "qb": "Tyrod Taylor: 20/27, 165 yds, 1 TD, 0 INT; rush TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2017-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+8&upsellType=replay-card"
  },
  {
@@ -3445,6 +3726,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2017-reg-9",
+  "summary": "Chandler Catanzaro's 45-yd FG in the 2nd quarter put the Jets ahead for good. Thompson 7-81, TD. Fell to 5-3.",
+  "qb": "Tyrod Taylor: 29/40, 285 yds, 2 TD, 0 INT; 35 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2017-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+9&upsellType=replay-card"
  },
  {
@@ -3468,6 +3751,8 @@ window.GAMES = [
   "logo": "no",
   "fr": "New Orleans Saints",
   "url": "https://www.nfl.com/games/saints-at-bills-2017-reg-10",
+  "summary": "Trailed 17-3 at half and never threatened. Mark Ingram ran for 131. Fell to 5-4.",
+  "qb": "Tyrod Taylor: 9/18, 56 yds, 0 TD, 1 INT; 27 rush yds (Peterman also played)",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2017-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+10&upsellType=replay-card"
  },
  {
@@ -3491,6 +3776,8 @@ window.GAMES = [
   "logo": "lac",
   "fr": "Los Angeles Chargers",
   "url": "https://www.nfl.com/games/bills-at-chargers-2017-reg-11",
+  "summary": "Trailed 37-7 at half and never threatened. McCoy 114 rush yds, TD. Fell to 5-5.",
+  "qb": "Tyrod Taylor: 15/25, 158 yds, 1 TD, 0 INT; 38 rush yds, TD (Peterman also played)",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2017-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+11&upsellType=replay-card"
  },
  {
@@ -3515,6 +3802,8 @@ window.GAMES = [
   "logo": "kc",
   "fr": "Kansas City Chiefs",
   "url": "https://www.nfl.com/games/bills-at-chiefs-2017-reg-12",
+  "summary": "Taylor's 11-yd TD pass to Zay Jones in the 1st quarter put Buffalo ahead for good. White INT. Moved to 6-5.",
+  "qb": "Tyrod Taylor: 19/29, 183 yds, 1 TD, 0 INT; 27 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2017-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+12&upsellType=replay-card"
  },
  {
@@ -3538,6 +3827,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2017-reg-13",
+  "summary": "Trailed 9-3 at half before the Patriots pulled away. McCoy 93 rush yds; White INT. Fell to 6-6.",
+  "qb": "Tyrod Taylor: 9/18, 65 yds, 0 TD, 1 INT; 32 rush yds (Peterman also played)",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2017-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+13&upsellType=replay-card"
  },
  {
@@ -3561,7 +3852,9 @@ window.GAMES = [
   ],
   "dur": "2:22:03",
   "src": "youtube",
-  "fr": "Indianapolis Colts"
+  "fr": "Indianapolis Colts",
+  "summary": "LeSean McCoy's 21-yd TD run in overtime won it. McCoy 156 rush yds, TD. Frank Gore ran for 130. Moved to 7-6. Played in a lake-effect blizzard at New Era Field.",
+  "qb": "Nathan Peterman: 4/9, 36 yds, 1 TD, 0 INT"
  },
  {
   "src": "nflplus",
@@ -3587,6 +3880,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/dolphins-at-bills-2017-reg-15",
+  "summary": "LeSean McCoy's 4-yd TD run in the 1st quarter put Buffalo ahead for good. Wright INT; Poyer INT. Moved to 8-6.",
+  "qb": "Tyrod Taylor: 17/29, 224 yds, 1 TD, 0 INT; 42 rush yds, TD",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2017-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+15&upsellType=replay-card"
  },
  {
@@ -3611,6 +3906,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/bills-at-patriots-2017-reg-16",
+  "summary": "Tied 13-13 at half, then the Patriots took over. Thompson 4-91; Poyer INT, TD. Fell to 8-7.",
+  "qb": "Tyrod Taylor: 21/38, 281 yds, 0 TD, 0 INT",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2017-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+16&upsellType=replay-card"
  },
  {
@@ -3635,6 +3932,8 @@ window.GAMES = [
   "logo": "mia",
   "fr": "Miami Dolphins",
   "url": "https://www.nfl.com/games/bills-at-dolphins-2017-reg-17",
+  "summary": "Taylor's 26-yd TD pass to Nick O'Leary in the 1st quarter put Buffalo ahead for good. Poyer INT. Moved to 9-7.",
+  "qb": "Tyrod Taylor: 19/27, 204 yds, 1 TD, 0 INT; 35 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2017-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+17&upsellType=replay-card"
  },
  {
@@ -3657,6 +3956,8 @@ window.GAMES = [
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
   "url": "https://www.nfl.com/games/bills-at-jaguars-2017-post-1",
+  "summary": "Bortles' TD pass to Ben Koyack in the 3rd quarter put the Jaguars ahead for good. Season over.",
+  "qb": "Tyrod Taylor: 17/37, 134 yds, 0 TD, 1 INT; 27 rush yds",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2017-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3APOST+1&upsellType=replay-card"
  },
  {
@@ -3854,6 +4155,8 @@ window.GAMES = [
   "logo": "ind",
   "fr": "Indianapolis Colts",
   "url": "https://www.nfl.com/games/bills-at-colts-2018-reg-7",
+  "summary": "Derek Anderson started. Trailed 24-0 at half and never threatened. Ivory 81 rush yds. Fell to 2-5.",
+  "allen": "Did not play",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2018-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+7&upsellType=replay-card"
  },
  {
@@ -3877,6 +4180,8 @@ window.GAMES = [
   "logo": "ne",
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2018-reg-8",
+  "summary": "Derek Anderson started. Trailed 9-3 at half before the Patriots pulled away. McCoy 6-82; Alexander 2 sacks. Tom Brady threw for 324. Fell to 2-6.",
+  "allen": "Did not play",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2018-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+8&upsellType=replay-card"
  },
  {
@@ -3900,6 +4205,8 @@ window.GAMES = [
   "logo": "chi",
   "fr": "Chicago Bears",
   "url": "https://www.nfl.com/games/bears-at-bills-2018-reg-9",
+  "summary": "Nathan Peterman started. Trailed 28-0 at half and never threatened. White INT. Fell to 2-7.",
+  "allen": "Did not play",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2018-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+9&upsellType=replay-card"
  },
  {
@@ -3925,6 +4232,8 @@ window.GAMES = [
   "logo": "nyj",
   "fr": "New York Jets",
   "url": "https://www.nfl.com/games/bills-at-jets-2018-reg-10",
+  "summary": "Matt Barkley started. Led 31-3 at half and rolled. McCoy 113 rush yds, 2 TD; Foster 3-105; Hyde INT; Milano INT. Moved to 3-7.",
+  "allen": "Did not play",
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2018-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+10&upsellType=replay-card"
  },
  {
