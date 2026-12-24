@@ -245,8 +245,8 @@
   // Up to two side-by-side buttons: the free video(s) first, then the NFL+ full game.
   function buttons(g) {
     const b = [];
-    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span>Full game</span><small>free</small></a>`);
-    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span>Highlights</span><small>${fmtSecs(g.hl.secs)}</small></a>`);
+    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
+    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
     if (g.src !== "youtube" && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener"><span>Full game</span><span class="plus-tag">NFL+</span></a>`);
     return `<div class="btn-row">${b.join("")}</div>`;
   }
