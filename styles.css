@@ -164,14 +164,21 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
   border: 1px solid transparent; transition: background 0.2s, color 0.2s, box-shadow 0.2s, border-color 0.2s; }
 .btn { line-height: 1; }
 .btn > * { display: block; line-height: 1; }
-.btn-ico { flex-shrink: 0; }
-.btn small { font-size: 11px; font-weight: 600; opacity: 0.8; font-variant-numeric: tabular-nums; }
+/* Trim text boxes to cap height so flex centering lines up the letters themselves, not the font's padded line box. */
+.btn > span, .btn > small { text-box: trim-both cap alphabetic; }
+.btn-ico { flex-shrink: 0; width: 10px; height: 11px; }
+/* time / "free" / NFL+ are all pills of the same height, centered on the label */
+.btn small, .btn .plus-tag { display: inline-flex; align-items: center; justify-content: center; height: 18px; padding: 0 6px;
+  border-radius: 5px; font-size: 11px; font-weight: 700; letter-spacing: 0.02em; font-variant-numeric: tabular-nums; text-box: none; }
+.btn small { background: rgba(255,255,255,0.18); }
+.btn-free small { background: rgba(10,13,24,0.1); color: #3a4256; text-transform: uppercase; font-size: 10px; letter-spacing: 0.06em; }
+.btn-free:hover small { background: rgba(255,255,255,0.2); color: #fff; }
 .btn-free { background: #f4f6fb; color: #0a0d18; }
 .btn-hl { background: var(--red); color: #fff; }
 .btn-free:hover, .btn-hl:hover { background: linear-gradient(135deg, var(--red), var(--blue)); color: #fff; box-shadow: 0 6px 22px rgba(0, 51, 141, 0.45); }
 .btn-plus { background: rgba(255,255,255,0.04); color: #fff; border-color: rgba(255,255,255,0.3); }
 .btn-plus:hover { background: rgba(255,255,255,0.12); border-color: rgba(255,255,255,0.5); }
-.plus-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.04em; padding: 3px 5px; border-radius: 4px; background: #fff; color: #0a1a4a; }
+.plus-tag { font-size: 10px; font-weight: 800; letter-spacing: 0.04em; background: #fff; color: #0a1a4a; }
 .alt-link { font-size: 12px; color: #b7c8ff; text-decoration: underline; text-underline-offset: 2px; }
 .wl.NC { background: #c9cfdd; font-size: 10px; }
 
