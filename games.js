@@ -4157,6 +4157,10 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-colts-2018-reg-7",
   "summary": "Derek Anderson started. Trailed 24-0 at half and never threatened. Ivory 81 rush yds. Fell to 2-5.",
   "allen": "Did not play",
+  "hl": {
+   "id": "o0gd9Ytg4cY",
+   "secs": 521
+  },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2018-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+7&upsellType=replay-card"
  },
  {
@@ -4182,6 +4186,10 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2018-reg-8",
   "summary": "Derek Anderson started. Trailed 9-3 at half before the Patriots pulled away. McCoy 6-82; Alexander 2 sacks. Tom Brady threw for 324. Fell to 2-6.",
   "allen": "Did not play",
+  "hl": {
+   "id": "9jOzY38Wq3s",
+   "secs": 717
+  },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2018-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+8&upsellType=replay-card"
  },
  {
@@ -4207,6 +4215,10 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bears-at-bills-2018-reg-9",
   "summary": "Nathan Peterman started. Trailed 28-0 at half and never threatened. White INT. Fell to 2-7.",
   "allen": "Did not play",
+  "hl": {
+   "id": "wN7q0UaxrnQ",
+   "secs": 610
+  },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2018-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+9&upsellType=replay-card"
  },
  {
@@ -4234,6 +4246,10 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2018-reg-10",
   "summary": "Matt Barkley started. Led 31-3 at half and rolled. McCoy 113 rush yds, 2 TD; Foster 3-105; Hyde INT; Milano INT. Moved to 3-7.",
   "allen": "Did not play",
+  "hl": {
+   "id": "91PkPb7vJxQ",
+   "secs": 501
+  },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2018-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+10&upsellType=replay-card"
  },
  {

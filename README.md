@@ -26,6 +26,18 @@ Game summaries and stat lines live in `tools/summaries.csv` (opens in Excel; Era
     python tools/find_highlights.py      # only searches games not already in highlights.json
     python tools/build_games.py
 
+## Automatic updates
+`.github/workflows/update.yml` runs every Monday, Tuesday and Friday at 14:00 UTC (and on demand from the Actions tab → *Update replays* → *Run workflow*). It:
+
+1. adds an NFL+ card and a data-written summary row for each new Bills game (`make_summaries.py`),
+2. looks up the official NFL highlight video, retrying this season's misses (`find_highlights.py`),
+3. rebuilds `games.js`, verifies new NFL.com links (`build_games.py --check-links`),
+4. commits only if something changed, and redeploys GitHub Pages.
+
+Optional: add a repository secret `YT_API_KEY` (a YouTube Data API v3 key) so highlight search uses the official API instead of the @NFL search page.
+
+New free full-game uploads are still hand-picked in `tools/free_games.json`.
+
 ## Run locally
 Open `index.html` in a browser, or serve the folder: `python -m http.server`.
 

@@ -1,0 +1,64 @@
+name: Update replays
+
+# Adds new Bills games, writes their summaries, finds official NFL highlight videos,
+# rebuilds games.js and redeploys GitHub Pages. Only commits when something changed.
+on:
+  schedule:
+    - cron: "0 14 * * 1"   # Monday 14:00 UTC, after Sunday games
+    - cron: "0 14 * * 2"   # Tuesday, after Monday Night Football
+    - cron: "0 14 * * 5"   # Friday, after Thursday Night Football
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-replays
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Add summaries for new games
+        run: python tools/make_summaries.py
+
+      - name: Find official highlight videos
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+        run: python tools/find_highlights.py
+
+      - name: Rebuild games.js
+        run: python tools/build_games.py --check-links
+
+      - name: Commit and push if anything changed
+        id: commit
+        run: |
+          if git diff --quiet; then
+            echo "No new games or highlights."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          # new asset version so browsers fetch the fresh games.js
+          v=$(date -u +%Y%m%d%H%M%S)
+          sed -i -E "s/\?v=[0-9]+/?v=$v/g" index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Auto-update: new games, summaries and highlights"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Redeploy GitHub Pages
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

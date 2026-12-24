@@ -10,7 +10,7 @@ Pre-2009 classics (no play-by-play) use the short hand-written notes in CLASSICS
 
 Usage:  python tools/make_summaries.py      (then python tools/build_games.py)
 """
-import csv, gzip, json, os, sys, urllib.request
+import time, csv, gzip, json, os, sys, urllib.request
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -20,12 +20,16 @@ COLS = ["Era", "Season", "Week", "Opponent", "Home/Away", "Result", "Bills Pts",
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 os.makedirs(CACHE, exist_ok=True)
 
-def fetch(url, name):
+def fetch(url, name, max_age_h=None):
+    """Download once into tools/.cache; re-download when older than max_age_h (data that still changes)."""
     path = os.path.join(CACHE, name)
-    if not os.path.exists(path):
+    stale = max_age_h is not None and os.path.exists(path) and time.time() - os.path.getmtime(path) > max_age_h * 3600
+    if stale or not os.path.exists(path):
         print("downloading", name, file=sys.stderr)
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "replay-vault-build"})) as r, open(path, "wb") as f:
-            f.write(r.read())
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "replay-vault-build"}), timeout=120) as r:
+            data = r.read()
+        with open(path + ".part", "wb") as f: f.write(data)
+        os.replace(path + ".part", path)                 # never leave a half-written file behind
     return path
 
 NICK = {"ARI": "Cardinals", "ATL": "Falcons", "BAL": "Ravens", "BUF": "Bills", "CAR": "Panthers", "CHI": "Bears",
@@ -69,14 +73,17 @@ NOTES = {
 }
 
 # ---- load data -------------------------------------------------------------------------------------
-games_csv = fetch("https://github.com/nflverse/nfldata/raw/master/data/games.csv", "games.csv")
-sched = [r for r in csv.DictReader(open(games_csv, encoding="utf-8")) if "BUF" in (r["home_team"], r["away_team"]) and r["home_score"]]
+FRESH_H = 6
+games_csv = fetch("https://github.com/nflverse/nfldata/raw/master/data/games.csv", "games.csv", FRESH_H)
+all_buf = [r for r in csv.DictReader(open(games_csv, encoding="utf-8")) if "BUF" in (r["home_team"], r["away_team"])]
+CURRENT = max(int(r["season"]) for r in all_buf)
+sched = [r for r in all_buf if r["home_score"]]
 sched.sort(key=lambda r: r["gameday"])
 
 names, stats = {}, defaultdict(list)            # player_id -> display name; game_id -> stat rows (both teams)
 def load_stats(season):
     p = fetch(f"https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{season}.csv",
-              f"stats_player_week_{season}.csv")
+              f"stats_player_week_{season}.csv", FRESH_H if season == CURRENT else None)
     for s in csv.DictReader(open(p, encoding="utf-8")):
         names[s["player_id"]] = s["player_display_name"]
         if "BUF" in (s["team"], s["opponent_team"]): stats[s["game_id"]].append(s)
@@ -84,7 +91,7 @@ def load_stats(season):
 pbp = defaultdict(list)
 def load_pbp(season):
     p = fetch(f"https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_{season}.csv.gz",
-              f"play_by_play_{season}.csv.gz")
+              f"play_by_play_{season}.csv.gz", FRESH_H if season == CURRENT else None)
     with gzip.open(p, "rt", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             if "BUF" in (r["home_team"], r["away_team"]): pbp[r["game_id"]].append(r)
