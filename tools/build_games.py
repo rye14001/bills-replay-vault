@@ -7,7 +7,7 @@ Merges:
 Usage:  python tools/build_games.py [--check-links]
 Data files are cached in tools/.cache (git-ignored).
 """
-import csv, io, json, os, re, sys, urllib.request, concurrent.futures as cf
+import time, csv, io, json, os, re, sys, urllib.request, concurrent.futures as cf
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -15,12 +15,16 @@ CACHE = os.path.join(ROOT, "tools", ".cache")
 FIRST_NFLPLUS_SEASON = 2009
 os.makedirs(CACHE, exist_ok=True)
 
-def fetch(url, name):
+def fetch(url, name, max_age_h=None):
+    """Download once into tools/.cache; re-download when older than max_age_h (data that still changes)."""
     path = os.path.join(CACHE, name)
-    if not os.path.exists(path):
+    stale = max_age_h is not None and os.path.exists(path) and time.time() - os.path.getmtime(path) > max_age_h * 3600
+    if stale or not os.path.exists(path):
         print("downloading", name, file=sys.stderr)
-        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "replay-vault-build"})) as r, open(path, "wb") as f:
-            f.write(r.read())
+        with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "replay-vault-build"}), timeout=120) as r:
+            data = r.read()
+        with open(path + ".part", "wb") as f: f.write(data)
+        os.replace(path + ".part", path)                 # never leave a half-written file behind
     return path
 
 # ---- team names -------------------------------------------------------------
@@ -65,14 +69,16 @@ def slug_variants(team, season):
     return ["commanders", "washington", "redskins", "football-team", "washington-football-team"]
 
 # ---- load nflverse ----------------------------------------------------------
-games_csv = fetch("https://github.com/nflverse/nfldata/raw/master/data/games.csv", "games.csv")
-rows = [r for r in csv.DictReader(open(games_csv, encoding="utf-8"))
-        if "BUF" in (r["home_team"], r["away_team"]) and int(r["season"]) >= FIRST_NFLPLUS_SEASON and r["home_score"]]
+FRESH_H = 6   # the schedule and the current season's stats change weekly: refresh copies older than this
+games_csv = fetch("https://github.com/nflverse/nfldata/raw/master/data/games.csv", "games.csv", FRESH_H)
+all_buf = [r for r in csv.DictReader(open(games_csv, encoding="utf-8")) if "BUF" in (r["home_team"], r["away_team"])]
+CURRENT = max(int(r["season"]) for r in all_buf)
+rows = [r for r in all_buf if int(r["season"]) >= FIRST_NFLPLUS_SEASON and r["home_score"]]
 
 stats = defaultdict(list)  # game_id -> BUF player rows
 for season in sorted({int(r["season"]) for r in rows}):
     p = fetch(f"https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_{season}.csv",
-              f"stats_player_week_{season}.csv")
+              f"stats_player_week_{season}.csv", FRESH_H if season == CURRENT else None)
     for s in csv.DictReader(open(p, encoding="utf-8")):
         if s["team"] == "BUF":
             stats[s["game_id"]].append(s)
@@ -157,19 +163,19 @@ def resolve(g):
             pass
     return None
 
-link_cache_path = os.path.join(CACHE, "links.json")
+link_cache_path = os.path.join(ROOT, "tools", "links.json")   # verified NFL.com game pages (kept in the repo)
 link_cache = json.load(open(link_cache_path)) if os.path.exists(link_cache_path) else {}
 todo = [g for g in games if g["src"] == "nflplus" and g["slugs"][0] not in link_cache]
 if todo and "--check-links" in sys.argv:
     with cf.ThreadPoolExecutor(8) as ex:
         for g, url in zip(todo, ex.map(resolve, todo)):
-            link_cache[g["slugs"][0]] = url
-    json.dump(link_cache, open(link_cache_path, "w"), indent=1)
+            if url: link_cache[g["slugs"][0]] = url       # failures are retried on the next run
+    json.dump(dict(sorted(link_cache.items())), open(link_cache_path, "w"), indent=1)
 bad = 0
 for g in games:
     if g["src"] == "nflplus":
         url = link_cache.get(g["slugs"][0])
-        if url is None and g["slugs"][0] in link_cache: bad += 1
+        if url is None: bad += 1
         g["url"] = url or f"https://www.nfl.com/games/{g['slugs'][0]}"
         del g["slugs"]
 
