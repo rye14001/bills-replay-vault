@@ -208,7 +208,7 @@
   function primary(g) {
     if (g.src === "youtube") return { kind: "full", url: yt(g.id), label: "▶ Watch full game", src: "Free · NFL on YouTube" };
     if (g.hl) return { kind: "hl", url: yt(g.hl.id), label: "▶ Watch highlights", src: "Official highlights · NFL" };
-    if (g.url) return { kind: "plus", url: g.url, label: "Watch on NFL+", src: "NFL+ Premium" };
+    if (g.plus) return { kind: "plus", url: g.plus, label: "Watch on NFL+", src: "NFL+ Premium" };
     return { kind: "none", url: "", label: "", src: "No replay available" };
   }
 
@@ -242,15 +242,19 @@
           </div>`;
   }
 
+  // Up to two side-by-side buttons: the free video(s) first, then the NFL+ full game.
+  function buttons(g) {
+    const b = [];
+    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" target="_blank" rel="noopener">▶ Full game <small>free</small></a>`);
+    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" target="_blank" rel="noopener">▶ Highlights <small>${fmtSecs(g.hl.secs)}</small></a>`);
+    if (g.src !== "youtube" && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener">Full game <span class="plus-tag">NFL+</span></a>`);
+    return `<div class="btn-row">${b.join("")}</div>`;
+  }
+
   function card(g, i) {
     const p = primary(g);
     const tagCls = g.type === "superbowl" ? "tag sb" : g.post ? "tag post" : "tag";
     const players = g.players.map(x => `<b>${esc(x)}</b>`).join(", ");
-    const links = [
-      g.src === "youtube" ? `<a class="primary" href="${yt(g.id)}" target="_blank" rel="noopener">▶ Full game (free)</a>` : "",
-      g.hl ? `<a class="${g.src === "youtube" ? "" : "primary"}" href="${yt(g.hl.id)}" target="_blank" rel="noopener">▶ Highlights (${fmtSecs(g.hl.secs)})</a>` : "",
-      g.url ? `<a href="${g.url}" target="_blank" rel="noopener">NFL+ game page</a>` : ""
-    ].join("");
     return `
       <article class="card ${p.kind}" data-i="${i}" style="animation-delay:${Math.min(i % PAGE, 12) * 35}ms">
        <div class="card-inner">
@@ -263,10 +267,7 @@
             ${scoreRow(g)}
             <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
             ${g.players.length ? `<p class="players">Key players: ${players}</p>` : ""}
-            <div class="actions">
-              ${p.url ? `<a class="watch${p.kind === "full" ? "" : p.kind === "hl" ? " hl" : " plus"}" href="${p.url}" target="_blank" rel="noopener">${p.label}</a>` : ""}
-              <span class="src">${p.src}${p.kind === "hl" && g.url ? `<br><a class="alt-link" href="${g.url}" target="_blank" rel="noopener">Full game on NFL+</a>` : ""}</span>
-            </div>
+            <div class="actions">${buttons(g)}</div>
           </div>
         </div>
         <div class="face back" inert>
@@ -282,7 +283,7 @@
               <dt>Where</dt><dd>${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}${g.loc === "neutral" ? " (neutral site)" : ""}</dd>
               ${g.players.length ? `<dt>Key players</dt><dd>${esc(g.players.join(", "))}</dd>` : ""}
             </dl>
-            <div class="links">${links}</div>
+            <div class="actions">${buttons(g)}</div>
           </div>
         </div>
        </div>

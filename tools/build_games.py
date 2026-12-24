@@ -7,7 +7,7 @@ Merges:
 Usage:  python tools/build_games.py [--check-links]
 Data files are cached in tools/.cache (git-ignored).
 """
-import csv, io, json, os, sys, urllib.request, concurrent.futures as cf
+import csv, io, json, os, re, sys, urllib.request, concurrent.futures as cf
 from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -137,6 +137,7 @@ for r in rows:
         "title": title, "opp": full(opp, season), "oppShort": nick(opp, season), "oppKey": opp,
         "bills": bills, "them": them, "players": players, "slugs": slugs,
         "logo": LOGO[FRANCHISE.get(opp, opp)],
+        "_teams": [away_t, home_t],
     })
 
 # Opponent filter groups by current franchise name.
@@ -208,6 +209,7 @@ if os.path.exists(SHEET):
                 g["players"] = [sched["home_qb_name"] if sched["home_team"] == "BUF" else sched["away_qb_name"]]
                 aw, hm = sched["away_team"], sched["home_team"]
                 g["url"] = f"https://www.nfl.com/games/{NICK[aw].lower()}-at-{NICK[hm].lower()}-{season}-reg-{week}"
+                g["_teams"] = [aw, hm]
             games.append(g); m = [g]
         if len(m) != 1:
             unmatched.append((season, week, opp)); continue
@@ -217,6 +219,22 @@ if os.path.exists(SHEET):
         h = hl.get(f"{season}|{week}|{opp}")
         if h: g["hl"] = {"id": h["id"], "secs": h["secs"]}
     if unmatched: print("spreadsheet rows with no matching game:", unmatched, file=sys.stderr)
+
+# ---- NFL+ replay link (NFL's own "watch replay" sign-in/subscribe link, which redirects to the game) ----
+import urllib.parse
+def nflplus_link(g):
+    m = re.search(r"/games/[^/]*-(\d{4})-(reg|post)-(\d+)$", g["url"])
+    away, home = g["_teams"]
+    season, kind, n = int(m.group(1)), m.group(2).upper(), m.group(3)
+    q = [("redirecturl", g["url"]), ("signinpages", "checkout"), ("signuppages", "checkout,favoriteteam"),
+         ("awayTeamAbbr", away), ("awayTeamName", nick(away, season)),
+         ("homeTeamAbbr", home), ("homeTeamName", nick(home, season)),
+         ("p", "ps-ry-cd-gc"), ("upsellLocation", f"nfl.com:nfl-plus:replay:{season}:{kind} {n}"), ("upsellType", "replay-card")]
+    return "https://id.nfl.com/select-subscription?" + urllib.parse.urlencode(q)
+for g in games:
+    if g.get("url") and g.get("_teams"):
+        g["plus"] = nflplus_link(g)
+    g.pop("_teams", None)
 
 games.sort(key=lambda g: g["date"])
 for g in games:
