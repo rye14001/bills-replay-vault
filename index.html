@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261224105651">
+  <link rel="stylesheet" href="styles.css?v=20261224113058">
 </head>
 <body>
   <canvas id="sparkles" aria-hidden="true"></canvas>
@@ -34,6 +34,12 @@
         <span>Search</span>
         <input id="q" type="search" placeholder="Team, player, game name…" autocomplete="off">
       </label>
+      <div class="sheet" id="sheet" aria-labelledby="sheet-title">
+      <div class="sheet-head">
+        <span class="sheet-grab" aria-hidden="true"></span>
+        <h2 id="sheet-title">Filters</h2>
+        <button id="sheet-close" class="sheet-x" type="button" aria-label="Close filters">&times;</button>
+      </div>
       <div class="row">
         <label class="field"><span>Season</span><select id="season"><option value="">All seasons</option></select></label>
         <label class="field"><span>Opponent</span><select id="opp"><option value="">All opponents</option></select></label>
@@ -73,7 +79,18 @@
           </select></label>
         <button id="clear" class="btn-clear" type="button">Clear filters</button>
       </div>
+      <div class="sheet-foot">
+        <button id="sheet-clear" class="btn-clear" type="button">Clear all</button>
+        <button id="sheet-apply" class="sheet-apply" type="button">Show replays</button>
+      </div>
+      </div>
     </section>
+
+    <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+    <button id="fab" class="fab" type="button" aria-controls="sheet" aria-expanded="false">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <span>Filters</span><span class="fab-n" id="fab-n"></span>
+    </button>
 
     <p class="count" id="count" aria-live="polite"></p>
     <section class="grid" id="grid"></section>
@@ -87,7 +104,7 @@
     </section>
   </main>
 
-  <script src="games.js?v=20261224105651"></script>
-  <script src="app.js?v=20261224105651"></script>
+  <script src="games.js?v=20261224113058"></script>
+  <script src="app.js?v=20261224113058"></script>
 </body>
 </html>
