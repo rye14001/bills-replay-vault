@@ -71,13 +71,13 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 }
 
 /* ---------- stats ---------- */
-.stats { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 14px 0 16px; }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin: 14px 0 16px; }
 .stat {
   position: relative; overflow: hidden; padding: 16px 18px; border-radius: var(--radius);
   background: var(--glass); border: 1px solid var(--line);
 }
 .stat::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 3px; background: linear-gradient(90deg, var(--red), var(--blue)); }
-.stat b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.stat b { display: block; white-space: nowrap; font-size: 30px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .stat span { font-size: 13px; color: var(--muted); }
 
 /* ---------- filters ---------- */
@@ -109,20 +109,57 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 
 /* ---------- cards ---------- */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+/* A card is a 3D flipper: front and back faces share one grid cell, so the card is as tall as the taller face. */
 .card {
   --cx: 50%; --cy: 50%;
-  position: relative; display: flex; flex-direction: column; overflow: hidden;
-  background: var(--glass); border: 1px solid var(--line); border-radius: var(--radius);
-  transition: transform 0.25s cubic-bezier(.2,.8,.2,1), border-color 0.25s, box-shadow 0.25s;
+  position: relative; perspective: 1600px;
+  transition: transform 0.25s cubic-bezier(.2,.8,.2,1);
   animation: rise 0.45s both;
 }
 @keyframes rise { from { opacity: 0; transform: translateY(12px); } }
-.card::after { /* cursor glow inside card */
+.card-inner { display: grid; height: 100%; transform-style: preserve-3d; transition: transform 0.7s cubic-bezier(.3,1.25,.4,1); }
+.card.flipped .card-inner { transform: rotateY(180deg); }
+.face {
+  grid-area: 1 / 1; position: relative; display: flex; flex-direction: column; min-width: 0; overflow: hidden;
+  background: var(--glass); border: 1px solid var(--line); border-radius: var(--radius);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+.face.back { transform: rotateY(180deg); background: linear-gradient(160deg, rgba(198,12,48,0.16), transparent 40%), linear-gradient(340deg, rgba(0,51,141,0.28), transparent 45%), #0d1024; }
+.face::after { /* cursor glow inside card */
   content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 0.25s;
   background: radial-gradient(380px circle at var(--cx) var(--cy), rgba(159, 184, 255, 0.14), rgba(198, 12, 48, 0.08) 40%, transparent 65%);
 }
-.card:hover { transform: translateY(-4px); border-color: rgba(159, 184, 255, 0.35); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(198, 12, 48, 0.25); }
-.card:hover::after { opacity: 1; }
+.card:hover { transform: translateY(-4px); }
+.card:hover .face { border-color: rgba(159, 184, 255, 0.35); box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(198, 12, 48, 0.25); }
+.card:hover .face::after { opacity: 1; }
+.face.front .body { cursor: pointer; }
+.flip-btn { position: absolute; z-index: 3; right: 10px; top: 10px; display: inline-flex; align-items: center; gap: 6px;
+  font: inherit; font-size: 12px; font-weight: 700; color: #fff; cursor: pointer; padding: 6px 10px; border-radius: 999px;
+  background: rgba(5,7,15,0.72); border: 1px solid rgba(255,255,255,0.22); transition: background 0.2s, transform 0.2s; }
+.flip-btn:hover { background: var(--red); transform: scale(1.05); }
+.flip-btn svg { transition: transform 0.4s; }
+.flip-btn:hover svg { transform: rotate(180deg); }
+.back .flip-btn { position: static; align-self: flex-start; }
+.back-body { position: relative; z-index: 1; padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+.back-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.back-head .when { font-size: 12px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; font-weight: 600; }
+.back h3 { margin: 0; font-size: 18px; }
+.summary { margin: 0; font-size: 14px; line-height: 1.6; color: #e3e7f1; }
+.summary.none { color: var(--muted); font-style: italic; }
+.statline { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0; padding: 10px 12px; border-radius: 10px;
+  background: rgba(255,255,255,0.05); border: 1px solid var(--line); font-size: 13px; }
+.statline dt { color: var(--muted); }
+.statline dd { margin: 0; color: #fff; font-weight: 500; }
+.links { margin-top: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.links a { font-size: 13px; font-weight: 600; text-decoration: none; color: #fff; padding: 8px 12px; border-radius: 9px;
+  border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); transition: background 0.2s; }
+.links a:hover { background: rgba(255,255,255,0.14); }
+.links a.primary { background: #f4f6fb; color: #0a0d18; border-color: transparent; }
+.links a.primary:hover { background: linear-gradient(135deg, var(--red), var(--blue)); color: #fff; }
+.badge.hl { background: var(--red); color: #fff; }
+.alt-link { font-size: 12px; color: #b7c8ff; text-decoration: underline; text-underline-offset: 2px; }
+.wl.NC { background: #c9cfdd; font-size: 10px; }
 
 .thumb { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; background: #000; }
 .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s, filter 0.3s; filter: saturate(0.9) brightness(0.85); }
@@ -244,6 +281,8 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
   font-size: 11px; font-weight: 800; background: rgba(255,255,255,0.08); color: #c5cce0; }
 .dd-ico.ico-W, .dd-ico.ico-youtube { background: var(--win); color: #06210f; }
 .dd-ico.ico-L { background: var(--loss); color: #2a0a0d; }
+.dd-ico.ico-highlights { background: var(--red); color: #fff; font-size: 9px; }
+.dd-ico.ico-NC { font-size: 8px; }
 .dd-ico.ico-nflplus { background: #fff; color: #0a1a4a; }
 .dd-ico.ico-post, .dd-ico.ico-superbowl { background: rgba(0,51,141,0.6); color: #fff; }
 .dd-list [hidden], .dd-panel[hidden] { display: none !important; }
@@ -261,6 +300,8 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 .card:hover .mu-team img { transform: scale(1.08); }
 .mu-team b { font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .mu-at { font-size: 14px; color: var(--muted); font-weight: 700; margin-bottom: 30px; }
+.watch.hl { background: var(--red); color: #fff; }
+.watch.hl:hover { background: linear-gradient(135deg, var(--red), var(--blue)); }
 .watch.plus { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); }
 .watch.plus:hover { background: rgba(255,255,255,0.1); box-shadow: none; }
 .wl.T { background: #c9cfdd; }
@@ -270,14 +311,12 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1280px) { .row { grid-template-columns: repeat(3, minmax(0, 1fr)); } .btn-clear { align-self: end; } }
-@media (max-width: 1000px) { .stats { grid-template-columns: repeat(3, 1fr); } }
 @media (max-width: 720px) {
   .hero { padding: 24px 16px 10px; gap: 14px; }
   .logo { width: 64px; height: 64px; }
   .sub { font-size: 14px; }
   main { padding: 0 14px 40px; }
   .stats { grid-template-columns: repeat(2, 1fr); gap: 10px; }
-  .stats .stat:last-child { grid-column: 1 / -1; }
   .stat b { font-size: 24px; }
   .row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
   .btn-clear { grid-column: 1 / -1; }
@@ -288,6 +327,7 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .card-inner { transition: none !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   #sparkles, .spotlight { display: none; }
 }

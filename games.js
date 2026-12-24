@@ -3534,7 +3534,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/bills-at-ravens-2018-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-ravens-2018-reg-1",
+  "summary": "NFL debut in heavy rain. Starter Nathan Peterman went 5-of-18 for 24 yds and 2 INTs before being benched for Allen in the third quarter. Worst season-opening loss in franchise history.",
+  "allen": "6/15, 74 yds (relief)",
+  "hl": {
+   "id": "zG5E6b5YXRw",
+   "secs": 342
+  }
  },
  {
   "src": "nflplus",
@@ -3555,7 +3561,13 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/chargers-at-bills-2018-reg-2"
+  "url": "https://www.nfl.com/games/chargers-at-bills-2018-reg-2",
+  "summary": "First career start. Fell behind 28-3; CB Vontae Davis retired at halftime, and LeSean McCoy left with a rib injury.",
+  "allen": "18/33, 245 yds, 1 TD, 2 INT",
+  "hl": {
+   "id": "MvRkva4Ru6M",
+   "secs": 687
+  }
  },
  {
   "src": "nflplus",
@@ -3577,7 +3589,13 @@ window.GAMES = [
   ],
   "logo": "min",
   "fr": "Minnesota Vikings",
-  "url": "https://www.nfl.com/games/bills-at-vikings-2018-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-vikings-2018-reg-3",
+  "summary": "Second career start: 15/22, 196 yds, 1 TD plus 2 rush TDs (and his hurdle of Anthony Barr). Defense sacked Kirk Cousins 4 times. Won as 16.5-pt underdogs, one of the biggest upsets in NFL history.",
+  "allen": "15/22, 196 yds, 1 TD, 0 INT; 2 rush TD",
+  "hl": {
+   "id": "nlMZ45b1cJY",
+   "secs": 513
+  }
  },
  {
   "src": "nflplus",
@@ -3599,7 +3617,13 @@ window.GAMES = [
   ],
   "logo": "gb",
   "fr": "Green Bay Packers",
-  "url": "https://www.nfl.com/games/bills-at-packers-2018-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-packers-2018-reg-4",
+  "summary": "Defense held Aaron Rodgers' Packers to 22 and forced 2 turnovers, but Buffalo was shut out for the first time since 2008. Allen sacked 7 times.",
+  "allen": "16/33, 151 yds, 0 TD, 2 INT",
+  "hl": {
+   "id": "K3QT_Q9yg-U",
+   "secs": 577
+  }
  },
  {
   "src": "nflplus",
@@ -3621,7 +3645,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/titans-at-bills-2018-reg-5"
+  "url": "https://www.nfl.com/games/titans-at-bills-2018-reg-5",
+  "summary": "Run-heavy plan with McCoy back. Allen's third rush TD of the year; Taron Johnson INT. Stephen Hauschka's 46-yd FG won it as time expired.",
+  "allen": "10/19, 82 yds, 0 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "EBGwzystiEU",
+   "secs": 489
+  }
  },
  {
   "src": "nflplus",
@@ -3646,7 +3676,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2018-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-texans-2018-reg-6",
+  "summary": "Defense sacked Deshaun Watson 7 times. Allen left after a late hit by Whitney Mercilus (elbow injury, missed 4 games). Peterman threw a late pick-six to Johnathan Joseph.",
+  "allen": "10/17, 84 yds",
+  "hl": {
+   "id": "BR6PqD7nKws",
+   "secs": 699
+  }
  },
  {
   "src": "nflplus",
@@ -3759,7 +3795,13 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2018-reg-12"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2018-reg-12",
+  "summary": "Allen's return from injury. 75-yd TD to Robert Foster and a 14-yd go-ahead TD run. A brawl got Leonard Fournette and Shaq Lawson ejected; Jordan Poyer's INT iced it.",
+  "allen": "8/19, 160 yds, 1 TD; 99 rush yds, 1 TD",
+  "hl": {
+   "id": "QAFpklao8Ac",
+   "secs": 604
+  }
  },
  {
   "src": "nflplus",
@@ -3781,7 +3823,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2018-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2018-reg-13",
+  "summary": "Bills outgained Miami 415-175 and Allen piled up 366 total yds (135 rushing), but Charles Clay dropped a 4th-down pass just outside the end zone at the end.",
+  "allen": "18/33, 231 yds, 2 TD, 2 INT; 135 rush yds",
+  "hl": {
+   "id": "3N0uYyMYT5g",
+   "secs": 545
+  }
  },
  {
   "src": "nflplus",
@@ -3803,7 +3851,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2018-reg-14"
+  "url": "https://www.nfl.com/games/jets-at-bills-2018-reg-14",
+  "summary": "Elijah McGuire's TD with about a minute left won it for the Jets; Buffalo eliminated from playoff contention. Allen ran for 101 yds. Matt Milano broke his fibula.",
+  "allen": "18/36, 206 yds, 0 TD, 2 INT; 101 rush yds, 1 TD",
+  "hl": {
+   "id": "Qh6TMav8txc",
+   "secs": 820
+  }
  },
  {
   "src": "nflplus",
@@ -3825,7 +3879,13 @@ window.GAMES = [
   ],
   "logo": "det",
   "fr": "Detroit Lions",
-  "url": "https://www.nfl.com/games/lions-at-bills-2018-reg-15"
+  "url": "https://www.nfl.com/games/lions-at-bills-2018-reg-15",
+  "summary": "With McCoy and Chris Ivory out, Allen threw for 204 and a TD and ran for a TD. Lions K Matt Prater missed a FG and a botched snap cost Detroit an XP.",
+  "allen": "13/26, 204 yds, 1 TD; rush TD",
+  "hl": {
+   "id": "xVzhNpw3Eio",
+   "secs": 520
+  }
  },
  {
   "src": "nflplus",
@@ -3848,7 +3908,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2018-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2018-reg-16",
+  "summary": "Allen's first game vs. New England. Patriots ran for 273 yds and clinched the AFC East; Bills special teams struggled again.",
+  "allen": "20/41, 217 yds, 1 TD, 2 INT",
+  "hl": {
+   "id": "mSA_H7EFMgQ",
+   "secs": 618
+  }
  },
  {
   "src": "nflplus",
@@ -3872,7 +3938,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2018-reg-17"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2018-reg-17",
+  "summary": "Allen accounted for 5 TDs (3 pass, 2 rush) with 95 rush yds. Kiko Alonso was ejected after a hit on Allen sparked a scuffle. Kyle Williams' final game; Bills finished 6-10.",
+  "allen": "17/26, 224 yds, 3 TD, 1 INT; 95 rush yds, 2 TD",
+  "hl": {
+   "id": "RQVqViCqBYA",
+   "secs": 431
+  }
  },
  {
   "src": "nflplus",
@@ -3894,7 +3966,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2019-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-jets-2019-reg-1",
+  "summary": "Down 16-0 in the third quarter, then three straight scoring drives. Jets lost LB C.J. Mosley to injury and K Kaare Vedvik missed an XP and FG. Largest Bills comeback since 2011.",
+  "allen": "24/37, 254 yds, 1 TD, 2 INT",
+  "hl": {
+   "id": "oCZk9D7pcmA",
+   "secs": 597
+  }
  },
  {
   "src": "nflplus",
@@ -3918,7 +3996,13 @@ window.GAMES = [
   ],
   "logo": "nyg",
   "fr": "New York Giants",
-  "url": "https://www.nfl.com/games/bills-at-giants-2019-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-giants-2019-reg-2",
+  "summary": "First 2-0 start since 2014; first team to win back-to-back road games in the same stadium since the 2006 Bears.",
+  "allen": "19/30, 253 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "KavGZDEgjog",
+   "secs": 595
+  }
  },
  {
   "src": "nflplus",
@@ -3941,7 +4025,13 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bengals-at-bills-2019-reg-3"
+  "url": "https://www.nfl.com/games/bengals-at-bills-2019-reg-3",
+  "summary": "Dominated the first half but led only 14-0; Cincy scored 17 straight. Allen's 49-yd pass to rookie Dawson Knox set up Frank Gore's winning TD; Tre'Davious White's second INT of Andy Dalton sealed it. First 3-0 start since 2011.",
+  "allen": "23/36, 243 yds, 1 TD, 1 INT",
+  "hl": {
+   "id": "QJCiobVLuKI",
+   "secs": 705
+  }
  },
  {
   "src": "nflplus",
@@ -3964,7 +4054,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2019-reg-4"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2019-reg-4",
+  "summary": "Defensive battle with Tom Brady. Allen left in the 4th after a helmet-to-helmet hit; Matt Barkley couldn't score. Frank Gore passed 15,000 career rush yds.",
+  "allen": "13/28, 153 yds, 0 TD, 3 INT",
+  "hl": {
+   "id": "cjbLae9Wsfg",
+   "secs": 804
+  }
  },
  {
   "src": "nflplus",
@@ -3987,7 +4083,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/bills-at-titans-2019-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-titans-2019-reg-5",
+  "summary": "Titans K Cairo Santos went 0-for-4. Allen drove 80 yds for the winning TD to Duke Williams.",
+  "allen": "23/32, 219 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "dpqPzJ4tosM",
+   "secs": 645
+  }
  },
  {
   "src": "nflplus",
@@ -4010,7 +4112,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2019-reg-7"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2019-reg-7",
+  "summary": "Trailed 14-9 at half vs. Ryan Fitzpatrick. White's goal-line INT, Allen TDs to John Brown and Cole Beasley, and Micah Hyde's onside-kick return TD. 5-1 for the first time since 2008.",
+  "allen": "16/26, 202 yds, 2 TD, 0 INT",
+  "hl": {
+   "id": "BsqBfYVtt2A",
+   "secs": 511
+  }
  },
  {
   "src": "nflplus",
@@ -4031,7 +4139,13 @@ window.GAMES = [
   ],
   "logo": "phi",
   "fr": "Philadelphia Eagles",
-  "url": "https://www.nfl.com/games/eagles-at-bills-2019-reg-8"
+  "url": "https://www.nfl.com/games/eagles-at-bills-2019-reg-8",
+  "summary": "Rain and wind. An Allen fumble before halftime flipped it; Philly ran for 218 yds. Only game all season the defense allowed more than 25.",
+  "allen": "16/34, 169 yds",
+  "hl": {
+   "id": "aP2SwXULebg",
+   "secs": 575
+  }
  },
  {
   "src": "nflplus",
@@ -4053,7 +4167,13 @@ window.GAMES = [
   ],
   "logo": "wsh",
   "fr": "Washington Commanders",
-  "url": "https://www.nfl.com/games/redskins-at-bills-2019-reg-9"
+  "url": "https://www.nfl.com/games/redskins-at-bills-2019-reg-9",
+  "summary": "Rookie Devin Singletary 140 total yds. 6-2, best start since 1993.",
+  "allen": "14/20, 160 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "0jZJ71hZmgI",
+   "secs": 668
+  }
  },
  {
   "src": "nflplus",
@@ -4075,7 +4195,13 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/bills-at-browns-2019-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-browns-2019-reg-10",
+  "summary": "Two goal-line stands; Allen's second rush TD put Buffalo ahead 16-12 late, but Baker Mayfield answered and Stephen Hauschka missed the tying FG.",
+  "allen": "22/41, 266 yds, 0 TD, 0 INT; 2 rush TD",
+  "hl": {
+   "id": "7Uv9sYiEscU",
+   "secs": 769
+  }
  },
  {
   "src": "nflplus",
@@ -4097,7 +4223,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2019-reg-11"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2019-reg-11",
+  "summary": "Seven sacks of Fitzpatrick; Miami held to 23 rush yds. Allen and John Brown big days. Improved on 2018's 6-10 record.",
+  "allen": "21/33, 256 yds, 3 TD, 0 INT",
+  "hl": {
+   "id": "xyK9zmFBSsM",
+   "secs": 540
+  }
  },
  {
   "src": "nflplus",
@@ -4121,7 +4253,13 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/broncos-at-bills-2019-reg-12"
+  "url": "https://www.nfl.com/games/broncos-at-bills-2019-reg-12",
+  "summary": "244 rush yds; Singletary's first 100-yd game and Gore passed Barry Sanders for 3rd all-time. Denver held to 134 net yds.",
+  "allen": "15/25, 185 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "vYAxuLqcMy8",
+   "secs": 434
+  }
  },
  {
   "id": "zRl3W7xWTUs",
@@ -4145,7 +4283,13 @@ window.GAMES = [
   ],
   "dur": "2:10:12",
   "src": "youtube",
-  "fr": "Dallas Cowboys"
+  "fr": "Dallas Cowboys",
+  "summary": "Thanksgiving. 26 unanswered points; Beasley TD vs. his old team and a John Brown-to-Singletary trick-play TD. First Thanksgiving win since 1975; clinched a winning season.",
+  "allen": "19/24, 231 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "hmVut-6Acp4",
+   "secs": 782
+  }
  },
  {
   "src": "nflplus",
@@ -4167,7 +4311,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/ravens-at-bills-2019-reg-14"
+  "url": "https://www.nfl.com/games/ravens-at-bills-2019-reg-14",
+  "summary": "Vs. MVP Lamar Jackson. An Allen fumble led to a Baltimore TD; final drive stalled at the BAL 18 when Marcus Peters batted down a pass.",
+  "allen": "17/39, 146 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "0u_nrju8Ohw",
+   "secs": 564
+  }
  },
  {
   "src": "nflplus",
@@ -4192,7 +4342,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/bills-at-steelers-2019-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-steelers-2019-reg-15",
+  "summary": "SNF flex, first Bills SNF since 2007. Four INTs of Devlin Hodges, five takeaways total. Clinched a playoff berth and first 10-win season since 1999.",
+  "allen": "13/25, 139 yds, 1 TD, 1 INT",
+  "hl": {
+   "id": "M96905O7H_8",
+   "secs": 659
+  }
  },
  {
   "src": "nflplus",
@@ -4214,7 +4370,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2019-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2019-reg-16",
+  "summary": "Allen TD pass to OT Dion Dawkins. Rex Burkhead's late TD + 2-pt won it; final drive stalled at the NE 14. Patriots clinched the division.",
+  "allen": "13/26, 208 yds, 2 TD, 0 INT",
+  "hl": {
+   "id": "y2BldpOYW_0",
+   "secs": 734
+  }
  },
  {
   "src": "nflplus",
@@ -4237,7 +4399,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2019-reg-17"
+  "url": "https://www.nfl.com/games/jets-at-bills-2019-reg-17",
+  "summary": "Seed locked, so starters were rested after limited snaps.",
+  "allen": "3/5, 5 yds",
+  "hl": {
+   "id": "B64ZvK45lr0",
+   "secs": 465
+  }
  },
  {
   "src": "nflplus",
@@ -4260,7 +4428,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2019-post-1"
+  "url": "https://www.nfl.com/games/bills-at-texans-2019-post-1",
+  "summary": "Allen caught a trick-play TD from John Brown. Led 16-0, then Houston scored 19 straight; Hauschka forced OT, but Deshaun Watson escaped a sack to set up Fairbairn's winning FG.",
+  "allen": "24/46, 264 yds, 0 TD, 0 INT; 92 rush yds; TD catch",
+  "hl": {
+   "id": "OiSv4ReZj7A",
+   "secs": 1091
+  }
  },
  {
   "src": "nflplus",
@@ -4282,7 +4456,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2020-reg-1"
+  "url": "https://www.nfl.com/games/jets-at-bills-2020-reg-1",
+  "summary": "Led 21-0 in the second quarter. Allen's first career 300-yd passing game; Stefon Diggs' Bills debut. Rookie Tyler Bass missed 2 of 4 FGs.",
+  "allen": "33/46, 312 yds, 2 TD, 0 INT; 57 rush yds, 1 TD",
+  "hl": {
+   "id": "U-EvIfO1TRA",
+   "secs": 774
+  }
  },
  {
   "src": "nflplus",
@@ -4304,7 +4484,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2020-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2020-reg-2",
+  "summary": "Career-high 415 yds vs. Ryan Fitzpatrick's Dolphins. Fourth-quarter TDs to Gabe Davis and John Brown; Diggs' first Bills TD came during a stadium power outage.",
+  "allen": "24/35, 415 yds, 4 TD, 0 INT",
+  "hl": {
+   "id": "17JpOLg3FbY",
+   "secs": 761
+  }
  },
  {
   "src": "nflplus",
@@ -4328,7 +4514,13 @@ window.GAMES = [
   ],
   "logo": "lar",
   "fr": "Los Angeles Rams",
-  "url": "https://www.nfl.com/games/rams-at-bills-2020-reg-3"
+  "url": "https://www.nfl.com/games/rams-at-bills-2020-reg-3",
+  "summary": "Led 28-3, then a controversial INT sparked five straight Rams scores. Allen drove for the winner, a TD to Tyler Kroft after a 4th-and-9 PI. Third straight 300-yd game.",
+  "allen": "24/33, 311 yds, 4 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "ylRLV_SsXNA",
+   "secs": 866
+  }
  },
  {
   "src": "nflplus",
@@ -4350,7 +4542,13 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/bills-at-raiders-2020-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-raiders-2020-reg-4",
+  "summary": "Opening-drive TD to Gabe Davis. Allen hurt his left shoulder on an Arden Key hit but returned. First 4-0 start since 2008.",
+  "allen": "24/34, 288 yds, 2 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "Px6DGYx7DK0",
+   "secs": 626
+  }
  },
  {
   "src": "nflplus",
@@ -4372,7 +4570,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/bills-at-titans-2020-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-titans-2020-reg-5",
+  "summary": "Played on a Tuesday after a Titans COVID outbreak. Missing Milano, Brown and White, the defense couldn't stop Ryan Tannehill's 4 TDs; three Bills turnovers.",
+  "allen": "26/41, 263 yds, 2 TD, 2 INT",
+  "hl": {
+   "id": "cXzlc-iKfEQ",
+   "secs": 901
+  }
  },
  {
   "src": "nflplus",
@@ -4393,7 +4597,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2020-reg-6"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2020-reg-6",
+  "summary": "Rain-soaked Monday game moved from Thursday. Clyde Edwards-Helaire led KC to 245 rush yds; Allen's INT with 1:20 left sealed it.",
+  "allen": "14/27, 122 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "Hq73Ql_MrGY",
+   "secs": 920
+  }
  },
  {
   "src": "nflplus",
@@ -4416,7 +4626,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2020-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-jets-2020-reg-7",
+  "summary": "Down 10-0 after a strip-sack, then six Tyler Bass FGs. Jets gained 4 yds in the second half; first team since 1941 with no TD and no punt in a game.",
+  "allen": "30/43, 307 yds, 0 TD, 0 INT; 61 rush yds",
+  "hl": {
+   "id": "efCEnvvPCdQ",
+   "secs": 834
+  }
  },
  {
   "src": "nflplus",
@@ -4439,7 +4655,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2020-reg-8"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2020-reg-8",
+  "summary": "Windy, run-heavy game; Zack Moss' first 2 career TDs. Justin Zimmer forced a Cam Newton fumble in the red zone on NE's final drive. First win over NE since 2016.",
+  "allen": "11/18, 154 yds, 0 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "9OyEi0MHIIw",
+   "secs": 608
+  }
  },
  {
   "src": "nflplus",
@@ -4463,7 +4685,13 @@ window.GAMES = [
   ],
   "logo": "sea",
   "fr": "Seattle Seahawks",
-  "url": "https://www.nfl.com/games/seahawks-at-bills-2020-reg-9"
+  "url": "https://www.nfl.com/games/seahawks-at-bills-2020-reg-9",
+  "summary": "Allen played the day after his grandmother died. 7-2 for the first time since 1993; most points since 2016.",
+  "allen": "31/38, 415 yds, 3 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "OuFp_eDls54",
+   "secs": 949
+  }
  },
  {
   "src": "nflplus",
@@ -4485,7 +4713,13 @@ window.GAMES = [
   ],
   "logo": "ari",
   "fr": "Arizona Cardinals",
-  "url": "https://www.nfl.com/games/bills-at-cardinals-2020-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-cardinals-2020-reg-10",
+  "summary": "Allen hit Diggs for a 21-yd TD and a 30-26 lead with 34 seconds left, but Kyler Murray's 43-yd Hail Mary to DeAndre Hopkins won it with 2 seconds left ('Hail Murray'). Last regular-season loss of 2020.",
+  "allen": "32/49, 284 yds, 2 TD, 2 INT",
+  "hl": {
+   "id": "VQsemjPaCjU",
+   "secs": 842
+  }
  },
  {
   "src": "nflplus",
@@ -4508,7 +4742,13 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/chargers-at-bills-2020-reg-12"
+  "url": "https://www.nfl.com/games/chargers-at-bills-2020-reg-12",
+  "summary": "Held on despite three fourth-quarter turnovers and an Allen knee injury. First win over the Chargers since 2008.",
+  "allen": "18/24, 157 yds, 1 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "lFZo7oIMlsw",
+   "secs": 771
+  }
  },
  {
   "src": "nflplus",
@@ -4532,7 +4772,13 @@ window.GAMES = [
   ],
   "logo": "sf",
   "fr": "San Francisco 49ers",
-  "url": "https://www.nfl.com/games/bills-at-49ers-2020-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-49ers-2020-reg-13",
+  "summary": "MNF moved to Arizona by Santa Clara County COVID rules. Allen and Cole Beasley led the way; first MNF win since 1999. Clinched back-to-back winning seasons.",
+  "allen": "32/40, 375 yds, 4 TD, 0 INT",
+  "hl": {
+   "id": "HBsOYvCTsH0",
+   "secs": 811
+  }
  },
  {
   "src": "nflplus",
@@ -4556,7 +4802,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2020-reg-14"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2020-reg-14",
+  "summary": "SNF. Taron Johnson's 51-yd pick-six put Buffalo ahead for good; third-quarter TDs to Diggs and Davis. Allen broke Jim Kelly's season record for total TDs; 10-3 for the first time since 1991.",
+  "allen": "24/43, 238 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "S0eIKWFgIT0",
+   "secs": 657
+  }
  },
  {
   "src": "nflplus",
@@ -4578,7 +4830,13 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/bills-at-broncos-2020-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-broncos-2020-reg-15",
+  "summary": "Clinched the first AFC East title since 1995. Allen became the second Bills QB with a 4,000-yd season.",
+  "allen": "28/40, 359 yds, 2 TD, 0 INT; 33 rush yds, 2 TD",
+  "hl": {
+   "id": "JzveW8IUKcU",
+   "secs": 769
+  }
  },
  {
   "src": "nflplus",
@@ -4600,7 +4858,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2020-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2020-reg-16",
+  "summary": "MNF. 28 unanswered points; first sweep of NE since 1999. Allen broke Kelly's season TD-pass record; Diggs broke the season receiving-yards record.",
+  "allen": "27/36, 320 yds, 4 TD, 0 INT",
+  "hl": {
+   "id": "zki-HDVDhc8",
+   "secs": 479
+  }
  },
  {
   "src": "nflplus",
@@ -4625,7 +4889,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2020-reg-17"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2020-reg-17",
+  "summary": "Allen played one half and still set the franchise season passing-yards record. Isaiah McKenzie 2 TD catches + 84-yd punt-return TD. 6-0 in the division for the first time ever; No. 2 seed.",
+  "allen": "18/25, 224 yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "9szcmHGXdJk",
+   "secs": 667
+  }
  },
  {
   "src": "nflplus",
@@ -4646,7 +4916,13 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/colts-at-bills-2020-post-1"
+  "url": "https://www.nfl.com/games/colts-at-bills-2020-post-1",
+  "summary": "First playoff win since 1995 and McDermott's first. Held off a late Colts comeback in Philip Rivers' last game. Bass hit a 54-yd FG (rookie playoff record).",
+  "allen": "26/35, 324 yds, 2 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "zHpKu-LFD64",
+   "secs": 745
+  }
  },
  {
   "src": "nflplus",
@@ -4669,7 +4945,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/ravens-at-bills-2020-post-2"
+  "url": "https://www.nfl.com/games/ravens-at-bills-2020-post-2",
+  "summary": "Windy game with three missed first-half FGs. Taron Johnson's 101-yd pick-six of Lamar Jackson (tied for longest in playoff history); Jackson left injured. First AFC title-game trip since 1993.",
+  "allen": "23/37, 206 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "jdw2LwLAMas",
+   "secs": 670
+  }
  },
  {
   "src": "nflplus",
@@ -4690,7 +4972,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2020-post-3"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2020-post-3",
+  "summary": "Led 9-0, then gave up three straight 2nd-quarter TDs. Red-zone struggles and a tipped Allen INT sealed it; KC recovered the second onside kick.",
+  "allen": "28/48, 287 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "_FojDFDN99U",
+   "secs": 708
+  }
  },
  {
   "src": "nflplus",
@@ -4712,7 +5000,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2021-reg-1"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2021-reg-1",
+  "summary": "Led 10-0 at half, then Pittsburgh scored 20 unanswered including a blocked-punt TD. Penalties hurt; first 0-1 start since 2018.",
+  "allen": "270 pass yds, 1 TD, 0 INT; 44 rush yds",
+  "hl": {
+   "id": "1eAqi8fwzD8",
+   "secs": 791
+  }
  },
  {
   "src": "nflplus",
@@ -4737,7 +5031,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2021-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2021-reg-2",
+  "summary": "Most dominant win over Miami in franchise history despite a so-so Allen day. Singletary and Moss carried the run game; 6 sacks and Tua left with a rib injury.",
+  "allen": "179 pass yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "kyiRCLREpmU",
+   "secs": 665
+  }
  },
  {
   "src": "nflplus",
@@ -4762,7 +5062,13 @@ window.GAMES = [
   ],
   "logo": "wsh",
   "fr": "Washington Commanders",
-  "url": "https://www.nfl.com/games/football-team-at-bills-2021-reg-3"
+  "url": "https://www.nfl.com/games/football-team-at-bills-2021-reg-3",
+  "summary": "Allen accounted for 5 TDs and topped 300 passing for the first time that season. Emmanuel Sanders 2 TD catches.",
+  "allen": "358 pass yds, 4 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "quV0TIKAf14",
+   "secs": 726
+  }
  },
  {
   "src": "nflplus",
@@ -4787,7 +5093,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/texans-at-bills-2021-reg-4"
+  "url": "https://www.nfl.com/games/texans-at-bills-2021-reg-4",
+  "summary": "Second shutout of the season. Two Allen TDs to Dawson Knox; Davis Mills held to 87 passing yds with 4 INTs; Houston managed 109 total yds.",
+  "allen": "248 pass yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "88h-jaMN_tE",
+   "secs": 597
+  }
  },
  {
   "src": "nflplus",
@@ -4811,7 +5123,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2021-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2021-reg-5",
+  "summary": "SNF rematch of the AFC title game. Allen 139.1 rating; defense forced 3 Mahomes turnovers incl. a pick-six. Rain delay stretched halftime over an hour. First win vs. a Mahomes-started KC team.",
+  "allen": "315 pass yds, 3 TD, 0 INT; 59 rush yds, 1 TD",
+  "hl": {
+   "id": "yxiOnaTUows",
+   "secs": 1004
+  }
  },
  {
   "src": "nflplus",
@@ -4833,7 +5151,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/bills-at-titans-2021-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-titans-2021-reg-6",
+  "summary": "MNF shootout with seven lead changes. Allen was stopped on a 4th-down QB sneak at the Tennessee 3 in the final moments.",
+  "allen": "353 pass yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "-HJeSs2XquQ",
+   "secs": 775
+  }
  },
  {
   "src": "nflplus",
@@ -4855,7 +5179,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2021-reg-8"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2021-reg-8",
+  "summary": "Tied 3-3 at half after Miami controlled the clock; second-half TDs to Gabe Davis and Stefon Diggs. Seventh straight win over Miami.",
+  "allen": "249 pass yds, 2 TD; 55 rush yds, 1 TD",
+  "hl": {
+   "id": "9xmB74NFIik",
+   "secs": 722
+  }
  },
  {
   "src": "nflplus",
@@ -4876,7 +5206,13 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2021-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2021-reg-9",
+  "summary": "Upset as 14.5-pt favorites; no TDs by either team. All three Bills turnovers were Allen's, and Jaguars LB Josh Allen sacked, intercepted and recovered a fumble from QB Josh Allen.",
+  "allen": "264 pass yds, 0 TD, 2 INT; lost fumble",
+  "hl": {
+   "id": "AaaDe6Z5vOM",
+   "secs": 777
+  }
  },
  {
   "src": "nflplus",
@@ -4901,7 +5237,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2021-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-jets-2021-reg-10",
+  "summary": "Six TDs, two by third-string RB Matt Breida. All five starting DBs recorded a takeaway vs. Mike White. Diggs 162 rec yds.",
+  "allen": "366 pass yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "QBBlkCmfY2Y",
+   "secs": 676
+  }
  },
  {
   "src": "nflplus",
@@ -4924,7 +5266,13 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/colts-at-bills-2021-reg-11"
+  "url": "https://www.nfl.com/games/colts-at-bills-2021-reg-11",
+  "summary": "Jonathan Taylor scored 5 TDs against a defense missing Star Lotulelei and Tremaine Edmunds. First 41-15 final in NFL history.",
+  "allen": "209 pass yds, 2 TD, 2 INT",
+  "hl": {
+   "id": "eHYp8Rok82M",
+   "secs": 769
+  }
  },
  {
   "src": "nflplus",
@@ -4948,7 +5296,13 @@ window.GAMES = [
   ],
   "logo": "no",
   "fr": "New Orleans Saints",
-  "url": "https://www.nfl.com/games/bills-at-saints-2021-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-saints-2021-reg-12",
+  "summary": "Thanksgiving night. Four Allen TD passes, two to Knox. Tre'Davious White tore his ACL.",
+  "allen": "260 pass yds, 4 TD, 2 INT; 43 rush yds",
+  "hl": {
+   "id": "O6-na2b4RYU",
+   "secs": 763
+  }
  },
  {
   "src": "nflplus",
@@ -4969,7 +5323,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2021-reg-13"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2021-reg-13",
+  "summary": "MNF with 40+ mph winds. New England threw only 3 passes and ran 46 times; Damien Harris 64-yd TD. Bills 1-for-4 in the red zone.",
+  "allen": "145 pass yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "XGYL-2zZdyY",
+   "secs": 710
+  }
  },
  {
   "src": "nflplus",
@@ -4990,7 +5350,13 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/bills-at-buccaneers-2021-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-buccaneers-2021-reg-14",
+  "summary": "Down 24-3 at half, rallied to force OT. A contested PI on Levi Wallace extended Tampa's drive and Brady hit Breshad Perriman for a 58-yd TD. Allen had 300 pass + 100 rush on a sprained ankle.",
+  "allen": "308 pass yds, 2 TD, 1 INT; 109 rush yds, 1 TD",
+  "hl": {
+   "id": "2JRXRHDBkJE",
+   "secs": 974
+  }
  },
  {
   "src": "nflplus",
@@ -5014,7 +5380,13 @@ window.GAMES = [
   ],
   "logo": "car",
   "fr": "Carolina Panthers",
-  "url": "https://www.nfl.com/games/panthers-at-bills-2021-reg-15"
+  "url": "https://www.nfl.com/games/panthers-at-bills-2021-reg-15",
+  "summary": "Snapped a two-game skid. Gabe Davis 2 TD catches; Singletary 86 rush yds.",
+  "allen": "210 pass yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "gtn_gGGn204",
+   "secs": 735
+  }
  },
  {
   "src": "nflplus",
@@ -5036,7 +5408,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2021-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2021-reg-16",
+  "summary": "Not sacked. With Beasley and Davis out (COVID), Isaiah McKenzie had 11 catches for 125 yds. Micah Hyde 2 INTs of Mac Jones. Retook the division lead.",
+  "allen": "314 pass yds, 3 TD, 0 INT; 64 rush yds",
+  "hl": {
+   "id": "JnK20rOEaic",
+   "secs": 879
+  }
  },
  {
   "src": "nflplus",
@@ -5058,7 +5436,13 @@ window.GAMES = [
   ],
   "logo": "atl",
   "fr": "Atlanta Falcons",
-  "url": "https://www.nfl.com/games/falcons-at-bills-2021-reg-17"
+  "url": "https://www.nfl.com/games/falcons-at-bills-2021-reg-17",
+  "summary": "One of Allen's worst passing days, but he and Singletary combined for 4 rush TDs to overcome 3 turnovers. Clinched a playoff spot.",
+  "allen": "120 pass yds, 0 TD, 3 INT; 81 rush yds, 2 TD",
+  "hl": {
+   "id": "bnMWh2CIz0Y",
+   "secs": 874
+  }
  },
  {
   "src": "nflplus",
@@ -5082,7 +5466,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2021-reg-18"
+  "url": "https://www.nfl.com/games/jets-at-bills-2021-reg-18",
+  "summary": "Held the Jets to 53 total yds with 9 sacks. Clinched the AFC East and later the No. 3 seed.",
+  "allen": "239 pass yds, 2 TD, 0 INT; 63 rush yds",
+  "hl": {
+   "id": "pxjMOaV7I9k",
+   "secs": 783
+  }
  },
  {
   "src": "nflplus",
@@ -5106,7 +5496,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2021-post-1"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2021-post-1",
+  "summary": "TDs on their first seven drives; first team ever with no punt, FG attempt or turnover in a game. Knox 2 TD catches.",
+  "allen": "308 pass yds, 5 TD, 0 INT; 66 rush yds",
+  "hl": {
+   "id": "VyDQdswNNK8",
+   "secs": 842
+  }
  },
  {
   "id": "KgxGVUlKv7E",
@@ -5128,7 +5524,13 @@ window.GAMES = [
   ],
   "dur": "2:05:29",
   "src": "youtube",
-  "fr": "Kansas City Chiefs"
+  "fr": "Kansas City Chiefs",
+  "summary": "'13 Seconds' game. Gabe Davis 201 yds, 4 TD (playoff record). Allen hit Davis for a 36-33 lead with 13 sec left; Mahomes drove for Butker's tying FG, then KC won the OT coin toss and scored a TD. Buffalo never touched the ball in OT.",
+  "allen": "329 pass yds, 4 TD, 0 INT; 68 rush yds",
+  "hl": {
+   "id": "n1dp2ZKi0cc",
+   "secs": 1040
+  }
  },
  {
   "src": "nflplus",
@@ -5153,7 +5555,13 @@ window.GAMES = [
   ],
   "logo": "lar",
   "fr": "Los Angeles Rams",
-  "url": "https://www.nfl.com/games/bills-at-rams-2022-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-rams-2022-reg-1",
+  "summary": "Season-opening Thursday game vs. the defending Super Bowl champs. Tied 10-10 at half, then three straight second-half TD drives. Allen's 83.9% completion rate set a club record; Von Miller sacked his former team twice; 3 takeaways and 7 sacks.",
+  "allen": "26/31, 297 yds, 3 TD, 2 INT; 56 rush yds, 1 TD",
+  "hl": {
+   "id": "eWPijiN3vGU",
+   "secs": 691
+  }
  },
  {
   "src": "nflplus",
@@ -5177,7 +5585,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/titans-at-bills-2022-reg-2"
+  "url": "https://www.nfl.com/games/titans-at-bills-2022-reg-2",
+  "summary": "MNF. Stefon Diggs 12 catches, 148 yds, 3 TD; Matt Milano pick-six. Tied the NFL record with a 20th straight win by 10+ points.",
+  "allen": "26/38, 317 yds, 4 TD, 0 INT",
+  "hl": {
+   "id": "XDvsaZHpt50",
+   "secs": 562
+  }
  },
  {
   "src": "nflplus",
@@ -5198,7 +5612,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2022-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2022-reg-3",
+  "summary": "Played in ~100-degree heat with Hyde, Poyer and Dane Jackson out. Allen's 4th-and-goal pass to McKenzie failed, and time ran out on the final drive before a potential winning FG.",
+  "allen": "42/63, 400 yds, 2 TD, 0 INT",
+  "hl": {
+   "id": "gUvHlA1-JWQ",
+   "secs": 812
+  }
  },
  {
   "src": "nflplus",
@@ -5220,7 +5640,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/bills-at-ravens-2022-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-ravens-2022-reg-4",
+  "summary": "Trailed 20-3. Allen's 11-yd TD run tied it; Jordan Poyer's end-zone INT on 4th down set up Tyler Bass' 21-yd FG at the gun. First time the Bills won a game they never led until the final play.",
+  "allen": "19/36, 213 yds, 1 TD, 1 INT; 70 rush yds, 1 TD",
+  "hl": {
+   "id": "a_xvUuFHotQ",
+   "secs": 720
+  }
  },
  {
   "src": "nflplus",
@@ -5242,7 +5668,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2022-reg-5"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2022-reg-5",
+  "summary": "Gabe Davis 98-yd TD on the third play of the game; Allen threw for 424 (career high). Held Kenny Pickett's offense to one FG.",
+  "allen": "20/31, 424 yds, 4 TD, 1 INT",
+  "hl": {
+   "id": "OhgPS3s1TO8",
+   "secs": 711
+  }
  },
  {
   "src": "nflplus",
@@ -5267,7 +5699,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2022-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2022-reg-6",
+  "summary": "AFC title-game rematch. Allen's 14-yd TD to Dawson Knox with 1:09 left; Taron Johnson intercepted Mahomes to seal it. Allen became the first QB to beat Mahomes twice at Arrowhead.",
+  "allen": "27/40, 329 yds, 3 TD, 0 INT",
+  "hl": {
+   "id": "iWJO6oiV7NI",
+   "secs": 958
+  }
  },
  {
   "src": "nflplus",
@@ -5290,7 +5728,13 @@ window.GAMES = [
   ],
   "logo": "gb",
   "fr": "Green Bay Packers",
-  "url": "https://www.nfl.com/games/packers-at-bills-2022-reg-8"
+  "url": "https://www.nfl.com/games/packers-at-bills-2022-reg-8",
+  "summary": "SNF. Led 24-7 at half. Diggs' third straight 100-yd game. Bills 6-1 for the first time since 1993.",
+  "allen": "13/25, 218 yds, 2 TD, 2 INT",
+  "hl": {
+   "id": "1WwBq42po14",
+   "secs": 802
+  }
  },
  {
   "src": "nflplus",
@@ -5311,7 +5755,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2022-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-jets-2022-reg-9",
+  "summary": "Led 14-3 behind Allen's 36-yd TD run, but no second-half TD. Allen's 4th-down heave to Davis fell incomplete in an upset loss.",
+  "allen": "18/34, 205 yds, 0 TD, 2 INT; 86 rush yds, 2 TD",
+  "hl": {
+   "id": "-mMjBSavIzk",
+   "secs": 849
+  }
  },
  {
   "src": "nflplus",
@@ -5335,7 +5785,13 @@ window.GAMES = [
   ],
   "logo": "min",
   "fr": "Minnesota Vikings",
-  "url": "https://www.nfl.com/games/vikings-at-bills-2022-reg-10"
+  "url": "https://www.nfl.com/games/vikings-at-bills-2022-reg-10",
+  "summary": "OT loss. After a goal-line stand, Allen fumbled a snap at his own 1 and Minnesota recovered for a TD. Bass tied it to force OT; Patrick Peterson's INT of Allen ended it.",
+  "allen": "29/43, 330 yds, 1 TD, 2 INT; 84 rush yds",
+  "hl": {
+   "id": "Fg8T_xuOvPA",
+   "secs": 1211
+  }
  },
  {
   "src": "nflplus",
@@ -5357,7 +5813,13 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/browns-at-bills-2022-reg-11"
+  "url": "https://www.nfl.com/games/browns-at-bills-2022-reg-11",
+  "summary": "Home game moved to Ford Field by a lake-effect snowstorm. Scored on every second-half possession; Bass 6-for-6 on FGs incl. a 56-yarder.",
+  "allen": "18/27, 197 yds, 1 TD, 0 INT",
+  "hl": {
+   "id": "WcVZO752ujI",
+   "secs": 995
+  }
  },
  {
   "src": "nflplus",
@@ -5378,7 +5840,13 @@ window.GAMES = [
   ],
   "logo": "det",
   "fr": "Detroit Lions",
-  "url": "https://www.nfl.com/games/bills-at-lions-2022-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-lions-2022-reg-12",
+  "summary": "Thanksgiving. Allen hit Diggs for 36 yds with 23 seconds left to set up Bass' 45-yd winner. Tre'Davious White returned from his ACL tear; Von Miller tore his ACL.",
+  "allen": "24/42, 253 yds, 2 TD, 1 INT; 78 rush yds, 1 TD",
+  "hl": {
+   "id": "hROU2VNy6Vk",
+   "secs": 961
+  }
  },
  {
   "src": "nflplus",
@@ -5400,7 +5868,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2022-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2022-reg-13",
+  "summary": "TNF. Allen TDs to Diggs and Davis; an 8:55 third-quarter drive ended in a Singletary TD. First division win of the season.",
+  "allen": "22/33, 223 yds, 2 TD, 0 INT",
+  "hl": {
+   "id": "QVNULUu4xrs",
+   "secs": 606
+  }
  },
  {
   "src": "nflplus",
@@ -5422,7 +5896,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2022-reg-14"
+  "url": "https://www.nfl.com/games/jets-at-bills-2022-reg-14",
+  "summary": "Defense held NYJ to 76 rush yds with 4 sacks. Allen became the first QB with 6+ rushing TDs in five straight seasons.",
+  "allen": "16/27, 147 yds, 1 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "3Qs7lyDvtqI",
+   "secs": 603
+  }
  },
  {
   "src": "nflplus",
@@ -5443,7 +5923,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2022-reg-15"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2022-reg-15",
+  "summary": "Snow game. Miami scored 16 straight to lead 29-21; Allen tied it with a TD and 2-pt to Knox, then drove 86 yds for Bass' winning FG as time expired. Clinched a playoff spot.",
+  "allen": "25/40, 304 yds, 4 TD, 0 INT; 77 rush yds",
+  "hl": {
+   "id": "KiIiJMS4Yo0",
+   "secs": 919
+  }
  },
  {
   "src": "nflplus",
@@ -5466,7 +5952,36 @@ window.GAMES = [
   ],
   "logo": "chi",
   "fr": "Chicago Bears",
-  "url": "https://www.nfl.com/games/bills-at-bears-2022-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-bears-2022-reg-16",
+  "summary": "Coldest road game in team history. Outscored Chicago 29-3 in the second half with 254 rush yds. Clinched a third straight AFC East title.",
+  "allen": "15/26, 172 yds, 2 TD, 2 INT; rush TD",
+  "hl": {
+   "id": "Ww_T5edZeKQ",
+   "secs": 783
+  }
+ },
+ {
+  "src": "nflplus",
+  "date": "2023-01-02",
+  "season": 2022,
+  "type": "regular",
+  "label": "Week 17",
+  "loc": "away",
+  "ot": false,
+  "title": "Bills at Bengals",
+  "opp": "Cincinnati Bengals",
+  "oppShort": "Bengals",
+  "bills": 3,
+  "them": 7,
+  "players": [
+   "Josh Allen"
+  ],
+  "result": "NC",
+  "logo": "cin",
+  "fr": "Cincinnati Bengals",
+  "url": "https://www.nfl.com/games/bills-at-bengals-2022-reg-17",
+  "summary": "MNF game declared a no contest after Damar Hamlin suffered cardiac arrest on the field in the first quarter and was resuscitated by medical staff.",
+  "allen": ""
  },
  {
   "src": "nflplus",
@@ -5491,7 +6006,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2022-reg-18"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2022-reg-18",
+  "summary": "First game after Hamlin's collapse. Nyheim Hines returned the opening kickoff 96 yds for a TD and later another 101 yds. Clinched the AFC No. 2 seed.",
+  "allen": "19/31, 254 yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "8AefVowMiaQ",
+   "secs": 815
+  }
  },
  {
   "src": "nflplus",
@@ -5516,7 +6037,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2022-post-1"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2022-post-1",
+  "summary": "Built an early 17-0 lead over a Miami team starting its third-string QB, but Allen's turnovers let it get close; Buffalo held on.",
+  "allen": "23/39, 352 yds, 3 TD, 2 INT",
+  "hl": {
+   "id": "wBxAMoJw_Rw",
+   "secs": 986
+  }
  },
  {
   "src": "nflplus",
@@ -5537,7 +6064,13 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bengals-at-bills-2022-post-2"
+  "url": "https://www.nfl.com/games/bengals-at-bills-2022-post-2",
+  "summary": "Snowy rematch of the canceled game. Cincinnati controlled it start to finish; second straight divisional-round exit.",
+  "allen": "25/42, 264 yds, 0 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "BDPOZjNE8iI",
+   "secs": 851
+  }
  },
  {
   "src": "nflplus",
@@ -5560,7 +6093,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2023-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-jets-2023-reg-1",
+  "summary": "MNF, OT loss. Aaron Rodgers tore his Achilles four snaps in after a Leonard Floyd sack. Allen's four turnovers tied his career high; Xavier Gipson's punt-return TD won it in overtime.",
+  "allen": "29/41, 236 yds, 1 TD, 3 INT; lost fumble",
+  "hl": {
+   "id": "Zk8DnHKqBRg",
+   "secs": 788
+  }
  },
  {
   "src": "nflplus",
@@ -5584,7 +6123,13 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/raiders-at-bills-2023-reg-2"
+  "url": "https://www.nfl.com/games/raiders-at-bills-2023-reg-2",
+  "summary": "Bounce-back from the 4-turnover opener: Allen completed his first 13 passes and finished 31 of 37 with 3 TDs and no turnovers. James Cook career-best 123 rush yds; Bills held the ball for 40 minutes and picked off Jimmy Garoppolo twice.",
+  "allen": "31/37, 274 yds, 3 TD, 0 INT",
+  "hl": {
+   "id": "UdDHY5AUAKg",
+   "secs": 663
+  }
  },
  {
   "src": "nflplus",
@@ -5609,7 +6154,13 @@ window.GAMES = [
   ],
   "logo": "wsh",
   "fr": "Washington Commanders",
-  "url": "https://www.nfl.com/games/bills-at-commanders-2023-reg-3"
+  "url": "https://www.nfl.com/games/bills-at-commanders-2023-reg-3",
+  "summary": "Defense sacked Sam Howell nine times and forced five turnovers.",
+  "allen": "20/32, 218 yds, 1 TD, 1 INT; 46 rush yds, 1 TD",
+  "hl": {
+   "id": "nXkyPkOEA0E",
+   "secs": 692
+  }
  },
  {
   "src": "nflplus",
@@ -5632,7 +6183,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2023-reg-4"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2023-reg-4",
+  "summary": "Allen's first career perfect passer rating and 5 total TDs against a Miami team that scored 70 the week before. Damar Hamlin's first regular-season game since his cardiac arrest; Tre'Davious White tore his Achilles.",
+  "allen": "21/25, 320 yds, 4 TD, 0 INT; rush TD",
+  "hl": {
+   "id": "oX-Szmb3Ils",
+   "secs": 714
+  }
  },
  {
   "src": "nflplus",
@@ -5655,7 +6212,13 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2023-reg-5"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2023-reg-5",
+  "summary": "Played at Tottenham Hotspur Stadium. Gabe Davis 100 yds and a TD. Matt Milano and DaQuan Jones suffered injuries that required surgery.",
+  "allen": "27/40, 359 yds, 2 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "_Yp6Sq30eJA",
+   "secs": 726
+  }
  },
  {
   "src": "nflplus",
@@ -5677,7 +6240,13 @@ window.GAMES = [
   ],
   "logo": "nyg",
   "fr": "New York Giants",
-  "url": "https://www.nfl.com/games/giants-at-bills-2023-reg-6"
+  "url": "https://www.nfl.com/games/giants-at-bills-2023-reg-6",
+  "summary": "SNF vs. Brian Daboll's Giants with Tyrod Taylor starting. Trailed 6-0 entering the 4th; first win since 1987 after being shut out through three quarters.",
+  "allen": "19/30, 169 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "XSXvxJOpapc",
+   "secs": 775
+  }
  },
  {
   "src": "nflplus",
@@ -5699,7 +6268,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2023-reg-7"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2023-reg-7",
+  "summary": "Allen was intercepted on Buffalo's first snap and NE led 10-0. Buffalo rallied to lead 25-22 with 1:58 left, but Mac Jones drove 75 yds and hit Mike Gesicki for a 1-yd TD with 12 seconds left. Bill Belichick's 300th regular-season win.",
+  "allen": "27/41, 265 yds, 2 TD, 1 INT; rush TD; lost fumble",
+  "hl": {
+   "id": "JjxdKGOwYr0",
+   "secs": 803
+  }
  },
  {
   "src": "nflplus",
@@ -5721,7 +6296,9 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/buccaneers-at-bills-2023-reg-8"
+  "url": "https://www.nfl.com/games/buccaneers-at-bills-2023-reg-8",
+  "summary": "TNF. Allen threw 2 TDs (incl. Dalton Kincaid's first NFL TD) and ran for one while playing through an aggravated throwing-shoulder injury. Buffalo led 24-10 before Tampa's 17-play TD drive; Baker Mayfield's final Hail Mary fell incomplete. Allen 6-0 on TNF.",
+  "allen": "31/40, 324 yds, 2 TD, 1 INT; rush TD"
  },
  {
   "src": "nflplus",
@@ -5742,7 +6319,13 @@ window.GAMES = [
   ],
   "logo": "cin",
   "fr": "Cincinnati Bengals",
-  "url": "https://www.nfl.com/games/bills-at-bengals-2023-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-bengals-2023-reg-9",
+  "summary": "SNF. Cincinnati scored 21 in the first half; Allen's TD and 2-pt pass to Diggs cut it to 6, but the Bengals ran out the clock.",
+  "allen": "26/38, 258 yds, 1 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "vgbwUSb3q8k",
+   "secs": 784
+  }
  },
  {
   "src": "nflplus",
@@ -5764,7 +6347,13 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/broncos-at-bills-2023-reg-10"
+  "url": "https://www.nfl.com/games/broncos-at-bills-2023-reg-10",
+  "summary": "MNF. Four turnovers. Lutz missed a 41-yd FG at the end but Buffalo had 12 men on the field; he hit the retry as time expired. OC Ken Dorsey fired the next day.",
+  "allen": "15/26, 177 yds, 1 TD, 2 INT; rush TD; lost fumble",
+  "hl": {
+   "id": "88CVD5a9OpQ",
+   "secs": 866
+  }
  },
  {
   "src": "nflplus",
@@ -5788,7 +6377,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2023-reg-11"
+  "url": "https://www.nfl.com/games/jets-at-bills-2023-reg-11",
+  "summary": "First game under interim OC Joe Brady. Allen's 19th straight game with a TD pass broke Jim Kelly's record; 81-yd TD to Shakir. Rasul Douglas 2 INT + fumble recovery; Jets 0-for-11 on third down.",
+  "allen": "20/32, 275 yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "1IdXSsK6IPo",
+   "secs": 708
+  }
  },
  {
   "id": "CSx-hbOD-dg",
@@ -5812,7 +6407,13 @@ window.GAMES = [
   ],
   "dur": "2:39:28",
   "src": "youtube",
-  "fr": "Philadelphia Eagles"
+  "fr": "Philadelphia Eagles",
+  "summary": "OT loss. Outgained Philly 505-378. Jake Elliott's 59-yd FG in the rain forced OT; Tyrel Dodson's apparent forced fumble was ruled incomplete, and Jalen Hurts won it on a 12-yd run.",
+  "allen": "29/51, 339 yds, 2 TD, 1 INT; 81 rush yds, 2 TD",
+  "hl": {
+   "id": "RbplX6ELLaQ",
+   "secs": 1030
+  }
  },
  {
   "src": "nflplus",
@@ -5834,7 +6435,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/bills-at-chiefs-2023-reg-14"
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2023-reg-14",
+  "summary": "Led 14-0 early. Kadarius Toney's offside penalty wiped out KC's go-ahead hook-and-lateral TD, and the defense then forced a turnover on downs.",
+  "allen": "23/42, 233 yds, 1 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "aYvAakypELE",
+   "secs": 946
+  }
  },
  {
   "src": "nflplus",
@@ -5857,7 +6464,13 @@ window.GAMES = [
   ],
   "logo": "dal",
   "fr": "Dallas Cowboys",
-  "url": "https://www.nfl.com/games/cowboys-at-bills-2023-reg-15"
+  "url": "https://www.nfl.com/games/cowboys-at-bills-2023-reg-15",
+  "summary": "Run-heavy plan in heavy rain; career day for James Cook. First back-to-back wins since Weeks 2-4.",
+  "allen": "7/15, 94 yds, 1 TD; rush TD",
+  "hl": {
+   "id": "qc7PxMEPP5M",
+   "secs": 724
+  }
  },
  {
   "src": "nflplus",
@@ -5880,7 +6493,13 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/bills-at-chargers-2023-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-chargers-2023-reg-16",
+  "summary": "Three turnovers vs. a Herbert-less Chargers team. Allen's 13-play drive set up Bass' go-ahead FG with 28 seconds left; clinched 5th straight winning season.",
+  "allen": "15/21, 237 yds, 1 TD, 1 INT; 2 rush TD",
+  "hl": {
+   "id": "vqiGrrmpL34",
+   "secs": 769
+  }
  },
  {
   "src": "nflplus",
@@ -5905,7 +6524,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2023-reg-17"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2023-reg-17",
+  "summary": "Four takeaways including a Rasul Douglas pick-six; Bills ran out the final five minutes.",
+  "allen": "15/30, 169 yds, 0 TD, 1 INT; 2 rush TD",
+  "hl": {
+   "id": "6SGIF0At2yg",
+   "secs": 778
+  }
  },
  {
   "id": "c1dcPID8Rxg",
@@ -5927,7 +6552,13 @@ window.GAMES = [
   ],
   "dur": "1:57:14",
   "src": "youtube",
-  "fr": "Miami Dolphins"
+  "fr": "Miami Dolphins",
+  "summary": "SNF for the division. Deonte Harty's franchise-record punt-return TD and Allen's TD to Dawson Knox; a late INT of Tua sealed the 4th straight AFC East title and No. 2 seed.",
+  "allen": "30/38, 359 yds, 2 TD, 2 INT; 67 rush yds; lost fumble",
+  "hl": {
+   "id": "5kHYGN4IOzg",
+   "secs": 857
+  }
  },
  {
   "src": "nflplus",
@@ -5950,7 +6581,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/steelers-at-bills-2023-post-1"
+  "url": "https://www.nfl.com/games/steelers-at-bills-2023-post-1",
+  "summary": "Played on a Monday after a snowstorm postponed it. Allen ran for a 52-yd TD; fourth straight season with a playoff win.",
+  "allen": "21/30, 203 yds, 3 TD, 0 INT; 74 rush yds, 1 TD",
+  "hl": {
+   "id": "9_4Ybszo0lk",
+   "secs": 804
+  }
  },
  {
   "src": "nflplus",
@@ -5971,7 +6608,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2023-post-2"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2023-post-2",
+  "summary": "Five lead changes. Diggs had two drops and a fake punt failed. Tyler Bass missed a 44-yd tying FG wide right with 1:43 left; third straight divisional-round exit.",
+  "allen": "26/39, 186 yds, 1 TD; 72 rush yds, 2 TD",
+  "hl": {
+   "id": "Clj_Bdf6toA",
+   "secs": 860
+  }
  },
  {
   "src": "nflplus",
@@ -5994,7 +6637,13 @@ window.GAMES = [
   ],
   "logo": "ari",
   "fr": "Arizona Cardinals",
-  "url": "https://www.nfl.com/games/cardinals-at-bills-2024-reg-1"
+  "url": "https://www.nfl.com/games/cardinals-at-bills-2024-reg-1",
+  "summary": "Trailed 17-3; 28-3 run across halftime. Allen hurdled for a TD. Dallas 96-yd kickoff-return TD made it close.",
+  "allen": "18/23, 232 yds, 2 TD, 0 INT; 2 rush TD",
+  "hl": {
+   "id": "XlSupuCMM4Q",
+   "secs": 795
+  }
  },
  {
   "src": "nflplus",
@@ -6018,7 +6667,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2024-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2024-reg-2",
+  "summary": "TNF. Cook 3 first-half TDs. Bills picked off Tua 3 times; he left with a concussion.",
+  "allen": "13/19, 139 yds, 1 TD",
+  "hl": {
+   "id": "CCI3XPFjqn8",
+   "secs": 668
+  }
  },
  {
   "src": "nflplus",
@@ -6040,7 +6695,13 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/jaguars-at-bills-2024-reg-3"
+  "url": "https://www.nfl.com/games/jaguars-at-bills-2024-reg-3",
+  "summary": "MNF. TDs on all five first-half drives. Allen's 11th career 4-TD game set a team record. Damar Hamlin's first career INT.",
+  "allen": "23/30, 263 yds, 4 TD, 0 INT",
+  "hl": {
+   "id": "06I2wsBWe5U",
+   "secs": 744
+  }
  },
  {
   "src": "nflplus",
@@ -6061,7 +6722,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/bills-at-ravens-2024-reg-4"
+  "url": "https://www.nfl.com/games/bills-at-ravens-2024-reg-4",
+  "summary": "SNF. Henry's 87-yd TD on the first snap (Ravens record); 199 yds total. Buffalo's first loss.",
+  "allen": "16/29, 180 yds, 0 TD; lost fumble",
+  "hl": {
+   "id": "drNw6IAsK5E",
+   "secs": 716
+  }
  },
  {
   "src": "nflplus",
@@ -6084,7 +6751,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2024-reg-5"
+  "url": "https://www.nfl.com/games/bills-at-texans-2024-reg-5",
+  "summary": "Allen started 1-for-11 without Shakir. Came back from 20-3 to tie, botched the final possession, and Fairbairn hit a 59-yd FG at the gun.",
+  "allen": "9/30, 131 yds, 1 TD",
+  "hl": {
+   "id": "yeVMkqh_rwE",
+   "secs": 770
+  }
  },
  {
   "src": "nflplus",
@@ -6107,7 +6780,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2024-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-jets-2024-reg-6",
+  "summary": "MNF flag-fest (22 penalties, 4 missed kicks). Overcame Rodgers' Hail Mary; Taron Johnson's INT sealed it.",
+  "allen": "19/25, 215 yds, 2 TD; rush TD",
+  "hl": {
+   "id": "wAa9tGUdTM4",
+   "secs": 755
+  }
  },
  {
   "src": "nflplus",
@@ -6130,7 +6809,13 @@ window.GAMES = [
   ],
   "logo": "ten",
   "fr": "Tennessee Titans",
-  "url": "https://www.nfl.com/games/titans-at-bills-2024-reg-7"
+  "url": "https://www.nfl.com/games/titans-at-bills-2024-reg-7",
+  "summary": "Amari Cooper's first Bills catch was the go-ahead TD. 34 unanswered points. Coleman 125 rec yds.",
+  "allen": "21/33, 323 yds, 2 TD, 0 INT",
+  "hl": {
+   "id": "kc7tZxwKadU",
+   "secs": 670
+  }
  },
  {
   "src": "nflplus",
@@ -6153,7 +6838,13 @@ window.GAMES = [
   ],
   "logo": "sea",
   "fr": "Seattle Seahawks",
-  "url": "https://www.nfl.com/games/bills-at-seahawks-2024-reg-8"
+  "url": "https://www.nfl.com/games/bills-at-seahawks-2024-reg-8",
+  "summary": "Allen's first INT of the season. Cook 111 yds, 2 TD. Seattle got 10 points from three goal-line trips.",
+  "allen": "24/34, 283 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "P1VGmink1X0",
+   "secs": 711
+  }
  },
  {
   "id": "iIlNNJy1VJw",
@@ -6175,7 +6866,13 @@ window.GAMES = [
   ],
   "dur": "1:52:31",
   "src": "youtube",
-  "fr": "Miami Dolphins"
+  "fr": "Miami Dolphins",
+  "summary": "Three second-half TD passes. Tyler Bass hit a franchise-record 61-yd FG with 5 sec left.",
+  "allen": "25/39, 235 yds, 3 TD, 1 INT",
+  "hl": {
+   "id": "w9E1Cy0RokQ",
+   "secs": 849
+  }
  },
  {
   "src": "nflplus",
@@ -6200,7 +6897,13 @@ window.GAMES = [
   ],
   "logo": "ind",
   "fr": "Indianapolis Colts",
-  "url": "https://www.nfl.com/games/bills-at-colts-2024-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-colts-2024-reg-10",
+  "summary": "Taron Johnson pick-six on Flacco's first pass; Flacco had 4 turnovers. First Bills win in Indy since 1998.",
+  "allen": "22/37, 280 yds, 0 TD, 2 INT; rush TD",
+  "hl": {
+   "id": "M0hCwOqL5_A",
+   "secs": 831
+  }
  },
  {
   "src": "nflplus",
@@ -6224,7 +6927,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2024-reg-11"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2024-reg-11",
+  "summary": "Allen's 26-yd TD run on 4th-and-2 with 2:17 left sealed it and ended KC's bid for a perfect season.",
+  "allen": "27/40, 262 yds, 1 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "Miiu7KT2328",
+   "secs": 834
+  }
  },
  {
   "src": "nflplus",
@@ -6246,7 +6955,13 @@ window.GAMES = [
   ],
   "logo": "sf",
   "fr": "San Francisco 49ers",
-  "url": "https://www.nfl.com/games/49ers-at-bills-2024-reg-13"
+  "url": "https://www.nfl.com/games/49ers-at-bills-2024-reg-13",
+  "summary": "SNF in snow. Allen caught his own deflected pass for a TD - first QB with pass, rush and receiving TDs in one game. Clinched 5th straight AFC East.",
+  "allen": "13/17, 148 yds, 2 TD; rush TD; rec TD",
+  "hl": {
+   "id": "XrOIYYT8e94",
+   "secs": 826
+  }
  },
  {
   "id": "xaLPZvkWSsU",
@@ -6266,7 +6981,13 @@ window.GAMES = [
   ],
   "dur": "2:01:09",
   "src": "youtube",
-  "fr": "Los Angeles Rams"
+  "fr": "Los Angeles Rams",
+  "summary": "Allen scored all six TDs (NFL first) but Stafford hit Nacua with 1:54 left. First team to lose with six TDs and no turnovers.",
+  "allen": "22/37, 342 yds, 3 TD; 82 rush yds, 3 TD",
+  "hl": {
+   "id": "S1ELXcwu-wc",
+   "secs": 905
+  }
  },
  {
   "id": "hfBFVWYPV2U",
@@ -6289,7 +7010,13 @@ window.GAMES = [
   ],
   "dur": "2:15:51",
   "src": "youtube",
-  "fr": "Detroit Lions"
+  "fr": "Detroit Lions",
+  "summary": "Ended Detroit's franchise-record 11-game win streak.",
+  "allen": "23/34, 362 yds, 2 TD; 68 rush yds, 2 TD",
+  "hl": {
+   "id": "Qa0mNmToOSA",
+   "secs": 1202
+  }
  },
  {
   "src": "nflplus",
@@ -6311,7 +7038,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2024-reg-16"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2024-reg-16",
+  "summary": "Came back from 14-0; three forced turnovers. Taron Johnson's end-zone fumble recovery decided it while Allen's elbow was checked.",
+  "allen": "16/29, 154 yds, 1 TD, 1 INT",
+  "hl": {
+   "id": "XSjfrXwcrdw",
+   "secs": 950
+  }
  },
  {
   "src": "nflplus",
@@ -6335,7 +7068,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2024-reg-17"
+  "url": "https://www.nfl.com/games/jets-at-bills-2024-reg-17",
+  "summary": "Clinched AFC No. 2 seed. Allen first player with five straight 40-TD seasons; tied Thurman Thomas with 65th rush TD.",
+  "allen": "16/27, 182 yds, 2 TD; rush TD",
+  "hl": {
+   "id": "2BgmVqaBj0M",
+   "secs": 880
+  }
  },
  {
   "src": "nflplus",
@@ -6357,7 +7096,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2024-reg-18"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2024-reg-18",
+  "summary": "Starters rested with the seed locked.",
+  "allen": "Started, no stats",
+  "hl": {
+   "id": "sDE_C1_TY0I",
+   "secs": 608
+  }
  },
  {
   "src": "nflplus",
@@ -6379,7 +7124,13 @@ window.GAMES = [
   ],
   "logo": "den",
   "fr": "Denver Broncos",
-  "url": "https://www.nfl.com/games/broncos-at-bills-2024-post-1"
+  "url": "https://www.nfl.com/games/broncos-at-bills-2024-post-1",
+  "summary": "Scored on 6 of first 7 drives; 23-minute TOP edge. Cook 120 yds, first Bills 100-yd playoff rusher since 1995.",
+  "allen": "272 yds, 2 TD, 0 INT; 46 rush yds",
+  "hl": {
+   "id": "wlRhI-wY0C0",
+   "secs": 783
+  }
  },
  {
   "id": "-p4F0l0Bw8w",
@@ -6402,7 +7153,13 @@ window.GAMES = [
   ],
   "dur": "1:46:33",
   "src": "youtube",
-  "fr": "Baltimore Ravens"
+  "fr": "Baltimore Ravens",
+  "summary": "Snow. Forced 3 turnovers. Mark Andrews dropped the tying 2-pt pass with 1:33 left. Ended three straight divisional exits.",
+  "allen": "16/22, 127 yds, 0 TD, 0 INT; 20 rush yds, 2 TD",
+  "hl": {
+   "id": "C9Ate21AHKs",
+   "secs": 759
+  }
  },
  {
   "id": "Hc6D6PJu1K4",
@@ -6424,7 +7181,13 @@ window.GAMES = [
   ],
   "dur": "1:59:46",
   "src": "youtube",
-  "fr": "Kansas City Chiefs"
+  "fr": "Kansas City Chiefs",
+  "summary": "Allen stopped on a 4th-and-1 sneak, then tied it 29-29 on 4th-and-goal. Final 4th-and-5 pass fell through Kincaid's arms. 4th KC playoff elimination in 5 years.",
+  "allen": "237 yds, 2 TD, 0 INT; 39 rush yds",
+  "hl": {
+   "id": "4DAFwo8dvEc",
+   "secs": 985
+  }
  },
  {
   "id": "McYwjU1ErO4",
@@ -6446,7 +7209,13 @@ window.GAMES = [
   ],
   "dur": "2:07:24",
   "src": "youtube",
-  "fr": "Baltimore Ravens"
+  "fr": "Baltimore Ravens",
+  "summary": "SNF. Down 15 with under 4 minutes left; Henry fumbled at 3:10 and Allen led three scores. Matt Prater's 32-yd FG won it at the gun.",
+  "allen": "33/46, 394 yds, 2 TD, 0 INT; 30 rush yds, 2 TD",
+  "hl": {
+   "id": "37U_cW0OByc",
+   "secs": 1277
+  }
  },
  {
   "src": "nflplus",
@@ -6468,7 +7237,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2025-reg-2"
+  "url": "https://www.nfl.com/games/bills-at-jets-2025-reg-2",
+  "summary": "Allen missed two plays with a bloody nose. Cook 132 rush yds, 2 TD. Allen pulled up 30-3.",
+  "allen": "14/25, 148 yds, 0 TD",
+  "hl": {
+   "id": "VUUAjfWorNc",
+   "secs": 628
+  }
  },
  {
   "src": "nflplus",
@@ -6491,7 +7266,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2025-reg-3"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2025-reg-3",
+  "summary": "TNF. Roughing-the-punter penalty set up the go-ahead TD; Bernard intercepted Tua at the BUF 21 with 3 min left.",
+  "allen": "22/28, 213 yds, 3 TD, 0 INT",
+  "hl": {
+   "id": "ctvBmmLkC1k",
+   "secs": 1010
+  }
  },
  {
   "src": "nflplus",
@@ -6514,7 +7295,13 @@ window.GAMES = [
   ],
   "logo": "no",
   "fr": "New Orleans Saints",
-  "url": "https://www.nfl.com/games/saints-at-bills-2025-reg-4"
+  "url": "https://www.nfl.com/games/saints-at-bills-2025-reg-4",
+  "summary": "Clinging to 21-19 until Allen hit a wide-open Kincaid for a 28-yd TD with 7:07 left. Tied Cam Newton's record for games with pass and rush TD.",
+  "allen": "16/22, 209 yds, 2 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "jxZLukUcBDM",
+   "secs": 891
+  }
  },
  {
   "src": "nflplus",
@@ -6535,7 +7322,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2025-reg-5"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2025-reg-5",
+  "summary": "SNF. Diggs had 146 yds in his return; Borregales hit a 52-yd FG with 15 sec left. Ended Buffalo's 13-game home win streak.",
+  "allen": "22/31, 253 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "hFfx8yGw34Q",
+   "secs": 1230
+  }
  },
  {
   "src": "nflplus",
@@ -6557,7 +7350,13 @@ window.GAMES = [
   ],
   "logo": "atl",
   "fr": "Atlanta Falcons",
-  "url": "https://www.nfl.com/games/bills-at-falcons-2025-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-falcons-2025-reg-6",
+  "summary": "MNF. Bijan Robinson ran for 170 yds incl. an 81-yd TD. Buffalo's lowest point total in 19 games.",
+  "allen": "15/26, 180 yds, 2 TD, 2 INT",
+  "hl": {
+   "id": "7igpt0dW1Uw",
+   "secs": 1133
+  }
  },
  {
   "src": "nflplus",
@@ -6580,7 +7379,13 @@ window.GAMES = [
   ],
   "logo": "car",
   "fr": "Carolina Panthers",
-  "url": "https://www.nfl.com/games/bills-at-panthers-2025-reg-8"
+  "url": "https://www.nfl.com/games/bills-at-panthers-2025-reg-8",
+  "summary": "Out of the bye. Cook career-high 216 rush yds, 2 TD. Shakir 54-yd catch-and-run TD.",
+  "allen": "12/19, 163 yds, 1 TD, 0 INT; 7 rush yds, 2 TD",
+  "hl": {
+   "id": "wuJGt_Z81sI",
+   "secs": 710
+  }
  },
  {
   "id": "4gxq8Na22nA",
@@ -6603,7 +7408,13 @@ window.GAMES = [
   ],
   "dur": "1:53:08",
   "src": "youtube",
-  "fr": "Kansas City Chiefs"
+  "fr": "Kansas City Chiefs",
+  "summary": "Allen's career-best 88.5% completion rate. Survived two Hail Marys; 5th straight regular-season win over KC. Kincaid 101 yds.",
+  "allen": "23/26, 273 yds, 1 TD, 0 INT; 19 rush yds, 2 TD",
+  "hl": {
+   "id": "G9SIgQo88zg",
+   "secs": 984
+  }
  },
  {
   "src": "nflplus",
@@ -6627,7 +7438,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/bills-at-dolphins-2025-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2025-reg-10",
+  "summary": "Turnovers by Allen and Cook; Buffalo scoreless until the 4th. Achane 225 scrimmage yds.",
+  "allen": "28/40, 306 yds, 2 TD, 1 INT",
+  "hl": {
+   "id": "F7LaFBcpJvM",
+   "secs": 735
+  }
  },
  {
   "src": "nflplus",
@@ -6650,7 +7467,13 @@ window.GAMES = [
   ],
   "logo": "tb",
   "fr": "Tampa Bay Buccaneers",
-  "url": "https://www.nfl.com/games/buccaneers-at-bills-2025-reg-11"
+  "url": "https://www.nfl.com/games/buccaneers-at-bills-2025-reg-11",
+  "summary": "Allen's second career 3-pass/3-rush TD game (first player with two). Nine lead changes; first 44-32 final in NFL history.",
+  "allen": "19/30, 317 yds, 3 TD, 2 INT; 3 rush TD",
+  "hl": {
+   "id": "CpxkriQh6DM",
+   "secs": 1098
+  }
  },
  {
   "src": "nflplus",
@@ -6672,7 +7495,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2025-reg-12"
+  "url": "https://www.nfl.com/games/bills-at-texans-2025-reg-12",
+  "summary": "TNF. Allen sacked a career-high 8 times; Calen Bullock forced 3 turnovers. Allen's first Thursday loss after 8-0.",
+  "allen": "24/34, 253 yds, 0 TD, 2 INT",
+  "hl": {
+   "id": "nwWQvs4NlJA",
+   "secs": 1101
+  }
  },
  {
   "src": "nflplus",
@@ -6694,7 +7523,13 @@ window.GAMES = [
   ],
   "logo": "pit",
   "fr": "Pittsburgh Steelers",
-  "url": "https://www.nfl.com/games/bills-at-steelers-2025-reg-13"
+  "url": "https://www.nfl.com/games/bills-at-steelers-2025-reg-13",
+  "summary": "Benford scoop-and-score off a Bosa sack. Cook 144 yds. Allen's 76th career rush TD, most ever by a QB.",
+  "allen": "15/23, 123 yds, 1 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "nOkuO7Yat90",
+   "secs": 757
+  }
  },
  {
   "id": "8QPDsrpMh9o",
@@ -6717,7 +7552,13 @@ window.GAMES = [
   ],
   "dur": "2:05:18",
   "src": "youtube",
-  "fr": "Cincinnati Bengals"
+  "fr": "Cincinnati Bengals",
+  "summary": "Snow. Down 28-18 with ~8 min left, scored 21 straight. Benford pick-six; Allen's 40-yd TD run is longest by a Bills QB.",
+  "allen": "22/29, 251 yds, 3 TD; rush TD",
+  "hl": {
+   "id": "7n3i-a6pJtM",
+   "secs": 954
+  }
  },
  {
   "src": "nflplus",
@@ -6742,7 +7583,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/bills-at-patriots-2025-reg-15"
+  "url": "https://www.nfl.com/games/bills-at-patriots-2025-reg-15",
+  "summary": "Came back from 21-0 with five straight TD drives. Patriots had been 120-0 when leading by 17+. Cook 2 rush TD + 1 rec TD.",
+  "allen": "19/28, 193 yds, 3 TD, 0 INT; 48 rush yds",
+  "hl": {
+   "id": "ayjLNfBRZ1I",
+   "secs": 783
+  }
  },
  {
   "src": "nflplus",
@@ -6766,7 +7613,13 @@ window.GAMES = [
   ],
   "logo": "cle",
   "fr": "Cleveland Browns",
-  "url": "https://www.nfl.com/games/bills-at-browns-2025-reg-16"
+  "url": "https://www.nfl.com/games/bills-at-browns-2025-reg-16",
+  "summary": "Cook 117 yds, 2 TD. Colts loss the next night clinched a playoff spot.",
+  "allen": "12/19, 130 yds, 0 TD, 0 INT; 17 rush yds (played through foot injury)",
+  "hl": {
+   "id": "aJNfBaKhus4",
+   "secs": 920
+  }
  },
  {
   "src": "nflplus",
@@ -6788,7 +7641,13 @@ window.GAMES = [
   ],
   "logo": "phi",
   "fr": "Philadelphia Eagles",
-  "url": "https://www.nfl.com/games/eagles-at-bills-2025-reg-17"
+  "url": "https://www.nfl.com/games/eagles-at-bills-2025-reg-17",
+  "summary": "Scoreless for 54 minutes; one XP blocked. Allen missed an open Shakir on the winning 2-pt try with 5 sec left. Patriots clinched AFC East.",
+  "allen": "23/35, 262 yds, 0 TD, 0 INT; 27 rush yds, 2 TD; lost fumble",
+  "hl": {
+   "id": "HetvEG7ndGQ",
+   "secs": 722
+  }
  },
  {
   "src": "nflplus",
@@ -6811,7 +7670,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/jets-at-bills-2025-reg-18"
+  "url": "https://www.nfl.com/games/jets-at-bills-2025-reg-18",
+  "summary": "Allen took one snap to extend his start streak to 135, then Trubisky played. Final regular-season game at old Highmark Stadium.",
+  "allen": "1 snap",
+  "hl": {
+   "id": "ZzMyyUsDgx0",
+   "secs": 735
+  }
  },
  {
   "src": "nflplus",
@@ -6835,7 +7700,13 @@ window.GAMES = [
   ],
   "logo": "jax",
   "fr": "Jacksonville Jaguars",
-  "url": "https://www.nfl.com/games/bills-at-jaguars-2025-post-1"
+  "url": "https://www.nfl.com/games/bills-at-jaguars-2025-post-1",
+  "summary": "First road playoff win in 30+ years. Allen scored the winner on a push play; Cole Bishop's INT sealed it.",
+  "allen": "28/35, 273 yds, 1 TD, 0 INT; 33 rush yds, 2 TD",
+  "hl": {
+   "id": "OZrEboMLou4",
+   "secs": 1034
+  }
  },
  {
   "id": "JMZDdob8W8s",
@@ -6858,7 +7729,13 @@ window.GAMES = [
   ],
   "dur": "3:22:08",
   "src": "youtube",
-  "fr": "Denver Broncos"
+  "fr": "Denver Broncos",
+  "summary": "Four Allen turnovers after six straight turnover-free playoff games. Prater's 50-yarder forced OT; McMillian INT set up Lutz's winner. McDermott fired after.",
+  "allen": "25/39, 283 yds, 3 TD, 2 INT; 66 rush yds; 2 fumbles lost",
+  "hl": {
+   "id": "VqXRI7Mag3E",
+   "secs": 1125
+  }
  },
  {
   "src": "nflplus",
@@ -6881,7 +7758,13 @@ window.GAMES = [
   ],
   "logo": "hou",
   "fr": "Houston Texans",
-  "url": "https://www.nfl.com/games/bills-at-texans-2026-reg-1"
+  "url": "https://www.nfl.com/games/bills-at-texans-2026-reg-1",
+  "summary": "Allen hit Josh Palmer for a 34-yd TD with 1:36 left in a game with nine lead changes; Rousseau strip-sack ended Houston's last drive. Joe Brady's head-coaching debut.",
+  "allen": "20/29, 334 yds, 2 TD, 0 INT; 23 rush yds, 2 TD",
+  "hl": {
+   "id": "X3AZfHgZXFE",
+   "secs": 886
+  }
  },
  {
   "src": "nflplus",
@@ -6904,7 +7787,13 @@ window.GAMES = [
   ],
   "logo": "det",
   "fr": "Detroit Lions",
-  "url": "https://www.nfl.com/games/lions-at-bills-2026-reg-2"
+  "url": "https://www.nfl.com/games/lions-at-bills-2026-reg-2",
+  "summary": "First regular-season game at the new Highmark Stadium. Allen had 5 total TDs; Bills led 27-10 at half.",
+  "allen": "20/31, 248 yds, 3 TD, 0 INT; 69 rush yds, 2 TD",
+  "hl": {
+   "id": "ULjOfKcZl4o",
+   "secs": 913
+  }
  },
  {
   "src": "nflplus",
@@ -6928,7 +7817,13 @@ window.GAMES = [
   ],
   "logo": "lac",
   "fr": "Los Angeles Chargers",
-  "url": "https://www.nfl.com/games/chargers-at-bills-2026-reg-3"
+  "url": "https://www.nfl.com/games/chargers-at-bills-2026-reg-3",
+  "summary": "Survived five turnovers. Allen's 1-yd TD run put Buffalo ahead in the 4th; Gardner-Johnson's goal-line INT saved it. Cook 154 rush yds.",
+  "allen": "16/26, 204 yds, 0 TD, 2 INT; 22 rush yds, 2 TD",
+  "hl": {
+   "id": "v__pg6qIYL4",
+   "secs": 919
+  }
  },
  {
   "src": "nflplus",
@@ -6951,7 +7846,13 @@ window.GAMES = [
   ],
   "logo": "ne",
   "fr": "New England Patriots",
-  "url": "https://www.nfl.com/games/patriots-at-bills-2026-reg-4"
+  "url": "https://www.nfl.com/games/patriots-at-bills-2026-reg-4",
+  "summary": "Bills led 26-21 with 4:27 left; Maye drove 73 yds and hit Efton Chism for a one-handed go-ahead TD. Woodson's INT of Allen sealed it.",
+  "allen": "23/33, 253 yds, 1 TD, 1 INT; 4 rush yds, 1 TD",
+  "hl": {
+   "id": "Z5zAM_GLGI0",
+   "secs": 901
+  }
  },
  {
   "id": "7TyuCc1VfUw",
@@ -6974,7 +7875,13 @@ window.GAMES = [
   ],
   "dur": "2:28:45",
   "src": "youtube",
-  "fr": "Los Angeles Rams"
+  "fr": "Los Angeles Rams",
+  "summary": "OT win without Moore and Palmer. Cook fumbled in OT but Rousseau blocked the Rams' FG; Bass won it. Allen's first career OT win after 0-7.",
+  "allen": "12/19, 210 yds, 1 TD, 1 INT; 121 rush yds, 1 TD",
+  "hl": {
+   "id": "GP9zR_SKRr0",
+   "secs": 1345
+  }
  },
  {
   "src": "nflplus",
@@ -6997,7 +7904,13 @@ window.GAMES = [
   ],
   "logo": "lv",
   "fr": "Las Vegas Raiders",
-  "url": "https://www.nfl.com/games/bills-at-raiders-2026-reg-6"
+  "url": "https://www.nfl.com/games/bills-at-raiders-2026-reg-6",
+  "summary": "Allen tied Jim Kelly's franchise TD-pass record. Bills recovered the onside kick after Cousins' late TD. Gardner-Johnson ejected for spitting.",
+  "allen": "23/33, 255 yds, 2 TD, 0 INT; 1 rush yd",
+  "hl": {
+   "id": "JCwv4Mrkdd8",
+   "secs": 909
+  }
  },
  {
   "src": "nflplus",
@@ -7020,7 +7933,13 @@ window.GAMES = [
   ],
   "logo": "bal",
   "fr": "Baltimore Ravens",
-  "url": "https://www.nfl.com/games/ravens-at-bills-2026-reg-8"
+  "url": "https://www.nfl.com/games/ravens-at-bills-2026-reg-8",
+  "summary": "Lamar Jackson hurt his thumb on Baltimore's first snap. Allen passed Kelly for the franchise TD-pass record with Kelly in attendance. Defense held BAL to 144 yds.",
+  "allen": "21/34, 289 yds, 2 TD, 1 INT; 30 rush yds, 1 TD",
+  "hl": {
+   "id": "3xMS3qL2KwY",
+   "secs": 1019
+  }
  },
  {
   "src": "nflplus",
@@ -7044,7 +7963,13 @@ window.GAMES = [
   ],
   "logo": "min",
   "fr": "Minnesota Vikings",
-  "url": "https://www.nfl.com/games/bills-at-vikings-2026-reg-9"
+  "url": "https://www.nfl.com/games/bills-at-vikings-2026-reg-9",
+  "summary": "MNF. Bills held the ball 42:32. Carson Wentz went 8-of-25 for 81 yds with three turnovers.",
+  "allen": "21/31, 234 yds, 1 TD, 1 INT; 15 rush yds",
+  "hl": {
+   "id": "2_ruHrqYSI4",
+   "secs": 997
+  }
  },
  {
   "src": "nflplus",
@@ -7068,7 +7993,13 @@ window.GAMES = [
   ],
   "logo": "nyj",
   "fr": "New York Jets",
-  "url": "https://www.nfl.com/games/bills-at-jets-2026-reg-10"
+  "url": "https://www.nfl.com/games/bills-at-jets-2026-reg-10",
+  "summary": "Best start (8-1) in 35 years. Allen reached 10+ rush TDs for a 4th straight season. Cook 157 yds incl. 74-yd TD.",
+  "allen": "11/21, 196 yds, 1 TD, 1 INT; 5 rush yds, 2 TD",
+  "hl": {
+   "id": "Ix5ccUgKSh4",
+   "secs": 979
+  }
  },
  {
   "src": "nflplus",
@@ -7092,7 +8023,13 @@ window.GAMES = [
   ],
   "logo": "mia",
   "fr": "Miami Dolphins",
-  "url": "https://www.nfl.com/games/dolphins-at-bills-2026-reg-11"
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2026-reg-11",
+  "summary": "Defense extended its streak to 15+ quarters without allowing a TD. Rousseau 2 sacks. 9-1 for first time since 1991.",
+  "allen": "27/45, 304 yds, 1 TD, 2 INT",
+  "hl": {
+   "id": "F69kepglAY0",
+   "secs": 919
+  }
  },
  {
   "src": "nflplus",
@@ -7113,7 +8050,13 @@ window.GAMES = [
   ],
   "logo": "kc",
   "fr": "Kansas City Chiefs",
-  "url": "https://www.nfl.com/games/chiefs-at-bills-2026-reg-12"
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2026-reg-12",
+  "summary": "Thanksgiving in the rain. Allen's worst game of the year, but Bass tied it from 54 and won it with a 57-yd FG. Mahomes held to 174 yds.",
+  "allen": "10/21, 81 yds, 0 TD, 2 INT; 43 rush yds",
+  "hl": {
+   "id": "WDYynoHb2Bs",
+   "secs": 780
+  }
  },
  {
   "id": "3f6nuoB9228",
@@ -7133,7 +8076,13 @@ window.GAMES = [
   ],
   "dur": "2:00:52",
   "src": "youtube",
-  "fr": "New England Patriots"
+  "fr": "New England Patriots",
+  "summary": "Cook TD gave Buffalo a 24-23 lead; Borregales' 4th FG retook it. Allen stuffed on a 4th-down sneak late. Patriots swept the series.",
+  "allen": "18/31, 217 yds, 2 TD, 1 INT; 70 rush yds",
+  "hl": {
+   "id": "i4tYnf3BbyY",
+   "secs": 838
+  }
  },
  {
   "id": "_dEDh5hd_Mg",
@@ -7154,7 +8103,13 @@ window.GAMES = [
   ],
   "dur": "2:15:59",
   "src": "youtube",
-  "fr": "Green Bay Packers"
+  "fr": "Green Bay Packers",
+  "summary": "SNF. Came back from 30-13. Allen went down short of the goal line on purpose to burn clock, then scored on a sneak with 21 seconds left.",
+  "allen": "28/34, 256 yds, 4 TD, 1 INT; 49 rush yds, 1 TD",
+  "hl": {
+   "id": "sQO1lJJYIYc",
+   "secs": 1202
+  }
  },
  {
   "src": "nflplus",
@@ -7177,6 +8132,12 @@ window.GAMES = [
   ],
   "logo": "chi",
   "fr": "Chicago Bears",
-  "url": "https://www.nfl.com/games/bears-at-bills-2026-reg-15"
+  "url": "https://www.nfl.com/games/bears-at-bills-2026-reg-15",
+  "summary": "Trailed 14-0; Caleb Williams threw a career-high 391 yds. Ended Chicago's 8-game streak, clinched AFC East, Allen's 100th regular-season win.",
+  "allen": "17/28, 296 yds, 4 TD, 1 INT; 47 rush yds",
+  "hl": {
+   "id": "V1hrKd8DQQU",
+   "secs": 1242
+  }
  }
 ];

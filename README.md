@@ -4,6 +4,8 @@ A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games th
 
 - Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, sort (filters are kept in the URL, so filtered views can be shared)
 - YouTube thumbnails, score, date, key players and a direct Watch link on every card
+- Cards flip to show a game summary, Josh Allen's stat line and every link for that game
+- Official NFL game highlights for every Josh Allen game (2018 to now), used when there's no free full game
 - Dark red / royal blue theme with cursor spotlight and sparkle trail (off on touch devices and for reduced-motion users)
 
 ## Sources
@@ -17,6 +19,11 @@ A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games th
     python tools/build_games.py --check-links
 
 The script downloads nflverse data into `tools/.cache/` and checks every NFL.com link.
+
+Game summaries and Allen stat lines come from `Bills_Josh_Allen_Games.xlsx`. Highlight videos are looked up on the NFL's YouTube channel and saved in `tools/highlights.json` (hand-edit to fix a match):
+
+    python tools/find_highlights.py      # only searches games not already in highlights.json
+    python tools/build_games.py
 
 ## Run locally
 Open `index.html` in a browser, or serve the folder: `python -m http.server`.

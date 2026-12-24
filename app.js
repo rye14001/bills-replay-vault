@@ -2,9 +2,10 @@
   "use strict";
   const GAMES = (window.GAMES || []).map(g => ({
     ...g,
-    result: g.bills > g.them ? "W" : g.bills < g.them ? "L" : "T",
+    result: g.result || (g.bills > g.them ? "W" : g.bills < g.them ? "L" : "T"),
     post: g.type !== "regular",
-    haystack: [g.title, g.opp, g.fr, g.label, g.season, g.src === "youtube" ? "free youtube" : "nfl+ nflplus", ...g.players].join(" ").toLowerCase()
+    haystack: [g.title, g.opp, g.fr, g.label, g.season, g.summary || "", g.src === "youtube" ? "free youtube full game" : "nfl+ nflplus",
+               g.hl ? "highlights" : "", ...g.players].join(" ").toLowerCase()
   }));
 
   const $ = id => document.getElementById(id);
@@ -37,7 +38,7 @@
   MULTI.forEach(k => (params.get(k) || "").split(",").filter(Boolean).forEach(v => state[k].add(v)));
 
   // ---- custom dropdowns (built from the <select> markup, which is then removed) ----
-  const OPT_ICONS = { youtube: "▶", nflplus: "+", W: "W", L: "L", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
+  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
   const CHECK = `<svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const dropdowns = [];
   let openDD = null;
@@ -176,19 +177,20 @@
       && any(f.opp, v => g.fr === v)
       && any(f.player, v => g.players.includes(v))
       && any(f.type, v => v === "post" ? g.post : g.type === v)
-      && any(f.avail, v => g.src === v)
+      && any(f.avail, v => v === "highlights" ? !!g.hl && g.src !== "youtube" : g.src === v)
       && any(f.result, v => g.result === v)
       && any(f.loc, v => g.loc === v);
   }
 
   function renderStats(list) {
     const w = list.filter(g => g.result === "W").length, l = list.filter(g => g.result === "L").length;
-    const t = list.length - w - l;
+    const t = list.filter(g => g.result === "T").length;
     const seasons = uniq(list.map(g => g.season)).sort((a, b) => a - b);
     const span = seasons.length ? (seasons.length > 1 ? `${seasons[0]}–${seasons[seasons.length - 1]}` : seasons[0]) : "—";
     const items = [
       [list.length, "Replays"],
-      [list.filter(g => g.src === "youtube").length, "Free on YouTube"],
+      [list.filter(g => g.src === "youtube").length, "Free full games"],
+      [list.filter(g => g.hl && g.src !== "youtube").length, "Free highlights"],
       [list.filter(g => g.post).length, "Playoff games"],
       [`${w}–${l}${t ? "–" + t : ""}`, "Bills record"],
       [seasons.length, `Seasons · ${span}`]
@@ -197,52 +199,106 @@
   }
 
   const PLAY = `<span class="play"><svg width="20" height="22" viewBox="0 0 20 22"><path d="M0 0l20 11L0 22z" fill="#fff"/></svg></span>`;
+  const FLIP = `<svg width="13" height="13" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6M20 12a8 8 0 0 1-13.7 5.6M18 2v5h-5M6 22v-5h5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const yt = id => `https://www.youtube.com/watch?v=${encodeURIComponent(id)}`;
+  const fmtSecs = s => { const h = Math.floor(s / 3600), m = Math.floor(s / 60) % 60, x = String(s % 60).padStart(2, "0"); return h ? `${h}:${String(m).padStart(2, "0")}:${x}` : `${m}:${x}`; };
+  const RESULT_WORD = { W: "Win", L: "Loss", T: "Tie", NC: "No contest" };
 
-  function thumb(g, url) {
-    if (g.src === "youtube") return `
-        <a class="thumb" href="${url}" target="_blank" rel="noopener" aria-label="Watch ${esc(g.title)} on YouTube">
-          <img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(g.id)}/maxresdefault.jpg"
-               onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(g.id)}/hqdefault.jpg'">
-          ${PLAY}<span class="badge free">FREE</span>
-          ${g.dur ? `<span class="dur">${esc(g.dur)}</span>` : ""}
+  // What the front of the card plays: free full game > free official highlights > NFL+ game page.
+  function primary(g) {
+    if (g.src === "youtube") return { kind: "full", url: yt(g.id), label: "▶ Watch full game", src: "Free · NFL on YouTube" };
+    if (g.hl) return { kind: "hl", url: yt(g.hl.id), label: "▶ Watch highlights", src: "Official highlights · NFL" };
+    if (g.url) return { kind: "plus", url: g.url, label: "Watch on NFL+", src: "NFL+ Premium" };
+    return { kind: "none", url: "", label: "", src: "No replay available" };
+  }
+
+  function thumb(g, p) {
+    const vid = p.kind === "full" ? g.id : p.kind === "hl" ? g.hl.id : null;
+    if (vid) return `
+        <a class="thumb" href="${p.url}" target="_blank" rel="noopener" aria-label="${p.kind === "full" ? "Watch full game" : "Watch highlights"}: ${esc(g.title)}">
+          <img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(vid)}/maxresdefault.jpg"
+               onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(vid)}/hqdefault.jpg'">
+          ${PLAY}<span class="badge ${p.kind === "full" ? "free" : "hl"}">${p.kind === "full" ? "FREE FULL GAME" : "HIGHLIGHTS"}</span>
+          ${p.kind === "full" ? (g.dur ? `<span class="dur">${esc(g.dur)}</span>` : "") : `<span class="dur">${fmtSecs(g.hl.secs)}</span>`}
         </a>`;
     const away = g.loc === "away";
     const bills = `<img loading="lazy" alt="Bills" src="assets/bills-logo.png">`;
     const opp = `<img loading="lazy" alt="${esc(g.oppShort)}" src="assets/teams/${esc(g.logo)}.png">`;
+    const Tag = p.url ? "a" : "div";
     return `
-        <a class="thumb matchup ${g.result}" href="${url}" target="_blank" rel="noopener" aria-label="${esc(g.title)} replay on NFL+">
+        <${Tag} class="thumb matchup ${g.result}" ${p.url ? `href="${p.url}" target="_blank" rel="noopener" aria-label="${esc(g.title)} replay on NFL+"` : ""}>
           <span class="mu-team">${away ? bills : opp}<b>${away ? g.bills : g.them}</b></span>
           <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
           <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
-          <span class="badge plus">NFL+</span>
-        </a>`;
+          ${p.kind === "plus" ? `<span class="badge plus">NFL+</span>` : ""}
+        </${Tag}>`;
+  }
+
+  function scoreRow(g) {
+    return `<div class="score">
+            <span class="wl ${g.result}" title="${RESULT_WORD[g.result]}">${g.result}</span>
+            <span>Bills</span><b>${g.bills}</b><span class="dash">–</span><b>${g.them}</b><span>${esc(g.oppShort)}</span>
+            ${g.ot ? `<span class="ot">OT</span>` : ""}
+          </div>`;
   }
 
   function card(g, i) {
-    const yt = g.src === "youtube";
-    const url = yt ? `https://www.youtube.com/watch?v=${encodeURIComponent(g.id)}` : g.url;
+    const p = primary(g);
     const tagCls = g.type === "superbowl" ? "tag sb" : g.post ? "tag post" : "tag";
-    const players = g.players.map(p => `<b>${esc(p)}</b>`).join(", ");
+    const players = g.players.map(x => `<b>${esc(x)}</b>`).join(", ");
+    const links = [
+      g.src === "youtube" ? `<a class="primary" href="${yt(g.id)}" target="_blank" rel="noopener">▶ Full game (free)</a>` : "",
+      g.hl ? `<a class="${g.src === "youtube" ? "" : "primary"}" href="${yt(g.hl.id)}" target="_blank" rel="noopener">▶ Highlights (${fmtSecs(g.hl.secs)})</a>` : "",
+      g.url ? `<a href="${g.url}" target="_blank" rel="noopener">NFL+ game page</a>` : ""
+    ].join("");
     return `
-      <article class="card ${yt ? "is-free" : "is-plus"}" style="animation-delay:${Math.min(i % PAGE, 12) * 35}ms">
-        ${thumb(g, url)}
-        <div class="body">
-          <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span></div>
-          <h3>${esc(g.title)}</h3>
-          <div class="score">
-            <span class="wl ${g.result}" title="${{ W: "Win", L: "Loss", T: "Tie" }[g.result]}">${g.result}</span>
-            <span>Bills</span><b>${g.bills}</b><span class="dash">–</span><b>${g.them}</b><span>${esc(g.oppShort)}</span>
-            ${g.ot ? `<span class="ot">OT</span>` : ""}
-          </div>
-          <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
-          ${g.players.length ? `<p class="players">Key players: ${players}</p>` : ""}
-          <div class="actions">
-            <a class="watch${yt ? "" : " plus"}" href="${url}" target="_blank" rel="noopener">${yt ? "▶ Watch full game" : "Watch on NFL+"}</a>
-            <span class="src">${yt ? "Free · NFL on YouTube" : "NFL+ Premium"}</span>
+      <article class="card ${p.kind}" data-i="${i}" style="animation-delay:${Math.min(i % PAGE, 12) * 35}ms">
+       <div class="card-inner">
+        <div class="face front">
+          ${thumb(g, p)}
+          <button type="button" class="flip-btn" aria-label="Show game details">${FLIP}Details</button>
+          <div class="body">
+            <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span></div>
+            <h3>${esc(g.title)}</h3>
+            ${scoreRow(g)}
+            <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
+            ${g.players.length ? `<p class="players">Key players: ${players}</p>` : ""}
+            <div class="actions">
+              ${p.url ? `<a class="watch${p.kind === "full" ? "" : p.kind === "hl" ? " hl" : " plus"}" href="${p.url}" target="_blank" rel="noopener">${p.label}</a>` : ""}
+              <span class="src">${p.src}${p.kind === "hl" && g.url ? `<br><a class="alt-link" href="${g.url}" target="_blank" rel="noopener">Full game on NFL+</a>` : ""}</span>
+            </div>
           </div>
         </div>
+        <div class="face back" inert>
+          <div class="back-body">
+            <div class="back-head"><span class="when">${esc(g.label)} · ${fmtDate(g.date)}</span>
+              <button type="button" class="flip-btn" aria-label="Back to the front of the card">${FLIP}Back</button></div>
+            <h3>${esc(g.title)}</h3>
+            ${scoreRow(g)}
+            ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : `<p class="summary none">No game summary yet.</p>`}
+            <dl class="statline">
+              ${g.allen ? `<dt>Josh Allen</dt><dd>${esc(g.allen)}</dd>` : ""}
+              <dt>Result</dt><dd>${RESULT_WORD[g.result]}${g.ot ? " (OT)" : ""}, ${g.bills}–${g.them}</dd>
+              <dt>Where</dt><dd>${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}${g.loc === "neutral" ? " (neutral site)" : ""}</dd>
+              ${g.players.length ? `<dt>Key players</dt><dd>${esc(g.players.join(", "))}</dd>` : ""}
+            </dl>
+            <div class="links">${links}</div>
+          </div>
+        </div>
+       </div>
       </article>`;
   }
+
+  // Flip: the Details/Back buttons, or a click on the card body that isn't a link.
+  el.grid.addEventListener("click", e => {
+    const c = e.target.closest(".card"); if (!c) return;
+    const viaBtn = e.target.closest(".flip-btn");
+    if (!viaBtn && (e.target.closest("a, button") || !e.target.closest(".face.front .body, .face.back"))) return;
+    const flipped = c.classList.toggle("flipped");
+    c.querySelector(".front").inert = flipped;
+    c.querySelector(".back").inert = !flipped;
+    if (viaBtn) c.querySelector(flipped ? ".back .flip-btn" : ".front .flip-btn").focus({ preventScroll: true });
+  });
 
   let list = [];
   function render(keepPage) {
