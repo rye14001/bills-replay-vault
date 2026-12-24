@@ -1,8 +1,8 @@
-"""Fill the spreadsheet with a summary for every Bills replay that does not have one yet.
+"""Fill tools/summaries.csv with a summary for every Bills replay that does not have one yet.
 
-Rows already in the workbook are never changed (hand-written summaries win). Missing games are added:
-  * Josh Allen era (2018+)   -> "Allen Era Games" sheet (Allen Line = his stat line, or "Did not play")
-  * 2009-2017 and classics   -> "Earlier Games" sheet (QB Line = Bills starter's stat line)
+Rows already in the CSV are never changed (hand-written summaries win). Missing games are added:
+  * Josh Allen era (2018+)   -> Era "Allen"   (Allen Line = his stat line, or "Did not play")
+  * 2009-2017 and classics   -> Era "Earlier" (QB Line = Bills starter's stat line)
 
 Summaries for 2009+ games are written from nflverse play-by-play and weekly stats, so every fact is in the data:
 the decisive score, comebacks/blown leads, halftime score, top Bills performers, opposing stars and the record.
@@ -15,7 +15,8 @@ from collections import defaultdict
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(ROOT, "tools", ".cache")
-SHEET = os.path.join(ROOT, "Bills_Josh_Allen_Games.xlsx")
+SHEET = os.path.join(ROOT, "tools", "summaries.csv")
+COLS = ["Era", "Season", "Week", "Opponent", "Home/Away", "Result", "Bills Pts", "Opp Pts", "Allen Line", "QB Line", "Summary"]
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 os.makedirs(CACHE, exist_ok=True)
 
@@ -250,22 +251,10 @@ def summary(g, prev_record):
     if g["gameday"] in NOTES: parts.append(NOTES[g["gameday"]])
     return " ".join(parts)
 
-# ---- what is already in the workbook -------------------------------------------------------------------
-import openpyxl
-from openpyxl.styles import Font, Alignment, PatternFill
-wb = openpyxl.load_workbook(SHEET)
-allen_ws = wb["Allen Era Games"]
-HDR_E = ["Season", "Week", "Opponent", "Home/Away", "Result", "Bills Pts", "Opp Pts", "QB Line", "Summary"]
-if "Earlier Games" not in wb.sheetnames:
-    e = wb.create_sheet("Earlier Games")
-    e.append(HDR_E)
-    for c in e[1]: c.font = Font(bold=True)
-early_ws = wb["Earlier Games"]
+# ---- what is already in the CSV ----------------------------------------------------------------------
+existing = [r for r in csv.DictReader(open(SHEET, encoding="utf-8-sig")) if r["Season"]] if os.path.exists(SHEET) else []
 WAS_ALIAS = {"Washington": "WAS", "Football Team": "WAS", "Redskins": "WAS", "Commanders": "WAS"}
-have = set()
-for ws in (allen_ws, early_ws):
-    for r in ws.iter_rows(min_row=2, values_only=True):
-        if r[0]: have.add((int(r[0]), str(r[1]), WAS_ALIAS.get(r[2], r[2])))
+have = {(int(r["Season"]), r["Week"], WAS_ALIAS.get(r["Opponent"], r["Opponent"])) for r in existing}
 
 # ---- build rows for every missing game ----------------------------------------------------------------
 record = defaultdict(lambda: [0, 0, 0])
@@ -313,22 +302,20 @@ for f in free:
     res = "W" if f["bills"] > f["them"] else "L" if f["bills"] < f["them"] else "T"
     add_early.append([f["season"], week, f["oppShort"], f["loc"].title(), res, f["bills"], f["them"], qb, text])
 
-# ---- write: keep each sheet newest season first, weeks in order (the Allen sheet's existing layout) -------
+# ---- write: newest season first, weeks in order; Allen era before earlier games -----------------------
 ORDER = {"WC": 50, "DIV": 51, "AFC": 52, "SB": 53}
-def sort_key(r): return (-int(r[0]), ORDER.get(str(r[1]), int(r[1]) if str(r[1]).isdigit() else 0))
-def rewrite(ws, new):
-    if not new: return
-    rows = [list(r) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]] + new
+def as_row(era, r):
+    line = {"Allen Line": r[7]} if era == "Allen" else {"QB Line": r[7]}
+    return {"Era": era, "Season": r[0], "Week": r[1], "Opponent": r[2], "Home/Away": r[3], "Result": r[4],
+            "Bills Pts": r[5], "Opp Pts": r[6], **line, "Summary": r[8]}
+def sort_key(r):
+    w = str(r["Week"])
+    return (r["Era"] != "Allen", -int(r["Season"]), ORDER.get(w, int(w) if w.isdigit() else 0))
+if add_allen or add_early:
+    rows = existing + [as_row("Allen", r) for r in add_allen] + [as_row("Earlier", r) for r in add_early]
     rows.sort(key=sort_key)
-    ws.delete_rows(2, ws.max_row)
-    for r in rows: ws.append(r)
-rewrite(allen_ws, add_allen)
-rewrite(early_ws, add_early)
-for ws in (early_ws,):
-    widths = {"A": 8, "B": 7, "C": 13, "D": 10, "E": 7, "F": 9, "G": 8, "H": 44, "I": 110}
-    for k, v in widths.items(): ws.column_dimensions[k].width = v
-    ws.freeze_panes = "A2"
-wb.save(SHEET)
+    with open(SHEET, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, COLS, restval=""); w.writeheader(); w.writerows(rows)
 print(f"added {len(add_allen)} Allen-era rows, {len(add_early)} earlier rows", file=sys.stderr)
 for r in (add_allen + add_early)[:400]:
     print(r[0], r[1], r[2], r[4], f"{r[5]}-{r[6]}", "|", r[7], "|", r[8])
