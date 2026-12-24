@@ -172,6 +172,52 @@ for g in games:
         g["url"] = url or f"https://www.nfl.com/games/{g['slugs'][0]}"
         del g["slugs"]
 
+# ---- spreadsheet summaries + official highlight videos (Josh Allen era) ------
+SHEET = os.path.join(ROOT, "Bills_Josh_Allen_Games.xlsx")
+HL = os.path.join(ROOT, "tools", "highlights.json")
+if os.path.exists(SHEET):
+    import openpyxl
+    ws = openpyxl.load_workbook(SHEET, data_only=True).worksheets[0]
+    hdr = [c.value for c in ws[1]]
+    sheet = [dict(zip(hdr, r)) for r in ws.iter_rows(min_row=2, values_only=True) if r[0]]
+    hl = json.load(open(HL, encoding="utf-8")) if os.path.exists(HL) else {}
+    RND = {"WC": "AFC Wild Card", "DIV": "AFC Divisional", "AFC": "AFC Championship"}
+    ALIAS = {"Washington": {"Football Team", "Redskins", "Commanders"}, "Redskins": {"Redskins"}, "Commanders": {"Commanders"}}
+    unmatched = []
+    for r in sheet:
+        season, week, opp = int(r["Season"]), str(r["Week"]), r["Opponent"]
+        label = f"Week {week}" if week.isdigit() else RND[week]
+        names = ALIAS.get(opp, {opp})
+        m = [g for g in games if g["season"] == season and g["label"] == label and g["oppShort"] in names]
+        if not m and r["Result"] == "NC":
+            # Suspended/cancelled game (no final score in the schedule data): add a card for it.
+            loc = "home" if r["Home/Away"] == "Home" else "away"
+            g = {"src": "nflplus", "date": "", "season": season, "type": "regular", "label": label, "loc": loc, "ot": False,
+                 "title": f"Bills {'vs.' if loc == 'home' else 'at'} {opp}", "opp": full(next(k for k, v in NICK.items() if v == opp), season),
+                 "oppShort": opp, "bills": r["Bills Pts"], "them": r["Opp Pts"], "players": [], "result": "NC",
+                 "logo": LOGO[next(k for k, v in NICK.items() if v == opp)]}
+            g["fr"] = g["opp"]
+            sched = next((x for x in csv.DictReader(open(games_csv, encoding="utf-8")) if x["season"] == str(season)
+                          and x["week"] == week and "BUF" in (x["home_team"], x["away_team"])), None)
+            # nflverse drops cancelled games; known details for the 2022 Week 17 game suspended after Damar Hamlin's collapse.
+            CANCELLED = {(2022, "17"): {"gameday": "2023-01-02", "home_team": "CIN", "away_team": "BUF",
+                                        "home_qb_name": "Joe Burrow", "away_qb_name": "Josh Allen"}}
+            sched = sched or CANCELLED.get((season, week))
+            if sched:
+                g["date"] = sched["gameday"]
+                g["players"] = [sched["home_qb_name"] if sched["home_team"] == "BUF" else sched["away_qb_name"]]
+                aw, hm = sched["away_team"], sched["home_team"]
+                g["url"] = f"https://www.nfl.com/games/{NICK[aw].lower()}-at-{NICK[hm].lower()}-{season}-reg-{week}"
+            games.append(g); m = [g]
+        if len(m) != 1:
+            unmatched.append((season, week, opp)); continue
+        g = m[0]
+        g["summary"] = (r["Summary"] or "").strip()
+        g["allen"] = (r["Allen Line"] or "").strip().strip("-").strip()
+        h = hl.get(f"{season}|{week}|{opp}")
+        if h: g["hl"] = {"id": h["id"], "secs": h["secs"]}
+    if unmatched: print("spreadsheet rows with no matching game:", unmatched, file=sys.stderr)
+
 games.sort(key=lambda g: g["date"])
 for g in games:
     g.pop("oppKey", None); g.pop("nflGame", None)
