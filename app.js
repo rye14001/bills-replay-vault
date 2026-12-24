@@ -41,6 +41,8 @@
   const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
   const CHECK = `<svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const dropdowns = [];
+  const mq = matchMedia("(max-width: 720px)");
+  const sheetMode = () => mq.matches;
   let openDD = null;
   function enhance(sel) {
     const key = sel.id, multi = MULTI.includes(key);
@@ -108,6 +110,13 @@
     function open() {
       if (openDD && openDD !== api) openDD.close();
       openDD = api; dd.classList.add("open"); panel.hidden = false; btn.setAttribute("aria-expanded", "true");
+      if (sheetMode()) {                                             // phone sheet: panel opens inline, CSS sizes it
+        ul.style.maxHeight = ""; dd.classList.remove("up", "right");
+        if (input) { input.value = ""; filter(""); }                 // no auto-focus: it would pop the keyboard
+        const c0 = visible().findIndex(li => isSel(li.dataset.v)); highlight(c0 < 0 ? 0 : c0);
+        requestAnimationFrame(() => panel.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+        return;
+      }
       const r = btn.getBoundingClientRect();
       const below = innerHeight - r.bottom - 12, above = r.top - 12;
       const up = below < 320 && above > below;
@@ -316,6 +325,10 @@
       : `<div class="empty">No replays match those filters. <br>Try clearing one or two.</div>`;
     el.more.hidden = list.length <= shown;
     el.more.textContent = `Show more (${list.length - shown} left)`;
+    const nf = MULTI.reduce((n, k) => n + f[k].size, 0) + (f.sort !== DEFAULTS.sort ? 1 : 0);
+    $("fab-n").textContent = nf || "";
+    $("fab").setAttribute("aria-label", nf ? `Filters, ${nf} active` : "Filters");
+    $("sheet-apply").textContent = list.length ? `Show ${list.length} replay${list.length === 1 ? "" : "s"}` : "No matches";
     const p = new URLSearchParams();
     if (f.q) p.set("q", f.q);
     MULTI.forEach(k => { if (f[k].size) p.set(k, [...f[k]].join(",")); });
@@ -334,6 +347,31 @@
   $("clear").addEventListener("click", () => {
     MULTI.forEach(k => state[k].clear()); state.q = ""; el.q.value = ""; state.sort = DEFAULTS.sort; render();
   });
+  $("sheet-clear").addEventListener("click", () => { MULTI.forEach(k => state[k].clear()); state.sort = DEFAULTS.sort; render(); });
+
+  // ---- phone: floating Filters button opens the filters as a bottom sheet ----
+  const sheet = $("sheet"), fab = $("fab"), backdrop = $("sheet-backdrop");
+  function openSheet() {
+    sheet.classList.add("open"); backdrop.hidden = false;
+    sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true");
+    fab.setAttribute("aria-expanded", "true"); document.documentElement.classList.add("sheet-lock");
+    $("sheet-close").focus({ preventScroll: true });
+  }
+  function closeSheet(refocus = true) {
+    if (!sheet.classList.contains("open")) return;
+    if (openDD) openDD.close();
+    sheet.classList.remove("open"); backdrop.hidden = true;
+    sheet.removeAttribute("role"); sheet.removeAttribute("aria-modal");
+    fab.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("sheet-lock");
+    if (refocus) fab.focus({ preventScroll: true });
+  }
+  fab.addEventListener("click", openSheet);
+  $("sheet-close").addEventListener("click", () => closeSheet());
+  backdrop.addEventListener("click", () => closeSheet());
+  $("sheet-apply").addEventListener("click", () => { closeSheet(); el.count.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !e.defaultPrevented && sheet.classList.contains("open")) closeSheet(); });
+  mq.addEventListener("change", () => closeSheet(false));
+
   render();
 
   // ---- dazzle: spotlight, sparkle trail, card glow (one rAF loop, no per-event DOM writes) ----
