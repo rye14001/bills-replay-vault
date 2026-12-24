@@ -29,14 +29,18 @@ Game summaries and stat lines live in `tools/summaries.csv` (opens in Excel; Era
 ## Automatic updates
 `.github/workflows/update.yml` runs every Monday, Tuesday and Friday at 14:00 UTC (and on demand from the Actions tab → *Update replays* → *Run workflow*). It:
 
-1. adds an NFL+ card and a data-written summary row for each new Bills game (`make_summaries.py`),
-2. looks up the official NFL highlight video, retrying this season's misses (`find_highlights.py`),
-3. rebuilds `games.js`, verifies new NFL.com links (`build_games.py --check-links`),
-4. commits only if something changed, and redeploys GitHub Pages.
+1. adds an NFL+ card and a data-written summary row for each new Bills game once nflverse posts its play-by-play (`make_summaries.py`),
+2. checks the NFL channel's newest ~500 uploads plus a "Bills full game" search for new free full games (`find_free_games.py`, rules in `free_game_rules.py`); a video that names exactly one Bills game is added to `free_games.json` automatically,
+3. looks up the official NFL highlight video, retrying this season's misses (`find_highlights.py`),
+4. rebuilds `games.js` and verifies new NFL.com links (`build_games.py --check-links`),
+5. opens an issue labelled `free-game-review` for any free-game video it can't place, and sends a phone alert (`review_issues.py`),
+6. commits only if something changed, and redeploys GitHub Pages. A failed run also sends a phone alert.
 
-Optional: add a repository secret `YT_API_KEY` (a YouTube Data API v3 key) so highlight search uses the official API instead of the @NFL search page.
+**Approving a video:** reply on its issue with `approve` (or `approve date=YYYY-MM-DD`; for games before 1999 add `score=BILLS-OPP loc=home|away|neutral`, optionally `summary="..."`), or `reject`. `.github/workflows/approve.yml` applies it, rebuilds and redeploys. Only the repo owner's comments count.
 
-New free full-game uploads are still hand-picked in `tools/free_games.json`.
+**Phone alerts:** sent with [ntfy](https://ntfy.sh) to the private topic stored in the `NTFY_TOPIC` repository secret. Subscribe to that topic in the ntfy app.
+
+Optional: add a repository secret `YT_API_KEY` (a YouTube Data API v3 key) so searches use the official API instead of YouTube's pages.
 
 ## Run locally
 Open `index.html` in a browser, or serve the folder: `python -m http.server`.

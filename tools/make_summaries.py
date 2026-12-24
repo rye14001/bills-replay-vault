@@ -283,6 +283,9 @@ for g in sched:
     if key in have: continue
     if season not in loaded:
         load_stats(season); load_pbp(season); loaded.add(season)
+    if not pbp.get(g["game_id"]) or not any(s["team"] == "BUF" for s in stats.get(g["game_id"], [])):
+        print("waiting for play-by-play/stats:", g["gameday"], g["away_team"], "at", g["home_team"], file=sys.stderr)
+        continue                                   # nflverse posts these the morning after; next run picks it up
     text = summary(g, record[season])
     ha = "Neutral" if g["location"] == "Neutral" else "Home" if home else "Away"
     qb, q = qb_line(stats.get(g["game_id"], []), name_too=season < 2018)
