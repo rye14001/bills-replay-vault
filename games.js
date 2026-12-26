@@ -8753,5 +8753,34 @@ window.GAMES = [
    "secs": 1242
   },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2026-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+15&upsellType=replay-card"
+ },
+ {
+  "src": "nflplus",
+  "date": "2026-12-25",
+  "season": 2026,
+  "type": "regular",
+  "label": "Week 16",
+  "loc": "away",
+  "ot": false,
+  "title": "Bills at Broncos",
+  "opp": "Denver Broncos",
+  "oppShort": "Broncos",
+  "bills": 24,
+  "them": 20,
+  "players": [
+   "Josh Allen",
+   "James Cook",
+   "Khalil Shakir"
+  ],
+  "logo": "den",
+  "fr": "Denver Broncos",
+  "url": "https://www.nfl.com/games/bills-at-broncos-2026-reg-16",
+  "summary": "Allen's 46-yd TD pass to DJ Moore with 1:17 left won it. Shakir 7-103, TD. Bo Nix threw for 311. Moved to 13-2.",
+  "allen": "26/39, 291 yds, 3 TD, 0 INT; 25 rush yds",
+  "hl": {
+   "id": "TXUpESg0_fE",
+   "secs": 914
+  },
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2026-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+16&upsellType=replay-card"
  }
 ];
