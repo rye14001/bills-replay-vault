@@ -1,8 +1,14 @@
 # Bills Replay Vault
 
-A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games the NFL posted on YouTube (1989 to 2026), plus every Bills game since 2009 that's available on NFL+ (314 games total).
+A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games the NFL posted on YouTube (1989 to 2026), plus every Bills game since 2009 that's available on NFL+.
 
-- Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, sort (filters are kept in the URL, so filtered views can be shared)
+- Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, my list, sort (filters are kept in the URL; *Copy link* shares the current view)
+- Videos play on the page in the official YouTube player; each opened game gets its own link (`?game=YYYY-MM-DD`)
+- Cards grouped by season with the record and how the season ended (toggle *By season*); click a season to collapse it
+- Next game card with a live countdown, *Surprise me* for a random game, and favorites / watched marks saved in your browser
+- Collections (`collections.js`): shelves picked by a rule or a list of game dates; add one by adding an entry there
+- Box score link to the NFL.com game center for every game since 2009
+- Installable on a phone's home screen (`manifest.webmanifest`, `sw.js`); the page itself opens offline
 - YouTube thumbnails, score, date, key players and a direct Watch link on every card
 - Cards flip to show a game summary, Josh Allen's stat line and every link for that game
 - Official NFL game highlights for every Josh Allen game (2018 to now), used when there's no free full game
@@ -39,6 +45,8 @@ Game summaries and stat lines live in `tools/summaries.csv` (opens in Excel; Era
 **Approving a video:** reply on its issue with `approve` (or `approve date=YYYY-MM-DD`; for games before 1999 add `score=BILLS-OPP loc=home|away|neutral`, optionally `summary="..."`), or `reject`. `.github/workflows/approve.yml` applies it, rebuilds and redeploys. Only the repo owner's comments count.
 
 **Phone alerts:** sent with [ntfy](https://ntfy.sh) to the private topic stored in the `NTFY_TOPIC` repository secret. Subscribe to that topic in the ntfy app.
+
+**Health check:** `.github/workflows/health.yml` runs every Wednesday (`tools/health_check.py`). It checks that the live site loads, that every YouTube video is still public and embeddable, and that a sample of NFL.com links still open. If something is wrong, it sends a phone alert.
 
 Optional: add a repository secret `YT_API_KEY` (a YouTube Data API v3 key) so searches use the official API instead of YouTube's pages.
 

@@ -1098,6 +1098,7 @@ window.GAMES = [
   "dur": "2:26:04",
   "src": "youtube",
   "fr": "New England Patriots",
+  "url": "https://www.nfl.com/games/patriots-at-bills-2011-reg-3",
   "summary": "Rian Lindell's 28-yd FG with 0:03 left won it, capping a comeback from 21-0 down. Jones 5-101; Florence INT, TD; Scott INT. Tom Brady threw for 387. Moved to 3-0. Ended a 15-game losing streak to New England.",
   "qb": "Ryan Fitzpatrick: 27/40, 369 yds, 2 TD, 2 INT"
  },
@@ -3853,6 +3854,7 @@ window.GAMES = [
   "dur": "2:22:03",
   "src": "youtube",
   "fr": "Indianapolis Colts",
+  "url": "https://www.nfl.com/games/colts-at-bills-2017-reg-14",
   "summary": "LeSean McCoy's 21-yd TD run in overtime won it. McCoy 156 rush yds, TD. Frank Gore ran for 130. Moved to 7-6. Played in a lake-effect blizzard at New Era Field.",
   "qb": "Nathan Peterman: 4/9, 36 yds, 1 TD, 0 INT"
  },
@@ -4779,6 +4781,7 @@ window.GAMES = [
   "dur": "2:10:12",
   "src": "youtube",
   "fr": "Dallas Cowboys",
+  "url": "https://www.nfl.com/games/bills-at-cowboys-2019-reg-13",
   "summary": "Thanksgiving. 26 unanswered points; Beasley TD vs. his old team and a John Brown-to-Singletary trick-play TD. First Thanksgiving win since 1975; clinched a winning season.",
   "allen": "19/24, 231 yds, 1 TD, 0 INT",
   "hl": {
@@ -6062,6 +6065,7 @@ window.GAMES = [
   "dur": "2:05:29",
   "src": "youtube",
   "fr": "Kansas City Chiefs",
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2021-post-2",
   "summary": "'13 Seconds' game. Gabe Davis 201 yds, 4 TD (playoff record). Allen hit Davis for a 36-33 lead with 13 sec left; Mahomes drove for Butker's tying FG, then KC won the OT coin toss and scored a TD. Buffalo never touched the ball in OT.",
   "allen": "329 pass yds, 4 TD, 0 INT; 68 rush yds",
   "hl": {
@@ -6979,6 +6983,7 @@ window.GAMES = [
   "dur": "2:39:28",
   "src": "youtube",
   "fr": "Philadelphia Eagles",
+  "url": "https://www.nfl.com/games/bills-at-eagles-2023-reg-12",
   "summary": "OT loss. Outgained Philly 505-378. Jake Elliott's 59-yd FG in the rain forced OT; Tyrel Dodson's apparent forced fumble was ruled incomplete, and Jalen Hurts won it on a 12-yd run.",
   "allen": "29/51, 339 yds, 2 TD, 1 INT; 81 rush yds, 2 TD",
   "hl": {
@@ -7128,6 +7133,7 @@ window.GAMES = [
   "dur": "1:57:14",
   "src": "youtube",
   "fr": "Miami Dolphins",
+  "url": "https://www.nfl.com/games/bills-at-dolphins-2023-reg-18",
   "summary": "SNF for the division. Deonte Harty's franchise-record punt-return TD and Allen's TD to Dawson Knox; a late INT of Tua sealed the 4th straight AFC East title and No. 2 seed.",
   "allen": "30/38, 359 yds, 2 TD, 2 INT; 67 rush yds; lost fumble",
   "hl": {
@@ -7452,6 +7458,7 @@ window.GAMES = [
   "dur": "1:52:31",
   "src": "youtube",
   "fr": "Miami Dolphins",
+  "url": "https://www.nfl.com/games/dolphins-at-bills-2024-reg-9",
   "summary": "Three second-half TD passes. Tyler Bass hit a franchise-record 61-yd FG with 5 sec left.",
   "allen": "25/39, 235 yds, 3 TD, 1 INT",
   "hl": {
@@ -7570,6 +7577,7 @@ window.GAMES = [
   "dur": "2:01:09",
   "src": "youtube",
   "fr": "Los Angeles Rams",
+  "url": "https://www.nfl.com/games/bills-at-rams-2024-reg-14",
   "summary": "Allen scored all six TDs (NFL first) but Stafford hit Nacua with 1:54 left. First team to lose with six TDs and no turnovers.",
   "allen": "22/37, 342 yds, 3 TD; 82 rush yds, 3 TD",
   "hl": {
@@ -7599,6 +7607,7 @@ window.GAMES = [
   "dur": "2:15:51",
   "src": "youtube",
   "fr": "Detroit Lions",
+  "url": "https://www.nfl.com/games/bills-at-lions-2024-reg-15",
   "summary": "Ended Detroit's franchise-record 11-game win streak.",
   "allen": "23/34, 362 yds, 2 TD; 68 rush yds, 2 TD",
   "hl": {
@@ -7746,6 +7755,7 @@ window.GAMES = [
   "dur": "1:46:33",
   "src": "youtube",
   "fr": "Baltimore Ravens",
+  "url": "https://www.nfl.com/games/ravens-at-bills-2024-post-2",
   "summary": "Snow. Forced 3 turnovers. Mark Andrews dropped the tying 2-pt pass with 1:33 left. Ended three straight divisional exits.",
   "allen": "16/22, 127 yds, 0 TD, 0 INT; 20 rush yds, 2 TD",
   "hl": {
@@ -7774,6 +7784,7 @@ window.GAMES = [
   "dur": "1:59:46",
   "src": "youtube",
   "fr": "Kansas City Chiefs",
+  "url": "https://www.nfl.com/games/bills-at-chiefs-2024-post-3",
   "summary": "Allen stopped on a 4th-and-1 sneak, then tied it 29-29 on 4th-and-goal. Final 4th-and-5 pass fell through Kincaid's arms. 4th KC playoff elimination in 5 years.",
   "allen": "237 yds, 2 TD, 0 INT; 39 rush yds",
   "hl": {
@@ -7802,6 +7813,7 @@ window.GAMES = [
   "dur": "2:07:24",
   "src": "youtube",
   "fr": "Baltimore Ravens",
+  "url": "https://www.nfl.com/games/ravens-at-bills-2025-reg-1",
   "summary": "SNF. Down 15 with under 4 minutes left; Henry fumbled at 3:10 and Allen led three scores. Matt Prater's 32-yd FG won it at the gun.",
   "allen": "33/46, 394 yds, 2 TD, 0 INT; 30 rush yds, 2 TD",
   "hl": {
@@ -8007,6 +8019,7 @@ window.GAMES = [
   "dur": "1:53:08",
   "src": "youtube",
   "fr": "Kansas City Chiefs",
+  "url": "https://www.nfl.com/games/chiefs-at-bills-2025-reg-9",
   "summary": "Allen's career-best 88.5% completion rate. Survived two Hail Marys; 5th straight regular-season win over KC. Kincaid 101 yds.",
   "allen": "23/26, 273 yds, 1 TD, 0 INT; 19 rush yds, 2 TD",
   "hl": {
@@ -8155,6 +8168,7 @@ window.GAMES = [
   "dur": "2:05:18",
   "src": "youtube",
   "fr": "Cincinnati Bengals",
+  "url": "https://www.nfl.com/games/bengals-at-bills-2025-reg-14",
   "summary": "Snow. Down 28-18 with ~8 min left, scored 21 straight. Benford pick-six; Allen's 40-yd TD run is longest by a Bills QB.",
   "allen": "22/29, 251 yds, 3 TD; rush TD",
   "hl": {
@@ -8337,6 +8351,7 @@ window.GAMES = [
   "dur": "3:22:08",
   "src": "youtube",
   "fr": "Denver Broncos",
+  "url": "https://www.nfl.com/games/bills-at-broncos-2025-post-2",
   "summary": "Four Allen turnovers after six straight turnover-free playoff games. Prater's 50-yarder forced OT; McMillian INT set up Lutz's winner. McDermott fired after.",
   "allen": "25/39, 283 yds, 3 TD, 2 INT; 66 rush yds; 2 fumbles lost",
   "hl": {
@@ -8487,6 +8502,7 @@ window.GAMES = [
   "dur": "2:28:45",
   "src": "youtube",
   "fr": "Los Angeles Rams",
+  "url": "https://www.nfl.com/games/bills-at-rams-2026-reg-5",
   "summary": "OT win without Moore and Palmer. Cook fumbled in OT but Rousseau blocked the Rams' FG; Bass won it. Allen's first career OT win after 0-7.",
   "allen": "12/19, 210 yds, 1 TD, 1 INT; 121 rush yds, 1 TD",
   "hl": {
@@ -8694,6 +8710,7 @@ window.GAMES = [
   "dur": "2:00:52",
   "src": "youtube",
   "fr": "New England Patriots",
+  "url": "https://www.nfl.com/games/bills-at-patriots-2026-reg-13",
   "summary": "Cook TD gave Buffalo a 24-23 lead; Borregales' 4th FG retook it. Allen stuffed on a 4th-down sneak late. Patriots swept the series.",
   "allen": "18/31, 217 yds, 2 TD, 1 INT; 70 rush yds",
   "hl": {
@@ -8721,6 +8738,7 @@ window.GAMES = [
   "dur": "2:15:59",
   "src": "youtube",
   "fr": "Green Bay Packers",
+  "url": "https://www.nfl.com/games/bills-at-packers-2026-reg-14",
   "summary": "SNF. Came back from 30-13. Allen went down short of the goal line on purpose to burn clock, then scored on a sneak with 21 seconds left.",
   "allen": "28/34, 256 yds, 4 TD, 1 INT; 49 rush yds, 1 TD",
   "hl": {
@@ -8786,5 +8804,29 @@ window.GAMES = [
    "secs": 914
   },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2026-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+16&upsellType=replay-card"
+ }
+];
+window.UPCOMING = [
+ {
+  "kick": "2027-01-03T18:00:00Z",
+  "season": 2026,
+  "label": "Week 17",
+  "loc": "away",
+  "opp": "Miami Dolphins",
+  "oppShort": "Dolphins",
+  "logo": "mia",
+  "stadium": "Hard Rock Stadium",
+  "timeTbd": false
+ },
+ {
+  "kick": "2027-01-10T18:00:00Z",
+  "season": 2026,
+  "label": "Week 18",
+  "loc": "home",
+  "opp": "New York Jets",
+  "oppShort": "Jets",
+  "logo": "nyj",
+  "stadium": "Highmark Stadium",
+  "timeTbd": false
  }
 ];

@@ -3,6 +3,7 @@
   const GAMES = (window.GAMES || []).map(g => ({
     ...g,
     result: g.result || (g.bills > g.them ? "W" : g.bills < g.them ? "L" : "T"),
+    key: g.date || g.title,
     post: g.type !== "regular",
     haystack: [g.title, g.opp, g.fr, g.label, g.season, g.summary || "", g.src === "youtube" ? "free youtube full game" : "nfl+ nflplus",
                g.hl ? "highlights" : "", ...g.players].join(" ").toLowerCase()
@@ -10,16 +11,45 @@
 
   const $ = id => document.getElementById(id);
   const el = { q: $("q"), season: $("season"), opp: $("opp"), player: $("player"), type: $("type"), avail: $("avail"),
-               result: $("result"), loc: $("loc"), sort: $("sort"), grid: $("grid"), count: $("count"), stats: $("stats"), more: $("more") };
+               result: $("result"), loc: $("loc"), mine: $("mine"), sort: $("sort"), grid: $("grid"), count: $("count"), stats: $("stats"), more: $("more") };
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const fmtDate = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
   const LOC = { home: "Home", away: "Away", neutral: "Neutral site" };
   const DEFAULTS = { sort: "desc" };
   const PAGE = 48;
   let shown = PAGE;
+  const uniq = arr => [...new Set(arr)];
+  const BY_KEY = new Map(GAMES.map(g => [g.key, g]));
+  const LAST_SEASON = Math.max(...GAMES.map(g => g.season));
+
+  // ---- my list: favorites + watched, kept in this browser only ----
+  const LS = "brv-mine";
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(LS)) || {}; } catch (e) { /* private mode */ }
+  const favs = new Set(saved.fav || []), seen = new Set(saved.seen || []);
+  const saveMine = () => { try { localStorage.setItem(LS, JSON.stringify({ fav: [...favs], seen: [...seen] })); } catch (e) { /* full or blocked */ } };
+
+  // ---- collections (collections.js): a rule or a hand-picked list of dates ----
+  const COLS = (window.COLLECTIONS || []).map(c => ({ ...c, test: c.rule || (g => (c.dates || []).includes(g.date)) }));
+  const COL = Object.fromEntries(COLS.map(c => [c.id, c]));
+
+  // ---- season headers: regular-season record and how the season ended (complete seasons since 2009) ----
+  const SEASON = {};
+  uniq(GAMES.map(g => g.season)).forEach(s => {
+    if (s < 2009) { SEASON[s] = ""; return; }
+    const gs = GAMES.filter(g => g.season === s).sort((a, b) => a.date.localeCompare(b.date));
+    const reg = gs.filter(g => g.type === "regular");
+    const n = r => reg.filter(g => g.result === r).length;
+    const rec = `${n("W")}–${n("L")}${n("T") ? "–" + n("T") : ""}`;
+    const post = gs.filter(g => g.post), last = post[post.length - 1];
+    let end = "";
+    if (last) end = last.result === "L" ? `Lost ${last.label}` : last.type === "superbowl" ? "Won the Super Bowl" : `Won ${last.label}`;
+    else if (s < LAST_SEASON) end = "Missed playoffs";
+    SEASON[s] = end ? `${rec} · ${end}` : rec;
+  });
+  const collapsed = new Set();
 
   // ---- populate dropdowns ----
-  const uniq = arr => [...new Set(arr)];
   const countBy = fn => GAMES.reduce((m, g) => { [].concat(fn(g)).forEach(k => (m[k] = (m[k] || 0) + 1)); return m; }, {});
   const fill = (sel, counts, order) => order.forEach(v =>
     sel.insertAdjacentHTML("beforeend", `<option value="${esc(v)}" data-count="${counts[v]}">${esc(v)}</option>`));
@@ -29,16 +59,18 @@
   fill(el.player, pc, Object.keys(pc).sort((a, b) => pc[b] - pc[a] || a.localeCompare(b)));   // most replays first
 
   // ---- filter state: every filter but Sort is multi-select (a game matches if it fits ANY picked value) ----
-  const MULTI = ["season", "opp", "player", "type", "avail", "result", "loc"];
-  const state = { q: "", sort: DEFAULTS.sort };
+  const MULTI = ["season", "opp", "player", "type", "avail", "result", "loc", "mine"];
+  const state = { q: "", sort: DEFAULTS.sort, col: "", group: true };
   MULTI.forEach(k => (state[k] = new Set()));
   const params = new URLSearchParams(location.search);
   state.q = params.get("q") || ""; el.q.value = state.q;
   if (["asc", "desc"].includes(params.get("sort"))) state.sort = params.get("sort");
   MULTI.forEach(k => (params.get(k) || "").split(",").filter(Boolean).forEach(v => state[k].add(v)));
+  if (COL[params.get("col")]) state.col = params.get("col");
+  if (params.get("group") === "0") state.group = false;
 
   // ---- custom dropdowns (built from the <select> markup, which is then removed) ----
-  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
+  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆", fav: "★", seen: "✓", unseen: "○" };
   const CHECK = `<svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const dropdowns = [];
   const mq = matchMedia("(max-width: 720px)");
@@ -188,7 +220,9 @@
       && any(f.type, v => v === "post" ? g.post : g.type === v)
       && any(f.avail, v => v === "highlights" ? !!g.hl && g.src !== "youtube" : g.src === v)
       && any(f.result, v => g.result === v)
-      && any(f.loc, v => g.loc === v);
+      && any(f.loc, v => g.loc === v)
+      && any(f.mine, v => v === "fav" ? favs.has(g.key) : v === "seen" ? seen.has(g.key) : !seen.has(g.key))
+      && (!f.col || !COL[f.col] || COL[f.col].test(g));
   }
 
   function renderStats(list) {
@@ -224,8 +258,8 @@
   function thumb(g, p) {
     const vid = p.kind === "full" ? g.id : p.kind === "hl" ? g.hl.id : null;
     if (vid) return `
-        <a class="thumb" href="${p.url}" target="_blank" rel="noopener" aria-label="${p.kind === "full" ? "Watch full game" : "Watch highlights"}: ${esc(g.title)}">
-          <img loading="lazy" alt="" src="https://i.ytimg.com/vi/${esc(vid)}/maxresdefault.jpg"
+        <a class="thumb" href="${p.url}" data-yt="${esc(vid)}" target="_blank" rel="noopener" aria-label="${p.kind === "full" ? "Watch full game" : "Watch highlights"}: ${esc(g.title)}">
+          <img loading="lazy" decoding="async" alt="" src="https://i.ytimg.com/vi/${esc(vid)}/maxresdefault.jpg"
                onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${esc(vid)}/hqdefault.jpg'">
           ${PLAY}<span class="badge ${p.kind === "full" ? "free" : "hl"}">${p.kind === "full" ? "FREE FULL GAME" : "HIGHLIGHTS"}</span>
           ${p.kind === "full" ? (g.dur ? `<span class="dur">${esc(g.dur)}</span>` : "") : `<span class="dur">${fmtSecs(g.hl.secs)}</span>`}
@@ -254,24 +288,31 @@
   // Up to two side-by-side buttons: the free video(s) first, then the NFL+ full game.
   function buttons(g) {
     const b = [];
-    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
-    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
+    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" data-yt="${esc(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
+    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" data-yt="${esc(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
     if (g.src !== "youtube" && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener"><span>Full game</span><span class="plus-tag">NFL+</span></a>`);
     return `<div class="btn-row">${b.join("")}</div>`;
   }
+
+  const STAR = `<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 17l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="currentColor"/></svg>`;
+  const TICK = `<svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+  const mineBtns = g => `<span class="mine-btns">
+      <button type="button" class="mine fav" data-k="${esc(g.key)}" aria-pressed="${favs.has(g.key)}" aria-label="Favorite" title="Favorite">${STAR}</button>
+      <button type="button" class="mine seen" data-k="${esc(g.key)}" aria-pressed="${seen.has(g.key)}" aria-label="Watched" title="Watched">${TICK}</button></span>`;
+  const boxLink = g => g.url ? `<a class="alt-link box" href="${esc(g.url)}" target="_blank" rel="noopener">Box score and stats on NFL.com ↗</a>` : "";
 
   function card(g, i) {
     const p = primary(g);
     const tagCls = g.type === "superbowl" ? "tag sb" : g.post ? "tag post" : "tag";
     const players = g.players.map(x => `<b>${esc(x)}</b>`).join(", ");
     return `
-      <article class="card ${p.kind}" data-i="${i}" style="animation-delay:${Math.min(i % PAGE, 12) * 35}ms">
+      <article class="card ${p.kind}" data-k="${esc(g.key)}" style="animation-delay:${Math.min(i % PAGE, 12) * 35}ms">
        <div class="card-inner">
         <div class="face front">
           ${thumb(g, p)}
           <button type="button" class="flip-btn" aria-label="Show game details">${FLIP}Details</button>
           <div class="body">
-            <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span></div>
+            <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span>${mineBtns(g)}</div>
             <h3>${esc(g.title)}</h3>
             ${scoreRow(g)}
             <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
@@ -293,6 +334,7 @@
               <dt>Where</dt><dd>${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}${g.loc === "neutral" ? " (neutral site)" : ""}</dd>
               ${g.players.length ? `<dt>Key players</dt><dd>${esc(g.players.join(", "))}</dd>` : ""}
             </dl>
+            ${boxLink(g)}
             <div class="actions">${buttons(g)}</div>
           </div>
         </div>
@@ -301,7 +343,20 @@
   }
 
   // Flip: the Details/Back buttons, or a click on the card body that isn't a link.
+  function toggleMine(k, which) {
+    const set = which === "fav" ? favs : seen;
+    set.has(k) ? set.delete(k) : set.add(k);
+    saveMine();
+    document.querySelectorAll(`.mine.${which}[data-k="${CSS.escape(k)}"]`).forEach(b => b.setAttribute("aria-pressed", set.has(k)));
+  }
+  const plainClick = e => e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
   el.grid.addEventListener("click", e => {
+    const head = e.target.closest(".season-head");
+    if (head) { const s = +head.dataset.season; collapsed.has(s) ? collapsed.delete(s) : collapsed.add(s); render(true); return; }
+    const m = e.target.closest(".mine");
+    if (m) { toggleMine(m.dataset.k, m.classList.contains("fav") ? "fav" : "seen"); return; }
+    const ytA = e.target.closest("a[data-yt]");
+    if (ytA && plainClick(e)) { e.preventDefault(); openGame(BY_KEY.get(ytA.closest(".card").dataset.k), ytA.dataset.yt); return; }
     const c = e.target.closest(".card"); if (!c) return;
     const viaBtn = e.target.closest(".flip-btn");
     if (!viaBtn && (e.target.closest("a, button") || !e.target.closest(".face.front .body, .face.back"))) return;
@@ -311,44 +366,180 @@
     if (viaBtn) c.querySelector(flipped ? ".back .flip-btn" : ".front .flip-btn").focus({ preventScroll: true });
   });
 
-  let list = [];
+  let list = [], rows = [];
+  const buildRows = () => {
+    if (!state.group) return list.map(g => ({ g }));
+    const out = []; let s = null;
+    for (const g of list) {
+      if (g.season !== s) { s = g.season; out.push({ head: s }); }
+      if (!collapsed.has(s)) out.push({ g });
+    }
+    return out;
+  };
+  const CHEV = `<svg class="sh-chev" width="12" height="8" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>`;
+  function seasonHead(s) {
+    const n = list.filter(g => g.season === s).length, open = !collapsed.has(s);
+    return `<button type="button" class="season-head" data-season="${s}" aria-expanded="${open}">
+      <span class="sh-year">${s}</span>${SEASON[s] ? `<span class="sh-rec">${esc(SEASON[s])}</span>` : ""}
+      <span class="sh-n">${n} ${n === 1 ? "game" : "games"}</span>${CHEV}</button>`;
+  }
+  let gi = 0;   // card counter for the staggered entrance
+  const rowHtml = r => r.head ? seasonHead(r.head) : card(r.g, gi++);
+  function moreLabel() {
+    const left = rows.slice(shown).filter(r => r.g).length;
+    el.more.hidden = rows.length <= shown;
+    el.more.textContent = left ? `Show more (${left} left)` : "Show more seasons";
+  }
+  function updateURL() {
+    const f = state, p = new URLSearchParams();
+    if (f.q) p.set("q", f.q);
+    MULTI.forEach(k => { if (f[k].size) p.set(k, [...f[k]].join(",")); });
+    if (f.sort !== DEFAULTS.sort) p.set("sort", f.sort);
+    if (f.col) p.set("col", f.col);
+    if (!f.group) p.set("group", "0");
+    if (f.game) p.set("game", f.game);
+    history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+  }
   function render(keepPage) {
     const f = state;
     syncDropdowns();
     if (!keepPage) shown = PAGE;
     list = GAMES.filter(g => matches(g, f)).sort((a, b) => (f.sort === "asc" ? 1 : -1) * a.date.localeCompare(b.date));
     renderStats(list);
-    const active = f.q || MULTI.some(k => f[k].size);
+    const active = f.q || f.col || MULTI.some(k => f[k].size);
     const order = f.sort === "asc" ? "oldest" : "newest";
-    el.count.textContent = active ? `Showing ${list.length} of ${GAMES.length} replays, ${order} first`
-                                  : `Showing all ${GAMES.length} replays, ${order} first`;
-    el.grid.innerHTML = list.length ? list.slice(0, shown).map(card).join("")
+    const col = COL[f.col];
+    el.count.textContent = (col ? `${col.name}: ${col.desc} ` : "") + (active ? `Showing ${list.length} of ${GAMES.length} replays, ${order} first`
+                                  : `Showing all ${GAMES.length} replays, ${order} first`);
+    rows = buildRows(); gi = 0;
+    el.grid.innerHTML = list.length ? rows.slice(0, shown).map(rowHtml).join("")
       : `<div class="empty">No replays match those filters. <br>Try clearing one or two.</div>`;
-    el.more.hidden = list.length <= shown;
-    el.more.textContent = `Show more (${list.length - shown} left)`;
+    moreLabel();
+    document.querySelectorAll(".chip").forEach(c => c.setAttribute("aria-pressed", c.dataset.col === f.col));
+    $("group").setAttribute("aria-pressed", f.group);
     const nf = MULTI.reduce((n, k) => n + f[k].size, 0) + (f.sort !== DEFAULTS.sort ? 1 : 0);
     $("fab-n").textContent = nf || "";
     $("fab").setAttribute("aria-label", nf ? `Filters, ${nf} active` : "Filters");
     $("sheet-apply").textContent = list.length ? `Show ${list.length} replay${list.length === 1 ? "" : "s"}` : "No matches";
-    const p = new URLSearchParams();
-    if (f.q) p.set("q", f.q);
-    MULTI.forEach(k => { if (f[k].size) p.set(k, [...f[k]].join(",")); });
-    if (f.sort !== DEFAULTS.sort) p.set("sort", f.sort);
-    history.replaceState(null, "", p.toString() ? `?${p}` : location.pathname);
+    updateURL();
   }
 
   el.more.addEventListener("click", () => {
-    const from = shown; shown += PAGE;
-    el.grid.insertAdjacentHTML("beforeend", list.slice(from, shown).map(card).join(""));
-    el.more.hidden = list.length <= shown;
-    el.more.textContent = `Show more (${list.length - shown} left)`;
+    const from = shown; shown += PAGE; gi = 0;
+    el.grid.insertAdjacentHTML("beforeend", rows.slice(from, shown).map(rowHtml).join(""));
+    moreLabel();
   });
   let t;
   el.q.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => { state.q = el.q.value.trim(); render(); }, 120); });
   $("clear").addEventListener("click", () => {
-    MULTI.forEach(k => state[k].clear()); state.q = ""; el.q.value = ""; state.sort = DEFAULTS.sort; render();
+    MULTI.forEach(k => state[k].clear()); state.q = ""; el.q.value = ""; state.sort = DEFAULTS.sort; state.col = ""; render();
   });
   $("sheet-clear").addEventListener("click", () => { MULTI.forEach(k => state[k].clear()); state.sort = DEFAULTS.sort; render(); });
+
+  // ---- collections shelf ----
+  $("shelf").innerHTML = `<span class="shelf-lbl">Collections</span>` + COLS.map(c =>
+    `<button type="button" class="chip" data-col="${esc(c.id)}" aria-pressed="false" title="${esc(c.desc)}">${esc(c.name)}<span>${GAMES.filter(c.test).length}</span></button>`).join("");
+  $("shelf").addEventListener("click", e => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    state.col = state.col === c.dataset.col ? "" : c.dataset.col; render();
+  });
+
+  // ---- toolbar: group by season, surprise me, copy link ----
+  $("group").addEventListener("click", () => { state.group = !state.group; render(); });
+  $("surprise").addEventListener("click", () => {
+    const pool = list.length ? list : GAMES;
+    const g = pool[Math.floor(Math.random() * pool.length)];
+    openGame(g, g.src === "youtube" ? g.id : g.hl ? g.hl.id : null);
+  });
+  $("share").addEventListener("click", async () => {
+    const lbl = $("share").querySelector("span"), url = location.href;
+    const say = t => { lbl.textContent = t; setTimeout(() => (lbl.textContent = "Copy link"), 1800); };
+    if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+      try { await navigator.share({ title: document.title, url }); } catch (e) { /* cancelled */ }
+      return;
+    }
+    try { await navigator.clipboard.writeText(url); say("Link copied"); }
+    catch (e) { prompt("Copy this link:", url); }
+  });
+
+  // ---- game player: official YouTube embed + the card's details, in a dialog ----
+  const modal = $("modal"), mVideo = $("m-video"), mBody = $("m-body");
+  let modalGame = null;
+  function setVideo(g, vid) {
+    if (vid) {
+      mVideo.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&playsinline=1"
+        title="${esc(g.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>`;
+      if (!seen.has(g.key)) toggleMine(g.key, "seen");          // opening a video marks it watched
+    } else mVideo.innerHTML = thumb(g, primary(g));
+    mVideo.classList.toggle("poster", !vid);
+    mBody.querySelectorAll("a[data-yt]").forEach(a => a.classList.toggle("now", a.dataset.yt === vid));
+    const open = mBody.querySelector(".m-yt");
+    if (open) { open.hidden = !vid; if (vid) open.href = yt(vid); }
+  }
+  function openGame(g, vid) {
+    if (!g) return;
+    modalGame = g;
+    const tagCls = g.type === "superbowl" ? "tag sb" : g.post ? "tag post" : "tag";
+    mBody.innerHTML = `
+      <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span>${mineBtns(g)}</div>
+      <h2 id="m-title">${esc(g.title)}</h2>
+      ${scoreRow(g)}
+      <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
+      ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : ""}
+      <div class="actions">${buttons(g)}</div>
+      <p class="m-links"><a class="alt-link m-yt" href="#" target="_blank" rel="noopener" hidden>Open on YouTube ↗</a>${boxLink(g)}</p>`;
+    setVideo(g, vid);
+    if (!modal.open) { modal.showModal(); document.documentElement.classList.add("modal-lock"); }
+    $("m-close").focus({ preventScroll: true });
+    state.game = g.key; updateURL();
+  }
+  modal.addEventListener("click", e => {
+    if (e.target === modal) { modal.close(); return; }                // backdrop
+    const m = e.target.closest(".mine");
+    if (m) { toggleMine(m.dataset.k, m.classList.contains("fav") ? "fav" : "seen"); return; }
+    const a = e.target.closest("a[data-yt]");
+    if (a && plainClick(e)) { e.preventDefault(); setVideo(modalGame, a.dataset.yt); }
+  });
+  $("m-close").addEventListener("click", () => modal.close());
+  modal.addEventListener("close", () => {
+    mVideo.innerHTML = ""; modalGame = null;
+    document.documentElement.classList.remove("modal-lock");
+    delete state.game; updateURL();
+  });
+
+  // ---- next game: countdown to the next Bills kickoff (games.js UPCOMING) ----
+  const nextEl = $("next");
+  const HOUR = 36e5;
+  let nextTimer = 0;
+  function renderNext() {
+    const now = Date.now();
+    const u = (window.UPCOMING || []).find(x => Date.parse(x.kick) + 4 * HOUR > now);
+    if (!u) { nextEl.hidden = true; clearInterval(nextTimer); return; }
+    const kick = Date.parse(u.kick), live = now >= kick;
+    const when = new Date(kick).toLocaleString("en-US", u.timeTbd ? { weekday: "short", month: "short", day: "numeric" }
+      : { weekday: "short", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
+    const away = u.loc === "away";
+    const bills = `<img alt="Bills" src="assets/bills-logo.png">`, opp = `<img alt="${esc(u.oppShort)}" src="assets/teams/${esc(u.logo)}.png">`;
+    let cd;
+    if (live) cd = `<span class="nx-live">Live now</span>`;
+    else {
+      const t = kick - now, d = Math.floor(t / 864e5), h = Math.floor(t / HOUR) % 24, m = Math.floor(t / 6e4) % 60, sec = Math.floor(t / 1e3) % 60;
+      const part = (v, l) => `<span><b>${String(v).padStart(2, "0")}</b>${l}</span>`;
+      cd = (d ? part(d, "d") : "") + part(h, "h") + part(m, "m") + (d ? "" : part(sec, "s"));
+    }
+    nextEl.innerHTML = `
+      <div class="nx-teams">${away ? bills : opp}<span>${u.loc === "neutral" ? "vs" : "@"}</span>${away ? opp : bills}</div>
+      <div class="nx-text"><span class="nx-lbl">Next game · ${esc(u.label)}</span>
+        <b>Bills ${away ? "at" : "vs."} ${esc(u.oppShort)}</b>
+        <span class="nx-when">${esc(when)}${u.timeTbd ? " · time TBD" : ""}${u.stadium ? ` · ${esc(u.stadium)}` : ""}</span></div>
+      <div class="nx-cd" aria-label="${live ? "Live now" : "Countdown to kickoff"}">${cd}</div>`;
+    nextEl.hidden = false;
+  }
+  renderNext();
+  nextTimer = setInterval(() => { if (!document.hidden) renderNext(); }, 1000);
+
+  // ---- installable app: cache the page so it opens offline ----
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 
   // ---- phone: floating Filters button opens the filters as a bottom sheet ----
   const sheet = $("sheet"), fab = $("fab"), backdrop = $("sheet-backdrop");
@@ -374,6 +565,10 @@
   mq.addEventListener("change", () => closeSheet(false));
 
   render();
+  if (params.get("game") && BY_KEY.get(params.get("game"))) {
+    const g = BY_KEY.get(params.get("game"));
+    openGame(g, g.src === "youtube" ? g.id : g.hl ? g.hl.id : null);
+  }
 
   // ---- dazzle: spotlight, sparkle trail, card glow (one rAF loop, no per-event DOM writes) ----
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
