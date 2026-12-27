@@ -149,8 +149,7 @@
       openDD = api; dd.classList.add("open"); panel.hidden = false; btn.setAttribute("aria-expanded", "true");
       if (sheetMode()) {                                             // phone: the list slides up from the bottom
         ul.style.maxHeight = ""; dd.classList.remove("up", "right");
-        ddBackdrop.hidden = false; document.documentElement.classList.add("sheet-lock");
-        btn.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
+        ddBackdrop.hidden = false; document.documentElement.classList.add("dd-lock");
         if (input) { input.value = ""; filter(""); }                 // no auto-focus: it would pop the keyboard
         const c0 = visible().findIndex(li => isSel(li.dataset.v)); highlight(c0 < 0 ? 0 : c0);
         return;
@@ -174,7 +173,7 @@
     function close(refocus) {
       dd.classList.remove("open"); panel.hidden = true; btn.setAttribute("aria-expanded", "false");
       if (openDD === api) openDD = null;
-      ddBackdrop.hidden = true; document.documentElement.classList.remove("sheet-lock");
+      ddBackdrop.hidden = true; document.documentElement.classList.remove("dd-lock");
       if (refocus) btn.focus({ preventScroll: true });
     }
     function reset() { if (multi) state[key].clear(); else state[key] = DEFAULTS[key] || ""; render(); }
@@ -443,7 +442,10 @@
     $("favs").setAttribute("aria-pressed", f.fav);
     $("sort").querySelector("span").textContent = f.sort === "asc" ? "Oldest first" : "Newest first";
     const nf = MULTI.reduce((n, k) => n + f[k].size, 0) + (f.col ? 1 : 0);
+    $("fab-n").textContent = nf || "";
     document.querySelector(".filters").classList.toggle("has-active", !!(nf || f.q));
+    $("fab").setAttribute("aria-label", nf ? `Filters, ${nf} active` : "Filters");
+    $("sheet-apply").textContent = list.length ? `Show ${list.length} replay${list.length === 1 ? "" : "s"}` : "No matches";
     updateURL();
   }
 
@@ -457,6 +459,7 @@
   $("clear").addEventListener("click", () => {
     MULTI.forEach(k => state[k].clear()); state.q = ""; el.q.value = ""; state.col = ""; state.fav = false; render();
   });
+  $("sheet-clear").addEventListener("click", () => { MULTI.forEach(k => state[k].clear()); state.col = ""; render(); });
 
   // ---- toolbar: group by season, favorites, sort, surprise me ----
   $("group").addEventListener("click", () => { state.group = !state.group; render(); });
@@ -535,6 +538,29 @@
 
   // ---- installable app: cache the page so it opens offline ----
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+  // ---- phone: floating Filters button opens the filter pills in a bottom sheet ----
+  const sheet = $("sheet"), fab = $("fab"), backdrop = $("sheet-backdrop");
+  function openSheet() {
+    sheet.classList.add("open"); backdrop.hidden = false;
+    sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true");
+    fab.setAttribute("aria-expanded", "true"); document.documentElement.classList.add("sheet-lock");
+    $("sheet-close").focus({ preventScroll: true });
+  }
+  function closeSheet(refocus = true) {
+    if (!sheet.classList.contains("open")) return;
+    if (openDD) openDD.close();
+    sheet.classList.remove("open"); backdrop.hidden = true;
+    sheet.removeAttribute("role"); sheet.removeAttribute("aria-modal");
+    fab.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("sheet-lock");
+    if (refocus) fab.focus({ preventScroll: true });
+  }
+  fab.addEventListener("click", openSheet);
+  $("sheet-close").addEventListener("click", () => closeSheet());
+  backdrop.addEventListener("click", () => closeSheet());
+  $("sheet-apply").addEventListener("click", () => { closeSheet(); el.count.scrollIntoView({ behavior: "smooth", block: "start" }); });
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !e.defaultPrevented && sheet.classList.contains("open")) closeSheet(); });
+  mq.addEventListener("change", () => closeSheet(false));
 
   render();
   if (params.get("game") && BY_KEY.get(params.get("game"))) {
