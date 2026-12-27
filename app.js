@@ -349,14 +349,14 @@
     saveMine();
     document.querySelectorAll(`.mine.${which}[data-k="${CSS.escape(k)}"]`).forEach(b => b.setAttribute("aria-pressed", set.has(k)));
   }
-  const plainClick = e => e.button === 0 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.altKey;
+  const markSeen = k => { if (k && !seen.has(k)) toggleMine(k, "seen"); };   // opening a video marks it watched
   el.grid.addEventListener("click", e => {
     const head = e.target.closest(".season-head");
     if (head) { const s = +head.dataset.season; collapsed.has(s) ? collapsed.delete(s) : collapsed.add(s); render(true); return; }
     const m = e.target.closest(".mine");
     if (m) { toggleMine(m.dataset.k, m.classList.contains("fav") ? "fav" : "seen"); return; }
     const ytA = e.target.closest("a[data-yt]");
-    if (ytA && plainClick(e)) { e.preventDefault(); openGame(BY_KEY.get(ytA.closest(".card").dataset.k), ytA.dataset.yt); return; }
+    if (ytA) { markSeen(ytA.closest(".card").dataset.k); return; }   // opens on YouTube (the NFL blocks embedding)
     const c = e.target.closest(".card"); if (!c) return;
     const viaBtn = e.target.closest(".flip-btn");
     if (!viaBtn && (e.target.closest("a, button") || !e.target.closest(".face.front .body, .face.back"))) return;
@@ -449,7 +449,7 @@
   $("surprise").addEventListener("click", () => {
     const pool = list.length ? list : GAMES;
     const g = pool[Math.floor(Math.random() * pool.length)];
-    openGame(g, g.src === "youtube" ? g.id : g.hl ? g.hl.id : null);
+    openGame(g);
   });
   $("share").addEventListener("click", async () => {
     const lbl = $("share").querySelector("span"), url = location.href;
@@ -462,21 +462,10 @@
     catch (e) { prompt("Copy this link:", url); }
   });
 
-  // ---- game player: official YouTube embed + the card's details, in a dialog ----
+  // ---- game details dialog (Surprise me, ?game= links). Videos open on YouTube: the NFL blocks playing them on other sites. ----
   const modal = $("modal"), mVideo = $("m-video"), mBody = $("m-body");
   let modalGame = null;
-  function setVideo(g, vid) {
-    if (vid) {
-      mVideo.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0&playsinline=1"
-        title="${esc(g.title)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe>`;
-      if (!seen.has(g.key)) toggleMine(g.key, "seen");          // opening a video marks it watched
-    } else mVideo.innerHTML = thumb(g, primary(g));
-    mVideo.classList.toggle("poster", !vid);
-    mBody.querySelectorAll("a[data-yt]").forEach(a => a.classList.toggle("now", a.dataset.yt === vid));
-    const open = mBody.querySelector(".m-yt");
-    if (open) { open.hidden = !vid; if (vid) open.href = yt(vid); }
-  }
-  function openGame(g, vid) {
+  function openGame(g) {
     if (!g) return;
     modalGame = g;
     const tagCls = g.type === "superbowl" ? "tag sb" : g.post ? "tag post" : "tag";
@@ -487,8 +476,8 @@
       <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
       ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : ""}
       <div class="actions">${buttons(g)}</div>
-      <p class="m-links"><a class="alt-link m-yt" href="#" target="_blank" rel="noopener" hidden>Open on YouTube ↗</a>${boxLink(g)}</p>`;
-    setVideo(g, vid);
+      ${g.url ? `<p class="m-links">${boxLink(g)}</p>` : ""}`;
+    mVideo.innerHTML = thumb(g, primary(g));
     if (!modal.open) { modal.showModal(); document.documentElement.classList.add("modal-lock"); }
     $("m-close").focus({ preventScroll: true });
     state.game = g.key; updateURL();
@@ -497,11 +486,11 @@
     if (e.target === modal) { modal.close(); return; }                // backdrop
     const m = e.target.closest(".mine");
     if (m) { toggleMine(m.dataset.k, m.classList.contains("fav") ? "fav" : "seen"); return; }
-    const a = e.target.closest("a[data-yt]");
-    if (a && plainClick(e)) { e.preventDefault(); setVideo(modalGame, a.dataset.yt); }
+    if (e.target.closest("a[data-yt]") && modalGame) markSeen(modalGame.key);
   });
   $("m-close").addEventListener("click", () => modal.close());
   modal.addEventListener("close", () => {
+    if (modal.open) return;                // reopened before this (async) event fired: keep the new game
     mVideo.innerHTML = ""; modalGame = null;
     document.documentElement.classList.remove("modal-lock");
     delete state.game; updateURL();
@@ -567,7 +556,7 @@
   render();
   if (params.get("game") && BY_KEY.get(params.get("game"))) {
     const g = BY_KEY.get(params.get("game"));
-    openGame(g, g.src === "youtube" ? g.id : g.hl ? g.hl.id : null);
+    openGame(g);
   }
 
   // ---- dazzle: spotlight, sparkle trail, card glow (one rAF loop, no per-event DOM writes) ----

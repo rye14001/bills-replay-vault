@@ -3,7 +3,7 @@
 A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games the NFL posted on YouTube (1989 to 2026), plus every Bills game since 2009 that's available on NFL+.
 
 - Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, my list, sort (filters are kept in the URL; *Copy link* shares the current view)
-- Videos play on the page in the official YouTube player; each opened game gets its own link (`?game=YYYY-MM-DD`)
+- Videos open on YouTube (the NFL blocks its videos from playing on other sites); *Surprise me* opens a game's details with its own link (`?game=YYYY-MM-DD`)
 - Cards grouped by season with the record and how the season ended (toggle *By season*); click a season to collapse it
 - Next game card with a live countdown, *Surprise me* for a random game, and favorites / watched marks saved in your browser
 - Collections (`collections.js`): shelves picked by a rule or a list of game dates; add one by adding an entry there
@@ -46,7 +46,7 @@ Game summaries and stat lines live in `tools/summaries.csv` (opens in Excel; Era
 
 **Phone alerts:** sent with [ntfy](https://ntfy.sh) to the private topic stored in the `NTFY_TOPIC` repository secret. Subscribe to that topic in the ntfy app.
 
-**Health check:** `.github/workflows/health.yml` runs every Wednesday (`tools/health_check.py`). It checks that the live site loads, that every YouTube video is still public and embeddable, and that a sample of NFL.com links still open. If something is wrong, it sends a phone alert.
+**Health check:** `.github/workflows/health.yml` runs every Wednesday (`tools/health_check.py`). It checks that the live site loads, that every YouTube video is still public, and that a sample of NFL.com links still open. If something is wrong, it sends a phone alert.
 
 Optional: add a repository secret `YT_API_KEY` (a YouTube Data API v3 key) so searches use the official API instead of YouTube's pages.
 

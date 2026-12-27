@@ -2,7 +2,7 @@
 
 Checks:
   * the site and games.js load, and games.js still lists every replay
-  * every YouTube video on the site is still public and embeddable (YouTube Data API when YT_API_KEY is set,
+  * every YouTube video on the site is still public (YouTube Data API when YT_API_KEY is set,
     otherwise YouTube's oEmbed endpoint)
   * a random sample of NFL.com game-center links still opens
 
@@ -61,7 +61,6 @@ if API_KEY:
             s = st.get(v)
             if not s: bad_vids.append(f"{vids[v]}: removed or private")
             elif s.get("privacyStatus") != "public": bad_vids.append(f"{vids[v]}: {s.get('privacyStatus')}")
-            elif not s.get("embeddable"): bad_vids.append(f"{vids[v]}: embedding turned off")
 else:
     for v in ids:
         u = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(f"https://www.youtube.com/watch?v={v}")
