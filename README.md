@@ -2,11 +2,11 @@
 
 A mobile-friendly dashboard of Buffalo Bills full-game replays: 26 free games the NFL posted on YouTube (1989 to 2026), plus every Bills game since 2009 that's available on NFL+.
 
-- Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, my list, sort (filters are kept in the URL; *Copy link* shares the current view)
+- Filters: search, season, opponent, key player, game type, availability (free / NFL+), result, location, collection (filters are kept in the URL); Sort, Favorites, By season and Surprise me sit above the cards
 - Videos open on YouTube (the NFL blocks its videos from playing on other sites); *Surprise me* opens a game's details with its own link (`?game=YYYY-MM-DD`)
 - Cards grouped by season with the record and how the season ended (toggle *By season*); click a season to collapse it
-- Next game card with a live countdown, *Surprise me* for a random game, and favorites / watched marks saved in your browser
-- Collections (`collections.js`): shelves picked by a rule or a list of game dates; add one by adding an entry there
+- Next game card with a live countdown; a ★ on each card saves favorites in your browser, and a link button copies a link to that game
+- Collections (`collections.js`, the Collection filter): sets of games picked by a rule or a list of game dates; add one by adding an entry there
 - Box score link to the NFL.com game center for every game since 2009
 - Installable on a phone's home screen (`manifest.webmanifest`, `sw.js`); the page itself opens offline
 - YouTube thumbnails, score, date, key players and a direct Watch link on every card
