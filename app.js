@@ -79,6 +79,7 @@
   const mq = matchMedia("(max-width: 720px)");
   const sheetMode = () => mq.matches;
   let openDD = null;
+  const ddBackdrop = $("dd-backdrop");
   function enhance(sel) {
     const key = sel.id, multi = MULTI.includes(key);
     // A <label> forwards clicks to the first form control inside it, which re-opened the native list. Use a <div>.
@@ -98,6 +99,7 @@
         <svg class="dd-chev" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       </button>
       <div class="dd-panel" hidden>
+        <div class="dd-head" aria-hidden="true">${esc(labelText)}</div>
         ${searchable ? `<div class="dd-search"><svg width="14" height="14" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2"/></svg><input type="text" placeholder="Search ${esc(labelText.toLowerCase())}…" autocomplete="off" aria-label="Search ${esc(labelText.toLowerCase())}"></div>` : ""}
         <ul class="dd-list" role="listbox" ${multi ? 'aria-multiselectable="true"' : ""} aria-labelledby="lbl-${key}">
           ${opts.map(o => `
@@ -145,11 +147,12 @@
     function open() {
       if (openDD && openDD !== api) openDD.close();
       openDD = api; dd.classList.add("open"); panel.hidden = false; btn.setAttribute("aria-expanded", "true");
-      if (sheetMode()) {                                             // phone sheet: panel opens inline, CSS sizes it
+      if (sheetMode()) {                                             // phone: the list slides up from the bottom
         ul.style.maxHeight = ""; dd.classList.remove("up", "right");
+        ddBackdrop.hidden = false; document.documentElement.classList.add("sheet-lock");
+        btn.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
         if (input) { input.value = ""; filter(""); }                 // no auto-focus: it would pop the keyboard
         const c0 = visible().findIndex(li => isSel(li.dataset.v)); highlight(c0 < 0 ? 0 : c0);
-        requestAnimationFrame(() => panel.scrollIntoView({ block: "nearest", behavior: "smooth" }));
         return;
       }
       const r = btn.getBoundingClientRect();
@@ -171,7 +174,8 @@
     function close(refocus) {
       dd.classList.remove("open"); panel.hidden = true; btn.setAttribute("aria-expanded", "false");
       if (openDD === api) openDD = null;
-      if (refocus) btn.focus();
+      ddBackdrop.hidden = true; document.documentElement.classList.remove("sheet-lock");
+      if (refocus) btn.focus({ preventScroll: true });
     }
     function reset() { if (multi) state[key].clear(); else state[key] = DEFAULTS[key] || ""; render(); }
     function choose(v) {
@@ -210,7 +214,10 @@
     const api = { sync, close };
     dropdowns.push(api); sync();
   }
-  document.addEventListener("pointerdown", e => { if (openDD && !e.target.closest(".dd.open")) openDD.close(); });
+  // The phone backdrop closes on click, not pointerdown, so the tap can't fall through to a card underneath.
+  document.addEventListener("pointerdown", e => { if (openDD && !e.target.closest(".dd.open") && e.target !== ddBackdrop) openDD.close(); });
+  ddBackdrop.addEventListener("click", () => openDD && openDD.close());
+  mq.addEventListener("change", () => openDD && openDD.close());
   const syncDropdowns = () => dropdowns.forEach(d => d.sync());
   document.querySelectorAll(".filters select").forEach(enhance);
 
@@ -436,10 +443,7 @@
     $("favs").setAttribute("aria-pressed", f.fav);
     $("sort").querySelector("span").textContent = f.sort === "asc" ? "Oldest first" : "Newest first";
     const nf = MULTI.reduce((n, k) => n + f[k].size, 0) + (f.col ? 1 : 0);
-    $("fab-n").textContent = nf || "";
     document.querySelector(".filters").classList.toggle("has-active", !!(nf || f.q));
-    $("fab").setAttribute("aria-label", nf ? `Filters, ${nf} active` : "Filters");
-    $("sheet-apply").textContent = list.length ? `Show ${list.length} replay${list.length === 1 ? "" : "s"}` : "No matches";
     updateURL();
   }
 
@@ -453,7 +457,6 @@
   $("clear").addEventListener("click", () => {
     MULTI.forEach(k => state[k].clear()); state.q = ""; el.q.value = ""; state.col = ""; state.fav = false; render();
   });
-  $("sheet-clear").addEventListener("click", () => { MULTI.forEach(k => state[k].clear()); state.col = ""; render(); });
 
   // ---- toolbar: group by season, favorites, sort, surprise me ----
   $("group").addEventListener("click", () => { state.group = !state.group; render(); });
@@ -532,29 +535,6 @@
 
   // ---- installable app: cache the page so it opens offline ----
   if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
-
-  // ---- phone: floating Filters button opens the filters as a bottom sheet ----
-  const sheet = $("sheet"), fab = $("fab"), backdrop = $("sheet-backdrop");
-  function openSheet() {
-    sheet.classList.add("open"); backdrop.hidden = false;
-    sheet.setAttribute("role", "dialog"); sheet.setAttribute("aria-modal", "true");
-    fab.setAttribute("aria-expanded", "true"); document.documentElement.classList.add("sheet-lock");
-    $("sheet-close").focus({ preventScroll: true });
-  }
-  function closeSheet(refocus = true) {
-    if (!sheet.classList.contains("open")) return;
-    if (openDD) openDD.close();
-    sheet.classList.remove("open"); backdrop.hidden = true;
-    sheet.removeAttribute("role"); sheet.removeAttribute("aria-modal");
-    fab.setAttribute("aria-expanded", "false"); document.documentElement.classList.remove("sheet-lock");
-    if (refocus) fab.focus({ preventScroll: true });
-  }
-  fab.addEventListener("click", openSheet);
-  $("sheet-close").addEventListener("click", () => closeSheet());
-  backdrop.addEventListener("click", () => closeSheet());
-  $("sheet-apply").addEventListener("click", () => { closeSheet(); el.count.scrollIntoView({ behavior: "smooth", block: "start" }); });
-  document.addEventListener("keydown", e => { if (e.key === "Escape" && !e.defaultPrevented && sheet.classList.contains("open")) closeSheet(); });
-  mq.addEventListener("change", () => closeSheet(false));
 
   render();
   if (params.get("game") && BY_KEY.get(params.get("game"))) {

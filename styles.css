@@ -409,28 +409,23 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 .m-links [hidden] { display: none; }
 html.modal-lock { overflow: hidden; }
 
-/* ---------- desktop: filters as a single row of pills ---------- */
+/* ---------- filters as a row of pills (wraps on desktop, scrolls sideways on phones) ---------- */
+.filters { padding: 14px 16px; }
+.search { margin-bottom: 10px; }
+.search > span, .row > .field > span:first-child {
+  position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.filters .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.row > .field { flex: 0 0 auto; gap: 0; }
+.row .dd-btn { width: auto; max-width: 280px; min-height: 36px; padding: 0 14px; gap: 6px; border-radius: 999px; font-size: 13.5px; font-weight: 600; white-space: nowrap; }
 .dd-ph { display: none; }
-@media (min-width: 721px) {
-  .filters { padding: 14px 16px; }
-  .search { margin-bottom: 10px; }
-  .search > span, .row > .field > span:first-child {
-    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
-  .row > .field { flex: 0 0 auto; gap: 0; }
-  .row .dd-btn { width: auto; max-width: 280px; min-height: 36px; padding: 0 14px; gap: 6px; border-radius: 999px; font-size: 13.5px; font-weight: 600; }
-  .row .dd-ph { display: inline; }
-  .row .dd-val { flex: 0 1 auto; }
-  .row .field:not(.is-active) .dd-val, .row .field.is-active .dd-ph, .row .field.is-active .dd-chev { display: none; }
-  .row .dd-panel { min-width: 240px; }
-  .row > .btn-clear { min-height: 36px; padding: 0 10px; border: 0; background: none; font-size: 13px; color: #ffb3c0; }
-  .row > .btn-clear:hover { background: none; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-  .filters:not(.has-active) .row > .btn-clear { display: none; }
-}
-
-/* ---------- mobile filter sheet + floating button (desktop: sheet is just a wrapper) ---------- */
-.sheet { display: contents; }
-.sheet-head, .sheet-foot, .sheet-backdrop, .fab { display: none; }
+.row .dd-ph { display: inline; }
+.row .dd-val { flex: 0 1 auto; }
+.row .field:not(.is-active) .dd-val, .row .field.is-active .dd-ph, .row .field.is-active .dd-chev { display: none; }
+.row .dd-panel { min-width: 240px; }
+.row > .btn-clear { flex: 0 0 auto; min-height: 36px; padding: 0 10px; border: 0; background: none; font-size: 13px; color: #ffb3c0; white-space: nowrap; }
+.row > .btn-clear:hover { background: none; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.filters:not(.has-active) .row > .btn-clear { display: none; }
+.dd-head, .dd-backdrop { display: none; }
 
 /* ---------- responsive ---------- */
 @media (max-width: 1280px) { .row { grid-template-columns: repeat(3, minmax(0, 1fr)); } .btn-clear { align-self: end; } }
@@ -457,48 +452,27 @@ html.modal-lock { overflow: hidden; }
   .modal { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; margin: 0; border-radius: 0; border: 0; }
   .m-box { max-height: 100dvh; }
   .m-body h2 { font-size: 19px; }
-  /* filters move into a bottom sheet opened by a floating button */
-  main { padding-bottom: 96px; }
-  .filters { padding: 14px; }
-  .search { margin-bottom: 0; }
-  .sheet {
-    display: flex; flex-direction: column; position: fixed; z-index: 60; left: 0; right: 0; bottom: 0; max-height: 86dvh;
-    background: #0c0f20; border-radius: 20px 20px 0 0; border-top: 1px solid rgba(255,255,255,0.12);
-    box-shadow: 0 -24px 60px rgba(0,0,0,0.6), 0 -1px 40px rgba(0,51,141,0.25);
-    transform: translateY(105%); visibility: hidden;
-    transition: transform 0.32s cubic-bezier(.2,.8,.2,1), visibility 0s linear 0.32s;
-  }
-  .sheet::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 2px; border-radius: 20px 20px 0 0; background: linear-gradient(90deg, var(--red), var(--blue)); }
-  .sheet.open { transform: none; visibility: visible; transition: transform 0.32s cubic-bezier(.2,.8,.2,1); }
-  .sheet-head { display: flex; align-items: center; position: relative; padding: 18px 16px 10px; }
-  .sheet-grab { position: absolute; left: 50%; top: 7px; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: rgba(255,255,255,0.22); }
-  .sheet-head h2 { flex: 1; margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.01em; }
-  .sheet-x { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; cursor: pointer;
-    font: inherit; font-size: 22px; line-height: 1; color: #fff; background: rgba(255,255,255,0.08); border: 1px solid var(--line); }
-  .sheet .row { display: flex; flex-direction: column; align-items: stretch; gap: 14px; flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 4px 16px 16px; }
-  .sheet .row > .btn-clear { display: none; }
-  .sheet .dd-panel, .sheet .dd.up .dd-panel { position: static; width: auto; min-width: 0; max-width: none; margin-top: 8px; box-shadow: none; animation: none; }
-  .sheet .dd-list { max-height: min(280px, 38dvh) !important; }
-  .sheet-foot { display: flex; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #0c0f20; }
-  .sheet-foot .btn-clear { flex: 0 0 auto; }
-  .sheet-apply { flex: 1; min-height: 46px; font: inherit; font-size: 15px; font-weight: 700; color: #fff; cursor: pointer; border: 0; border-radius: 12px;
-    background: linear-gradient(135deg, var(--red), var(--blue)); font-variant-numeric: tabular-nums; }
-  .sheet-backdrop { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(3,5,12,0.6); animation: fadeIn 0.2s; }
-  .sheet-backdrop[hidden] { display: none; }
+  /* pills scroll sideways; a tapped pill's list slides up from the bottom */
+  .filters { padding: 12px 0 12px 14px; overflow: hidden; }
+  .search { margin: 0 14px 10px 0; }
+  .filters .row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; padding: 2px 14px 2px 0; }
+  .filters .row::-webkit-scrollbar { display: none; }
+  .row .dd-btn { min-height: 38px; font-size: 14px; max-width: 220px; }
+  .row .dd-panel, .row .dd.up .dd-panel, .row .dd.right .dd-panel {
+    position: fixed; z-index: 60; left: 0; right: 0; top: auto; bottom: 0; width: auto; min-width: 0; max-width: none; margin: 0;
+    max-height: 78dvh; display: flex; flex-direction: column; padding-bottom: env(safe-area-inset-bottom);
+    border-radius: 20px 20px 0 0; background: #0c0f20; box-shadow: 0 -24px 60px rgba(0,0,0,0.6), 0 -1px 40px rgba(0,51,141,0.25);
+    animation: sheetUp 0.28s cubic-bezier(.2,.8,.2,1); }
+  .row .dd-panel[hidden] { display: none; }
+  .row .dd-panel::before { border-radius: 20px 20px 0 0; }
+  .dd-head { display: block; position: relative; padding: 20px 16px 8px; font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+  .dd-head::after { content: ""; position: absolute; left: 50%; top: 8px; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: rgba(255,255,255,0.22); }
+  .row .dd-list { max-height: none !important; flex: 1; min-height: 0; overscroll-behavior: contain; }
+  .row .dd-opt { min-height: 46px; }
+  .dd-backdrop { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(3,5,12,0.6); animation: fadeIn 0.2s; }
+  .dd-backdrop[hidden] { display: none; }
   @keyframes fadeIn { from { opacity: 0; } }
-  .fab {
-    display: inline-flex; align-items: center; gap: 8px; position: fixed; z-index: 50; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom));
-    transform: translateX(-50%); padding: 0 20px; height: 50px; border-radius: 999px; cursor: pointer;
-    font: inherit; font-size: 15px; font-weight: 700; color: #fff; border: 1px solid rgba(255,255,255,0.18);
-    background: linear-gradient(135deg, var(--red), var(--blue));
-    box-shadow: 0 12px 30px rgba(0,0,0,0.55), 0 0 24px rgba(198,12,48,0.35);
-    transition: transform 0.25s cubic-bezier(.2,.8,.2,1), opacity 0.2s;
-  }
-  .fab:active { transform: translateX(-50%) scale(0.96); }
-  .fab[aria-expanded="true"] { opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(20px); }
-  .fab-n { min-width: 22px; height: 22px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px;
-    font-size: 12px; font-weight: 800; background: #fff; color: #8a1030; font-variant-numeric: tabular-nums; }
-  .fab-n:empty { display: none; }
+  @keyframes sheetUp { from { transform: translateY(100%); } }
   html.sheet-lock { overflow: hidden; }
 }
 
