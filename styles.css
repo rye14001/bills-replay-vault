@@ -409,6 +409,25 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 .m-links [hidden] { display: none; }
 html.modal-lock { overflow: hidden; }
 
+/* ---------- desktop: filters as a single row of pills ---------- */
+.dd-ph { display: none; }
+@media (min-width: 721px) {
+  .filters { padding: 14px 16px; }
+  .search { margin-bottom: 10px; }
+  .search > span, .row > .field > span:first-child {
+    position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .row > .field { flex: 0 0 auto; gap: 0; }
+  .row .dd-btn { width: auto; max-width: 280px; min-height: 36px; padding: 0 14px; gap: 6px; border-radius: 999px; font-size: 13.5px; font-weight: 600; }
+  .row .dd-ph { display: inline; }
+  .row .dd-val { flex: 0 1 auto; }
+  .row .field:not(.is-active) .dd-val, .row .field.is-active .dd-ph, .row .field.is-active .dd-chev { display: none; }
+  .row .dd-panel { min-width: 240px; }
+  .row > .btn-clear { min-height: 36px; padding: 0 10px; border: 0; background: none; font-size: 13px; color: #ffb3c0; }
+  .row > .btn-clear:hover { background: none; color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+  .filters:not(.has-active) .row > .btn-clear { display: none; }
+}
+
 /* ---------- mobile filter sheet + floating button (desktop: sheet is just a wrapper) ---------- */
 .sheet { display: contents; }
 .sheet-head, .sheet-foot, .sheet-backdrop, .fab { display: none; }

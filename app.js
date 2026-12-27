@@ -93,8 +93,8 @@
     const dd = document.createElement("div");
     dd.className = "dd";
     dd.innerHTML = `
-      <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-${key}">
-        <span class="dd-val"></span><span class="dd-n"></span><span class="dd-x" aria-label="Reset ${esc(labelText)}" title="Reset">×</span>
+      <button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" aria-labelledby="lbl-${key} val-${key}">
+        <span class="dd-ph" aria-hidden="true">${esc(labelText)}</span><span class="dd-val" id="val-${key}"></span><span class="dd-n"></span><span class="dd-x" aria-label="Reset ${esc(labelText)}" title="Reset">×</span>
         <svg class="dd-chev" width="12" height="8" viewBox="0 0 12 8"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
       </button>
       <div class="dd-panel" hidden>
@@ -437,6 +437,7 @@
     $("sort").querySelector("span").textContent = f.sort === "asc" ? "Oldest first" : "Newest first";
     const nf = MULTI.reduce((n, k) => n + f[k].size, 0) + (f.col ? 1 : 0);
     $("fab-n").textContent = nf || "";
+    document.querySelector(".filters").classList.toggle("has-active", !!(nf || f.q));
     $("fab").setAttribute("aria-label", nf ? `Filters, ${nf} active` : "Filters");
     $("sheet-apply").textContent = list.length ? `Show ${list.length} replay${list.length === 1 ? "" : "s"}` : "No matches";
     updateURL();
