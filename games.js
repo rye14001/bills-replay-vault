@@ -6862,6 +6862,10 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2023-reg-8",
   "summary": "TNF. Allen threw 2 TDs (incl. Dalton Kincaid's first NFL TD) and ran for one while playing through an aggravated throwing-shoulder injury. Buffalo led 24-10 before Tampa's 17-play TD drive; Baker Mayfield's final Hail Mary fell incomplete. Allen 6-0 on TNF.",
   "allen": "31/40, 324 yds, 2 TD, 1 INT; rush TD",
+  "hl": {
+   "id": "XuSrkkdZjkQ",
+   "secs": 741
+  },
   "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2023-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+8&upsellType=replay-card"
  },
  {
