@@ -1,30 +1,29 @@
 (() => {
   "use strict";
-  // Your own videos (videos.js): any video link (Google Drive or elsewhere), or a Drive file id, per game date.
+  // Your own videos (videos.js): a shared Google Drive link or file id per game date.
   const MY_VIDEOS = window.MY_VIDEOS || {};
-  const driveId = s => {
-    if (s.includes("://") && !/^https:\/\/(drive|docs)\.google\.com\//.test(s)) return "";   // not a Drive link: played by URL instead
+  const driveId = v => {
+    const s = String((v && (v.drive || v)) || "").trim();
+    if (s.includes("://") && !/^https:\/\/(drive|docs)\.google\.com\//.test(s)) return "";   // Google Drive links only
     const m = s.match(/\/file\/d\/([\w-]{10,})/) || s.match(/[?&]id=([\w-]{10,})/) || s.match(/^([\w-]{20,})$/);
     return m ? m[1] : "";
   };
-  // Drive links play in Drive's player; any other http(s) link plays directly. Only an unusable entry shows a message.
+  // A game with a valid Drive link becomes a free full game that plays in the details window; anything else is skipped.
   const myVideo = date => {
     const v = MY_VIDEOS[date]; if (!v) return null;
-    const s = String((v && (v.drive || v.url || v)) || "").trim();
-    const id = driveId(s);
-    const url = !id && /^https?:\/\//i.test(s) ? s : "";
-    if (!id && !url) console.warn(`videos.js: "${date}" needs a video link (https://…).`);
-    return { id, url, label: (v && v.label) || "" };
+    const id = driveId(v);
+    if (!id) { console.warn(`videos.js: "${date}" skipped: it needs a Google Drive share link (https://drive.google.com/file/d/…).`); return null; }
+    return { id };
   };
-  const isVideoFile = u => /\.(mp4|webm|ogg|ogv|mov|m4v)(\?|#|$)/i.test(u);
   const GAMES = (window.GAMES || []).map(g => ({
     ...g,
     mine: myVideo(g.date),
+    get free() { return this.src === "youtube" || !!this.mine; },
     result: g.result || (g.bills > g.them ? "W" : g.bills < g.them ? "L" : "T"),
     key: g.date || g.title,
     post: g.type !== "regular",
-    haystack: [g.title, g.opp, g.fr, g.label, g.season, g.summary || "", g.src === "youtube" ? "free youtube full game" : "nfl+ nflplus",
-               g.hl ? "highlights" : "", MY_VIDEOS[g.date] ? "my video" : "", ...g.players].join(" ").toLowerCase()
+    haystack: [g.title, g.opp, g.fr, g.label, g.season, g.summary || "", g.src === "youtube" || MY_VIDEOS[g.date] ? "free full game" : "nfl+ nflplus",
+               g.hl ? "highlights" : "", ...g.players].join(" ").toLowerCase()
   }));
 
   const $ = id => document.getElementById(id);
@@ -91,7 +90,7 @@
   if (params.get("fav") === "1" || params.get("mine") === "fav") state.fav = true;
 
   // ---- custom dropdowns (built from the <select> markup, which is then removed) ----
-  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", mine: "◉", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
+  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
   const CHECK = `<svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const dropdowns = [];
   const mq = matchMedia("(max-width: 720px)");
@@ -236,7 +235,6 @@
   ddBackdrop.addEventListener("click", () => openDD && openDD.close());
   mq.addEventListener("change", () => openDD && openDD.close());
   const syncDropdowns = () => dropdowns.forEach(d => d.sync());
-  if (!GAMES.some(g => g.mine)) document.querySelector('#avail option[value="mine"]')?.remove();   // no videos of your own yet
   document.querySelectorAll(".filters select").forEach(enhance);
 
   function matches(g, f) {
@@ -246,7 +244,7 @@
       && any(f.opp, v => g.fr === v)
       && any(f.player, v => g.players.includes(v))
       && any(f.type, v => v === "post" ? g.post : g.type === v)
-      && any(f.avail, v => v === "mine" ? !!g.mine : v === "highlights" ? !!g.hl && g.src !== "youtube" : g.src === v)
+      && any(f.avail, v => v === "youtube" ? g.free : v === "highlights" ? !!g.hl && !g.free : g.src === v)
       && any(f.result, v => g.result === v)
       && any(f.loc, v => g.loc === v)
       && (!f.fav || favs.has(g.key))
@@ -260,8 +258,8 @@
     const span = seasons.length ? (seasons.length > 1 ? `${seasons[0]}–${seasons[seasons.length - 1]}` : seasons[0]) : "—";
     const items = [
       [list.length, "Replays"],
-      [list.filter(g => g.src === "youtube").length, "Free full games"],
-      [list.filter(g => g.hl && g.src !== "youtube").length, "Free highlights"],
+      [list.filter(g => g.free).length, "Free full games"],
+      [list.filter(g => g.hl && !g.free).length, "Free highlights"],
       [list.filter(g => g.post).length, "Playoff games"],
       [`${w}–${l}${t ? "–" + t : ""}`, "Bills record"],
       [seasons.length, `Seasons · ${span}`]
@@ -277,7 +275,7 @@
 
   // What the front of the card plays: free full game > free official highlights > NFL+ game page.
   function primary(g) {
-    if (g.mine) return { kind: "own", url: "", label: "▶ " + (g.mine.label || "Play video"), src: "My video" };
+    if (g.mine) return { kind: "own", url: "", label: "▶ Watch full game", src: "Free full game" };
     if (g.src === "youtube") return { kind: "full", url: yt(g.id), label: "▶ Watch full game", src: "Free · NFL on YouTube" };
     if (g.hl) return { kind: "hl", url: yt(g.hl.id), label: "▶ Watch highlights", src: "Official highlights · NFL" };
     if (g.plus) return { kind: "plus", url: g.plus, label: "Watch on NFL+", src: "NFL+ Premium" };
@@ -290,7 +288,7 @@
       const bills = `<img loading="lazy" alt="Bills" src="assets/bills-logo.png">`;
       const opp = `<img loading="lazy" alt="${esc(g.oppShort)}" src="assets/teams/${esc(g.logo)}.png">`;
       return `
-        <button type="button" class="thumb matchup mine-thumb ${g.result}" data-play="${esc(g.key)}" aria-label="${esc(g.mine.label || "Play video")}: ${esc(g.title)}">
+        <button type="button" class="thumb matchup mine-thumb ${g.result}" data-play="${esc(g.key)}" aria-label="Watch full game: ${esc(g.title)}">
           <span class="mu-team">${away ? bills : opp}<b>${away ? g.bills : g.them}</b></span>
           <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
           <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
@@ -329,9 +327,10 @@
   // Up to two side-by-side buttons: the free video(s) first, then the NFL+ full game.
   function buttons(g) {
     const b = [];
-    if (g.src === "youtube") b.push(`<a class="btn btn-free" href="${yt(g.id)}" data-yt="${esc(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
+    if (g.mine) b.push(`<button type="button" class="btn btn-free" data-play="${esc(g.key)}"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></button>`);
+    if (g.src === "youtube" && !g.mine) b.push(`<a class="btn btn-free" href="${yt(g.id)}" data-yt="${esc(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
     if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" data-yt="${esc(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
-    if (g.src !== "youtube" && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener"><span>Full game</span><span class="plus-tag">NFL+</span></a>`);
+    if (!g.free && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener"><span>Full game</span><span class="plus-tag">NFL+</span></a>`);
     return `<div class="btn-row">${b.join("")}</div>`;
   }
 
@@ -522,16 +521,9 @@
       <div class="actions">${buttons(g)}</div>
       ${g.url ? `<p class="m-links">${boxLink(g)}</p>` : ""}`;
     if (!modal.open) { modal.showModal(); document.documentElement.classList.add("modal-lock"); }
-    mVideo.innerHTML = g.mine && !g.mine.id && !g.mine.url
-      ? `<div class="m-novideo"><b>This video link won't play</b><span>Use a full video link starting with https://. Update it in videos.js.</span></div>`
-      : g.mine && g.mine.url && isVideoFile(g.mine.url)                  // a direct video file plays in the browser's own player
-      ? `<video class="m-drive" src="${esc(g.mine.url)}" controls autoplay playsinline title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"></video>`
-      : g.mine && g.mine.url                                             // any other link loads as an embedded page
-      ? `<iframe class="m-drive" src="${esc(g.mine.url)}" title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"
-           allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
-      : g.mine                                                           // Drive videos play in Google Drive's player
-      ? `<iframe class="m-drive" src="https://drive.google.com/file/d/${encodeURIComponent(g.mine.id)}/preview" title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"
-           allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+    mVideo.innerHTML = g.mine                                           // your Drive video plays here, in Google Drive's player
+      ? `<iframe class="m-drive" src="https://drive.google.com/file/d/${encodeURIComponent(g.mine.id)}/preview" title="Full game: ${esc(g.title)}"
+           allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
       : thumb(g, primary(g));
     $("m-close").focus({ preventScroll: true });
     state.game = g.key; updateURL();
