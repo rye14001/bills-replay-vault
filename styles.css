@@ -1,5 +1,13 @@
 :root {
   --red: #c60c30;
+  --red-hover: #d81c40;            /* one step lighter: hover */
+  --red-press: #a50a28;            /* one step darker: press */
+  --paper: #f4f6fb;                /* light action buttons */
+  --paper-hover: #e3e8f4;
+  --paper-press: #d2d9e9;
+  --focus: #9fb8ff;
+  --t-press: 140ms; --t-hover: 180ms;
+  --ease-out: cubic-bezier(.22, 1, .36, 1);
   --red-deep: #5c0716;
   --blue: #00338d;
   --blue-deep: #071640;
@@ -137,7 +145,7 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 .flip-btn { position: absolute; z-index: 3; right: 10px; top: 10px; display: inline-flex; align-items: center; gap: 6px;
   font: inherit; font-size: 12px; font-weight: 700; color: #fff; cursor: pointer; padding: 6px 10px; border-radius: 999px;
   background: rgba(5,7,15,0.72); border: 1px solid rgba(255,255,255,0.22); transition: background 0.2s, transform 0.2s; }
-.flip-btn:hover { background: var(--red); transform: scale(1.05); }
+.flip-btn:hover { background: var(--red); }
 .flip-btn svg { transition: transform 0.4s; }
 .flip-btn:hover svg { transform: rotate(180deg); }
 .back .flip-btn { position: static; align-self: flex-start; }
@@ -156,7 +164,6 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
   border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); transition: background 0.2s; }
 .links a:hover { background: rgba(255,255,255,0.14); }
 .links a.primary { background: #f4f6fb; color: #0a0d18; border-color: transparent; }
-.links a.primary:hover { background: linear-gradient(135deg, var(--red), var(--blue)); color: #fff; }
 .badge.hl { background: var(--red); color: #fff; }
 .btn-row { display: flex; gap: 8px; width: 100%; }
 .btn { flex: 1 1 0; min-width: 0; min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;
@@ -171,9 +178,8 @@ main { max-width: 1400px; margin: 0 auto; padding: 0 20px 60px; }
 /* The time / "free" stays inline in the label, so it sits on the same baseline as the lowercase letters. */
 .btn .lbl small { display: inline; margin-left: 3px; font-size: 11px; font-weight: 600; opacity: 0.8; font-variant-numeric: tabular-nums; }
 .btn .plus-tag { display: inline-flex; align-items: center; height: 18px; padding: 0 6px; border-radius: 5px; text-box: none; }
-.btn-free { background: #f4f6fb; color: #0a0d18; }
+.btn-free { background: var(--paper); color: #0a0d18; }
 .btn-hl { background: var(--red); color: #fff; }
-.btn-free:hover, .btn-hl:hover { background: linear-gradient(135deg, var(--red), var(--blue)); color: #fff; box-shadow: 0 6px 22px rgba(0, 51, 141, 0.45); }
 /* your own video (videos.js): plays in the built-in player */
 button.thumb { width: 100%; padding: 0; border: 0; font: inherit; color: inherit; cursor: pointer; }
 .mine-thumb.matchup { gap: 96px; }
@@ -219,7 +225,6 @@ button.btn { font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; 
   color: #0a0d18; background: #f4f6fb; padding: 10px 16px; border-radius: 10px; min-height: 42px;
   transition: background 0.2s, color 0.2s, box-shadow 0.2s;
 }
-.watch:hover { background: linear-gradient(135deg, var(--red), var(--blue)); color: #fff; box-shadow: 0 6px 22px rgba(0, 51, 141, 0.45); }
 .src { font-size: 12px; color: var(--muted); text-align: right; }
 .watch { white-space: nowrap; flex-shrink: 0; }
 
@@ -325,7 +330,6 @@ button.btn { font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; 
 .mu-team b { font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .mu-at { font-size: 14px; color: var(--muted); font-weight: 700; margin-bottom: 30px; }
 .watch.hl { background: var(--red); color: #fff; }
-.watch.hl:hover { background: linear-gradient(135deg, var(--red), var(--blue)); }
 .watch.plus { background: transparent; color: #fff; border: 1px solid rgba(255,255,255,0.3); }
 .watch.plus:hover { background: rgba(255,255,255,0.1); box-shadow: none; }
 .wl.T { background: #c9cfdd; }
@@ -358,7 +362,7 @@ button.btn { font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; 
   padding: 7px 12px; border-radius: 999px; background: rgba(255,255,255,0.05); border: 1px solid var(--line); transition: background 0.2s, border-color 0.2s; }
 .chip span { font-size: 11px; font-weight: 700; color: var(--muted); }
 .chip:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.22); }
-.chip[aria-pressed="true"] { color: #fff; background: linear-gradient(135deg, var(--red), var(--blue)); border-color: transparent; }
+.chip[aria-pressed="true"] { color: #fff; background: var(--red); border-color: transparent; }
 .chip[aria-pressed="true"] span { color: rgba(255,255,255,0.8); }
 .toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin: 16px 2px 12px; }
 .toolbar .count { margin: 0; flex: 1 1 260px; }
@@ -407,7 +411,9 @@ button.btn { font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; 
 .m-x:hover { background: var(--red); }
 .m-video { aspect-ratio: 16 / 9; background: #000; }
 .m-video .thumb { height: 100%; aspect-ratio: auto; }
-.m-drive { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+/* Slight overscan, like a TV: trims the thin black lines some broadcast recordings carry along the edges. */
+.m-video { overflow: hidden; }
+.m-drive { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; transform: scale(1.02); }
 .m-video { position: relative; }
 .m-video .mu-team img { width: clamp(80px, 14vw, 128px); height: clamp(80px, 14vw, 128px); }
 .m-video .mu-team b { font-size: clamp(26px, 4vw, 40px); }
@@ -506,7 +512,7 @@ html.modal-lock { overflow: hidden; }
   .sheet-foot { display: flex; gap: 10px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); background: #0c0f20; }
   .sheet-foot .btn-clear { flex: 0 0 auto; }
   .sheet-apply { flex: 1; min-height: 46px; font: inherit; font-size: 15px; font-weight: 700; color: #fff; cursor: pointer; border: 0; border-radius: 12px;
-    background: linear-gradient(135deg, var(--red), var(--blue)); font-variant-numeric: tabular-nums; }
+    background: var(--red); font-variant-numeric: tabular-nums; }
   .sheet-backdrop { display: block; position: fixed; inset: 0; z-index: 55; background: rgba(3,5,12,0.6); animation: fadeIn 0.2s; }
   .sheet-backdrop[hidden] { display: none; }
   @keyframes fadeIn { from { opacity: 0; } }
@@ -514,11 +520,11 @@ html.modal-lock { overflow: hidden; }
     display: inline-flex; align-items: center; gap: 8px; position: fixed; z-index: 50; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom));
     transform: translateX(-50%); padding: 0 20px; height: 50px; border-radius: 999px; cursor: pointer;
     font: inherit; font-size: 15px; font-weight: 700; color: #fff; border: 1px solid rgba(255,255,255,0.18);
-    background: linear-gradient(135deg, var(--red), var(--blue));
-    box-shadow: 0 12px 30px rgba(0,0,0,0.55), 0 0 24px rgba(198,12,48,0.35);
+    background: var(--red);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.55);
     transition: transform 0.25s cubic-bezier(.2,.8,.2,1), opacity 0.2s;
   }
-  .fab:active { transform: translateX(-50%) scale(0.96); }
+  .fab:active { transform: translateX(-50%) translateY(1px); }
   .fab[aria-expanded="true"] { opacity: 0; pointer-events: none; transform: translateX(-50%) translateY(20px); }
   .fab-n { min-width: 22px; height: 22px; padding: 0 6px; display: grid; place-items: center; border-radius: 999px;
     font-size: 12px; font-weight: 800; background: #fff; color: #8a1030; font-variant-numeric: tabular-nums; }
@@ -526,8 +532,30 @@ html.modal-lock { overflow: hidden; }
   html.sheet-lock { overflow: hidden; }
 }
 
+/* ---------- button mechanics: one system for every button ----------
+   Solid fills only (a red-to-blue gradient button muddies to purple mid-way and reads as template work).
+   Hover = one surface step, 180ms ease-out; press = one step further plus a 1px drop, 140ms; focus = a visible ring.
+   Hover only on devices that really hover, so taps on phones don't leave buttons stuck in the hover color. */
+.btn, .watch, .links a, .btn-more, .btn-clear, .tool, .chip, .mine, .flip-btn, .m-x, .dd-x, .dd-btn, .dd-foot button, .sheet-apply, .fab {
+  transition-property: background-color, border-color, color, box-shadow, transform, opacity;
+  transition-duration: var(--t-hover); transition-timing-function: var(--ease-out);
+  -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) {
+  .btn-free:hover, .watch:not(.hl, .plus):hover, .links a.primary:hover { background: var(--paper-hover); }
+  .btn-hl:hover, .watch.hl:hover, .sheet-apply:hover, .fab:hover { background: var(--red-hover); }
+}
+.btn-free:active, .watch:not(.hl, .plus):active, .links a.primary:active { background: var(--paper-press); }
+.btn-hl:active, .watch.hl:active, .sheet-apply:active, .fab:active { background: var(--red-press); }
+:is(.btn, .watch, .links a, .btn-more, .btn-clear, .tool, .chip, .flip-btn, .dd-btn, .dd-foot button, .sheet-apply):active {
+  transform: translateY(1px); transition-duration: var(--t-press); }
+:is(.mine, .m-x, .dd-x):active { transform: scale(0.94); transition-duration: var(--t-press); }
+:is(.btn, .watch, .links a, .btn-more, .btn-clear, .tool, .chip, .mine, .flip-btn, .m-x, .dd-x, .dd-foot button, .sheet-apply, .fab):focus-visible {
+  outline: 2px solid var(--focus); outline-offset: 2px; }
+
 @media (prefers-reduced-motion: reduce) {
   .card-inner { transition: none !important; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  /* Keep colour feedback; drop movement. */
+  *, *::before, *::after { animation: none !important; transition-property: color, background-color, border-color, opacity, box-shadow !important; }
+  :is(.btn, .watch, .links a, .btn-more, .btn-clear, .tool, .chip, .mine, .flip-btn, .m-x, .dd-x, .dd-btn, .dd-foot button, .sheet-apply):active { transform: none; }
   #sparkles, .spotlight { display: none; }
 }
