@@ -1,7 +1,8 @@
 (() => {
   "use strict";
-  // Your own videos (videos.js): a shared Google Drive link or file id per game date.
-  const MY_VIDEOS = window.MY_VIDEOS || {};
+  // Your own videos: drive-videos.js (built from the shared Drive folder by tools/sync_drive.py) plus videos.js
+  // (added by hand, wins for the same date). A shared Google Drive link or file id per game date.
+  const MY_VIDEOS = { ...(window.DRIVE_VIDEOS || {}), ...(window.MY_VIDEOS || {}) };
   const driveId = v => {
     const s = String((v && (v.drive || v)) || "").trim();
     if (s.includes("://") && !/^https:\/\/(drive|docs)\.google\.com\//.test(s)) return "";   // Google Drive links only
