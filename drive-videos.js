@@ -4,5 +4,6 @@
 window.DRIVE_VIDEOS = {
   "2026-12-25": { drive: "https://drive.google.com/file/d/11vky12P-QiqMBa7UK1BaNKADFN0tBRxG/view", file: "bills-at-broncos-2026-reg-16.mp4", game: "Bills at Broncos (Week 16)" },
   "2026-12-19": { drive: "https://drive.google.com/file/d/1QTyjUcPAATh3Fx-ksPUs1C1sHkUK_R3N/view", file: "bears-at-bills-2026-reg-15.mp4", game: "Bills vs. Bears (Week 15)" },
+  "2024-12-01": { drive: "https://drive.google.com/file/d/1-RFa56hMb6cRJOb9w1CUxcvvbz_X6Few/view", file: "49ers-at-bills-2024-reg-13.mp4", game: "Bills vs. 49ers (Week 13)" },
   "2022-01-15": { drive: "https://drive.google.com/file/d/1gYon05n6xSmMNpkFMM8iASPvEnIIcB-g/view", file: "patriots-at-bills-2021-post-1.mp4", game: "Bills vs. Patriots (AFC Wild Card)" },
 };
