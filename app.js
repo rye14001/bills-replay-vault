@@ -1,12 +1,30 @@
 (() => {
   "use strict";
+  // Your own videos (videos.js): any video link (Google Drive or elsewhere), or a Drive file id, per game date.
+  const MY_VIDEOS = window.MY_VIDEOS || {};
+  const driveId = s => {
+    if (s.includes("://") && !/^https:\/\/(drive|docs)\.google\.com\//.test(s)) return "";   // not a Drive link: played by URL instead
+    const m = s.match(/\/file\/d\/([\w-]{10,})/) || s.match(/[?&]id=([\w-]{10,})/) || s.match(/^([\w-]{20,})$/);
+    return m ? m[1] : "";
+  };
+  // Drive links play in Drive's player; any other http(s) link plays directly. Only an unusable entry shows a message.
+  const myVideo = date => {
+    const v = MY_VIDEOS[date]; if (!v) return null;
+    const s = String((v && (v.drive || v.url || v)) || "").trim();
+    const id = driveId(s);
+    const url = !id && /^https?:\/\//i.test(s) ? s : "";
+    if (!id && !url) console.warn(`videos.js: "${date}" needs a video link (https://…).`);
+    return { id, url, label: (v && v.label) || "" };
+  };
+  const isVideoFile = u => /\.(mp4|webm|ogg|ogv|mov|m4v)(\?|#|$)/i.test(u);
   const GAMES = (window.GAMES || []).map(g => ({
     ...g,
+    mine: myVideo(g.date),
     result: g.result || (g.bills > g.them ? "W" : g.bills < g.them ? "L" : "T"),
     key: g.date || g.title,
     post: g.type !== "regular",
     haystack: [g.title, g.opp, g.fr, g.label, g.season, g.summary || "", g.src === "youtube" ? "free youtube full game" : "nfl+ nflplus",
-               g.hl ? "highlights" : "", ...g.players].join(" ").toLowerCase()
+               g.hl ? "highlights" : "", MY_VIDEOS[g.date] ? "my video" : "", ...g.players].join(" ").toLowerCase()
   }));
 
   const $ = id => document.getElementById(id);
@@ -73,7 +91,7 @@
   if (params.get("fav") === "1" || params.get("mine") === "fav") state.fav = true;
 
   // ---- custom dropdowns (built from the <select> markup, which is then removed) ----
-  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
+  const OPT_ICONS = { youtube: "▶", highlights: "HL", nflplus: "+", mine: "◉", W: "W", L: "L", NC: "NC", home: "⌂", away: "✈", neutral: "◎", regular: "▤", post: "★", superbowl: "🏆" };
   const CHECK = `<svg width="14" height="14" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
   const dropdowns = [];
   const mq = matchMedia("(max-width: 720px)");
@@ -218,6 +236,7 @@
   ddBackdrop.addEventListener("click", () => openDD && openDD.close());
   mq.addEventListener("change", () => openDD && openDD.close());
   const syncDropdowns = () => dropdowns.forEach(d => d.sync());
+  if (!GAMES.some(g => g.mine)) document.querySelector('#avail option[value="mine"]')?.remove();   // no videos of your own yet
   document.querySelectorAll(".filters select").forEach(enhance);
 
   function matches(g, f) {
@@ -227,7 +246,7 @@
       && any(f.opp, v => g.fr === v)
       && any(f.player, v => g.players.includes(v))
       && any(f.type, v => v === "post" ? g.post : g.type === v)
-      && any(f.avail, v => v === "highlights" ? !!g.hl && g.src !== "youtube" : g.src === v)
+      && any(f.avail, v => v === "mine" ? !!g.mine : v === "highlights" ? !!g.hl && g.src !== "youtube" : g.src === v)
       && any(f.result, v => g.result === v)
       && any(f.loc, v => g.loc === v)
       && (!f.fav || favs.has(g.key))
@@ -258,6 +277,7 @@
 
   // What the front of the card plays: free full game > free official highlights > NFL+ game page.
   function primary(g) {
+    if (g.mine) return { kind: "own", url: "", label: "▶ " + (g.mine.label || "Play video"), src: "My video" };
     if (g.src === "youtube") return { kind: "full", url: yt(g.id), label: "▶ Watch full game", src: "Free · NFL on YouTube" };
     if (g.hl) return { kind: "hl", url: yt(g.hl.id), label: "▶ Watch highlights", src: "Official highlights · NFL" };
     if (g.plus) return { kind: "plus", url: g.plus, label: "Watch on NFL+", src: "NFL+ Premium" };
@@ -265,6 +285,18 @@
   }
 
   function thumb(g, p) {
+    if (p.kind === "own") {
+      const away = g.loc === "away";
+      const bills = `<img loading="lazy" alt="Bills" src="assets/bills-logo.png">`;
+      const opp = `<img loading="lazy" alt="${esc(g.oppShort)}" src="assets/teams/${esc(g.logo)}.png">`;
+      return `
+        <button type="button" class="thumb matchup mine-thumb ${g.result}" data-play="${esc(g.key)}" aria-label="${esc(g.mine.label || "Play video")}: ${esc(g.title)}">
+          <span class="mu-team">${away ? bills : opp}<b>${away ? g.bills : g.them}</b></span>
+          <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
+          <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
+          ${PLAY}<span class="badge free">FREE FULL GAME</span>
+        </button>`;
+    }
     const vid = p.kind === "full" ? g.id : p.kind === "hl" ? g.hl.id : null;
     if (vid) return `
         <a class="thumb" href="${p.url}" data-yt="${esc(vid)}" target="_blank" rel="noopener" aria-label="${p.kind === "full" ? "Watch full game" : "Watch highlights"}: ${esc(g.title)}">
@@ -379,6 +411,8 @@
     if (head) { const s = +head.dataset.season; collapsed.has(s) ? collapsed.delete(s) : collapsed.add(s); render(true); return; }
     const m = e.target.closest(".mine");
     if (m) { mineClick(m); return; }
+    const pl = e.target.closest("[data-play]");
+    if (pl) { openGame(BY_KEY.get(pl.dataset.play)); return; }
     const c = e.target.closest(".card"); if (!c) return;
     const viaBtn = e.target.closest(".flip-btn");
     if (!viaBtn && (e.target.closest("a, button") || !e.target.closest(".face.front .body, .face.back"))) return;
@@ -487,17 +521,30 @@
       ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : ""}
       <div class="actions">${buttons(g)}</div>
       ${g.url ? `<p class="m-links">${boxLink(g)}</p>` : ""}`;
-    mVideo.innerHTML = thumb(g, primary(g));
     if (!modal.open) { modal.showModal(); document.documentElement.classList.add("modal-lock"); }
+    mVideo.innerHTML = g.mine && !g.mine.id && !g.mine.url
+      ? `<div class="m-novideo"><b>This video link won't play</b><span>Use a full video link starting with https://. Update it in videos.js.</span></div>`
+      : g.mine && g.mine.url && isVideoFile(g.mine.url)                  // a direct video file plays in the browser's own player
+      ? `<video class="m-drive" src="${esc(g.mine.url)}" controls autoplay playsinline title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"></video>`
+      : g.mine && g.mine.url                                             // any other link loads as an embedded page
+      ? `<iframe class="m-drive" src="${esc(g.mine.url)}" title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"
+           allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+      : g.mine                                                           // Drive videos play in Google Drive's player
+      ? `<iframe class="m-drive" src="https://drive.google.com/file/d/${encodeURIComponent(g.mine.id)}/preview" title="${esc(g.mine.label || "My video")}: ${esc(g.title)}"
+           allow="autoplay; fullscreen; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+      : thumb(g, primary(g));
     $("m-close").focus({ preventScroll: true });
     state.game = g.key; updateURL();
   }
   modal.addEventListener("click", e => {
-    if (e.target === modal) { modal.close(); return; }                // backdrop
+    if (e.target === modal) { closeModal(); return; }                 // backdrop
     const m = e.target.closest(".mine");
     if (m) mineClick(m);
   });
-  $("m-close").addEventListener("click", () => modal.close());
+  // Stop any playing video the moment the window closes (the close event can arrive a beat later).
+  function closeModal() { modal.close(); mVideo.innerHTML = ""; }
+  $("m-close").addEventListener("click", closeModal);
+  modal.addEventListener("cancel", () => { mVideo.innerHTML = ""; });   // Esc
   modal.addEventListener("close", () => {
     if (modal.open) return;                // reopened before this (async) event fired: keep the new game
     mVideo.innerHTML = ""; modalGame = null;
