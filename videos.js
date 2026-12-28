@@ -8,5 +8,8 @@
 //
 // Example:
 //   "2024-12-01": { drive: "https://drive.google.com/file/d/FILE_ID/view?usp=sharing", label: "My recording" },
-window.MY_VIDEOS = { "2024-12-01": { drive: "https://vidara.to/e/5Gc7olyKv8jE"},
+window.MY_VIDEOS = { 
+	"2024-12-01": { drive: "https://vidara.to/e/5Gc7olyKv8jE"},
+	"2022-01-15": { drive: "https://vkvideo.ru/video-198726317_456239502"},
 };
+
