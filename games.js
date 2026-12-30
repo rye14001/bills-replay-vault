@@ -195,7 +195,14 @@ window.GAMES = [
   "dur": "2:10:37",
   "src": "youtube",
   "fr": "Tennessee Titans",
-  "summary": "Steve Christie's FG put Buffalo up 16-15 with 16 sec left. On the kickoff, Frank Wycheck's cross-field lateral to Kevin Dyson went 75 yds for the winning TD: the Music City Miracle. Rob Johnson started over Doug Flutie."
+  "summary": "Steve Christie's FG put Buffalo up 16-15 with 16 sec left. On the kickoff, Frank Wycheck's cross-field lateral to Kevin Dyson went 75 yds for the winning TD: the Music City Miracle. Rob Johnson started over Doug Flutie.",
+  "x": {
+   "line": -5.0,
+   "temp": 40,
+   "wind": 3,
+   "to": 2,
+   "down": 12
+  }
  },
  {
   "src": "nflplus",
@@ -220,7 +227,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2009-reg-1",
   "summary": "MNF. Led 24-13 inside 6 minutes. Tom Brady hit Benjamin Watson for TDs at 2:10 and 0:55, the second set up by Leodis McKelvin's kickoff fumble. Aaron Schobel had a 26-yd pick-six.",
   "qb": "Trent Edwards: 15/25, 212 yds, 2 TD, 0 INT; 25 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2009-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2009-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -13.5,
+   "temp": 70,
+   "wind": 5,
+   "div": 1,
+   "to": 1,
+   "down": 1
+  }
  },
  {
   "src": "nflplus",
@@ -247,7 +262,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2009-reg-2",
   "summary": "Donte Whitner's 76-yd pick-six keyed a 17-0 1st quarter. Terrell Owens' 43-yd TD catch made it 29-14 in the 4th. Fred Jackson 28 carries, 163 yds; Bryan Scott also had an INT.",
   "qb": "Trent Edwards: 21/31, 230 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2009-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2009-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "temp": 74,
+   "wind": 4,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -272,7 +294,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/saints-at-bills-2009-reg-3",
   "summary": "Brian Moorman's 25-yd TD pass to Ryan Denney on a fake FG was Buffalo's only TD. Down 10-7 entering the 4th, then Pierre Thomas ran for TDs of 34 and 19 yds. Thomas 126 rush yds.",
   "qb": "Trent Edwards: 20/35, 156 yds, 0 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2009-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2009-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 64,
+   "wind": 9,
+   "to": 1,
+   "down": 20
+  }
  },
  {
   "src": "nflplus",
@@ -298,7 +327,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2009-reg-4",
   "summary": "Vontae Davis' 23-yd pick-six came 11 seconds after Miami's first FG. Trent Edwards was sacked 6 times, 3 by Cameron Wake, and threw 3 INTs. Ronnie Brown 115 rush yds, 2 TD.",
   "qb": "Trent Edwards: 14/26, 192 yds, 1 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2009-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2009-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 88,
+   "wind": 10,
+   "div": 1,
+   "to": 0,
+   "down": 28
+  }
  },
  {
   "src": "nflplus",
@@ -323,7 +360,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/browns-at-bills-2009-reg-5",
   "summary": "Derek Anderson went 2 of 17 for 23 yds and Cleveland still won. Roscoe Parrish fumbled a punt at the Buffalo 16 with 3:10 left, and Billy Cundiff's 18-yd FG with 26 seconds left decided it.",
   "qb": "Trent Edwards: 16/31, 152 yds, 0 TD, 1 INT; 40 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2009-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2009-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 47,
+   "wind": 13,
+   "to": 1,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -351,7 +395,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2009-reg-6",
   "summary": "Picked off six passes, five from Mark Sanchez and one on a fake FG; Jairus Byrd had two. Rian Lindell missed from 46 at the end of regulation, then hit from 47 in OT. Thomas Jones ran for 210.",
   "qb": "Ryan Fitzpatrick: 10/25, 116 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2009-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2009-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -9.5,
+   "temp": 44,
+   "wind": 18,
+   "div": 1,
+   "to": 6,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -378,7 +430,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-panthers-2009-reg-7",
   "summary": "Jake Delhomme threw for 325 yds, but Jairus Byrd picked him off twice and George Wilson once, the last at the Buffalo 10 with 1:38 left. Lee Evans 5-75, TD; John Kasay missed two FGs.",
   "qb": "Ryan Fitzpatrick: 11/22, 123 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2009-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2009-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 67,
+   "wind": 9,
+   "to": 4,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -403,7 +462,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/texans-at-bills-2009-reg-8",
   "summary": "Led 10-9 entering the 4th; Ryan Moats then ran for three TDs in the quarter. A fake punt end-around lost 3 yds early in the 4th. Terrell Owens scored on a 29-yd end-around; Jairus Byrd 2 INT.",
   "qb": "Ryan Fitzpatrick: 15/23, 117 yds, 0 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2009-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2009-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 49,
+   "wind": 5,
+   "to": 3,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -430,7 +496,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-titans-2009-reg-10",
   "summary": "Tied 17-17 in the 3rd before Tennessee scored the last 24, with pick-sixes by Vincent Fuller and Roderick Hood in the final 3:02. Fred Jackson threw a 27-yd TD to Lee Evans. Chris Johnson 132 rush yds.",
   "qb": "Trent Edwards: 18/28, 185 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2009-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2009-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -9.0,
+   "temp": 68,
+   "wind": 5,
+   "to": 1,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -455,7 +528,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jaguars-2009-reg-11",
   "summary": "Rain. Terrell Owens' 98-yd TD catch made it 15-10; David Garrard's 3-yd TD to Mike Sims-Walker with 1:02 left and his 2-pt run beat it. Owens 9-197. Fitzpatrick was picked off with 26 seconds left.",
   "qb": "Ryan Fitzpatrick: 18/31, 297 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2009-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2009-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -9.0,
+   "temp": 74,
+   "wind": 10,
+   "to": 2,
+   "down": 4
+  }
  },
  {
   "src": "nflplus",
@@ -483,7 +563,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2009-reg-12",
   "summary": "Tied 14-14 until Rian Lindell's 56-yd FG with 3:40 left; Terrell Owens' 51-yd TD and Fred Jackson's 2nd TD followed. Picked off four passes, three from Chad Henne in the last 2:43.",
   "qb": "Ryan Fitzpatrick: 17/26, 246 yds, 1 TD, 1 INT; 50 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2009-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2009-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 49,
+   "wind": 15,
+   "div": 1,
+   "to": 4,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -508,7 +596,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2009-reg-13",
   "summary": "TNF. Down 19-13, Fitzpatrick's deep ball for Terrell Owens was picked off by Darrelle Revis with 2:09 left. Jay Feely kicked four FGs. Fitzpatrick went 9 of 23 for 98 yds.",
   "qb": "Ryan Fitzpatrick: 9/23, 98 yds, 0 TD, 1 INT; 32 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2009-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2009-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "div": 1,
+   "to": 0,
+   "down": 9
+  }
  },
  {
   "src": "nflplus",
@@ -536,7 +630,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chiefs-2009-reg-14",
   "summary": "George Wilson picked off Matt Cassel in the end zone with 7 seconds left, Cassel's 4th INT; Jairus Byrd had one at the Buffalo 5 at 2:20. Jamaal Charles broke a 76-yd TD run. Rian Lindell 3 FGs.",
   "qb": "Ryan Fitzpatrick: 12/20, 86 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2009-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2009-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 42,
+   "wind": 3,
+   "to": 4,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -562,7 +663,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2009-reg-15",
   "summary": "Tully Banta-Cain had 3 of New England's 6 sacks. Lee Evans' 11-yd TD with 3:07 left cut it to 17-10, but the Patriots ran out the clock. Tom Brady threw for just 115 yds.",
   "qb": "Ryan Fitzpatrick: 17/25, 178 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2009-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2009-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -6.5,
+   "temp": 28,
+   "wind": 5,
+   "div": 1,
+   "to": 1,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -587,7 +696,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-falcons-2009-reg-16",
   "summary": "Aaron Schobel had 3 sacks and Spencer Johnson blocked a 55-yd FG, but Brian Brohm's offense managed only a 3rd-quarter FG. Roddy White 8-139, 2 TD; Lawrence Sidbury returned a fumble 11 yds for a TD.",
   "qb": "Brian Brohm: 17/29, 146 yds, 0 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2009-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2009-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -9.0,
+   "to": 0,
+   "down": 28
+  }
  },
  {
   "src": "nflplus",
@@ -613,7 +727,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/colts-at-bills-2009-reg-17",
   "summary": "Snow. Fred Jackson ran 33 times for 212 yds and caught a TD. Cary Harris intercepted Peyton Manning and Curtis Painter, and Buffalo led 24-7 at half. Ended the season 6-10.",
   "qb": "Ryan Fitzpatrick: 16/25, 155 yds, 3 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2009-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2009-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2009%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 9.0,
+   "temp": 12,
+   "wind": 12,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -637,7 +758,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2010-reg-1",
   "summary": "Roscoe Parrish's 31-yd TD with 5:18 left made it 13-10. Buffalo snapped the ball out of its own end zone for an intentional safety at 1:33, and Edwards' last drive stalled at the Buffalo 24.",
   "qb": "Trent Edwards: 18/34, 139 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2010-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2010-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 62,
+   "wind": 7,
+   "div": 1,
+   "to": 0,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -661,7 +790,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-packers-2010-reg-2",
   "summary": "Within 13-7 at half on Fred Jackson's TD, then Green Bay scored 21 straight. Clay Matthews sacked Trent Edwards 3 times; Edwards threw for 102 with 2 INTs. Rodgers ran for a 9-yd TD.",
   "qb": "Trent Edwards: 11/18, 102 yds, 0 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2010-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2010-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": -12.5,
+   "temp": 58,
+   "wind": 4,
+   "to": 0,
+   "down": 27
+  }
  },
  {
   "src": "nflplus",
@@ -686,7 +822,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2010-reg-3",
   "summary": "C.J. Spiller returned a kickoff 95 yds for a TD right after a Randy Moss score, pulling within 24-23. Brady threw 3 TDs. Down 38-30, Fitzpatrick was picked by Brandon Meriweather at 3:04.",
   "qb": "Ryan Fitzpatrick: 20/28, 247 yds, 2 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2010-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2010-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -14.0,
+   "temp": 68,
+   "wind": 11,
+   "div": 1,
+   "to": 1,
+   "down": 15
+  }
  },
  {
   "src": "nflplus",
@@ -710,7 +854,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2010-reg-4",
   "summary": "Rain. Up 17-7 at the half, the Jets scored three TDs in the 3rd, one on a Wildcat pass to Dustin Keller. LaDainian Tomlinson 133 rush yds, 2 TD; Shonn Greene added 117. Fell to 0-4.",
   "qb": "Ryan Fitzpatrick: 12/27, 128 yds, 2 TD, 0 INT; 74 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2010-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2010-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 51,
+   "wind": 16,
+   "div": 1,
+   "to": 0,
+   "down": 31
+  }
  },
  {
   "src": "nflplus",
@@ -737,7 +889,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jaguars-at-bills-2010-reg-5",
   "summary": "Led 13-3 in the 2nd before David Garrard threw three TD passes, two to Marcedes Lewis, and Josh Scobee kicked five FGs. A Brian Moorman fake punt came up short in the 4th. Fell to 0-5.",
   "qb": "Ryan Fitzpatrick: 20/30, 220 yds, 3 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2010-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2010-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 62,
+   "wind": 10,
+   "to": 3,
+   "down": 16
+  }
  },
  {
   "src": "nflplus",
@@ -763,7 +922,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-ravens-2010-reg-7",
   "summary": "Blew a 24-10 lead, then Rian Lindell's 50-yd FG with 8 seconds left forced OT. Ray Lewis forced a fumble in OT and Billy Cundiff won it from 38. Fitzpatrick 374 yds, 4 TD; Lee Evans 3 TD.",
   "qb": "Ryan Fitzpatrick: 29/43, 374 yds, 4 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2010-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2010-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": -12.0,
+   "temp": 70,
+   "wind": 5,
+   "to": 2,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -789,7 +955,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chiefs-2010-reg-8",
   "summary": "Rian Lindell's 53-yd try in OT hit the right upright; Ryan Succop missed from 39, then won it from 35 with 5 seconds left. Jamaal Charles 177 rush yds; Kyle Williams 2 sacks. Fell to 0-7.",
   "qb": "Ryan Fitzpatrick: 24/48, 223 yds, 1 TD, 1 INT; 43 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2010-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2010-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 51,
+   "wind": 13,
+   "to": 0,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -813,7 +986,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bears-at-bills-2010-reg-9",
   "summary": "Led 19-14 until Jay Cutler hit Earl Bennett for a TD and Matt Forte for the 2-pt try with 6:45 left. Chris Harris picked off Fitzpatrick with 32 seconds left. Steve Johnson 11-145. Fell to 0-8.",
   "qb": "Ryan Fitzpatrick: 31/51, 299 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2010-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2010-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "to": 1,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -839,7 +1017,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/lions-at-bills-2010-reg-10",
   "summary": "First win. Calvin Johnson's 20-yd TD with 19 seconds left made it 14-12, but Shaun Hill's 2-pt pass was overthrown and George Wilson recovered the onside kick. Fred Jackson 133 rush yds, scored twice.",
   "qb": "Ryan Fitzpatrick: 12/24, 146 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2010-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2010-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 1.5,
+   "temp": 58,
+   "wind": 12,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -866,7 +1051,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-bengals-2010-reg-11",
   "summary": "Trailed 28-7 in the 2nd, then scored 35 straight after halftime. Steve Johnson 8-137, 3 TD; Drayton Florence returned a Cedric Benson fumble 27 yds for a TD. Fred Jackson 116 rush yds, 2 TD.",
   "qb": "Ryan Fitzpatrick: 21/34, 316 yds, 4 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2010-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2010-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -4.0,
+   "temp": 65,
+   "wind": 16,
+   "to": 3,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -891,7 +1083,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/steelers-at-bills-2010-reg-12",
   "summary": "Came back from 13-0 to force OT on Rian Lindell's 49-yd FG with 7 seconds left; Shaun Suisham's 41-yarder won it. Fred Jackson took a screen 65 yds for a TD. Rashard Mendenhall 36 carries, 151 yds.",
   "qb": "Ryan Fitzpatrick: 23/45, 265 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2010-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2010-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -6.5,
+   "temp": 36,
+   "wind": 13,
+   "to": 1,
+   "down": 13
+  }
  },
  {
   "src": "nflplus",
@@ -919,7 +1118,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-vikings-2010-reg-13",
   "summary": "Drayton Florence picked off Brett Favre, who was hurt on the play, then took one from Tarvaris Jackson 40 yds for a TD. Minnesota answered with 31 straight before half. Adrian Peterson 3 TD.",
   "qb": "Ryan Fitzpatrick: 15/25, 158 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2010-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2010-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -5.0,
+   "to": 4,
+   "down": 31
+  }
  },
  {
   "src": "nflplus",
@@ -945,7 +1149,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/browns-at-bills-2010-reg-14",
   "summary": "Rain. Held Cleveland without a TD; Jake Delhomme threw for 86 yds and Leodis McKelvin picked him off with 4:01 left. Fred Jackson 29 carries, 112 yds; Jairus Byrd forced 2 fumbles.",
   "qb": "Ryan Fitzpatrick: 14/23, 142 yds, 1 TD, 0 INT; 49 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2010-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2010-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 36,
+   "wind": 6,
+   "to": 3,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -970,7 +1181,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2010-reg-15",
   "summary": "Dan Carpenter missed four FGs, the last from 48 with 1:53 left, and Bryan Scott recovered a Brandon Marshall fumble on the final play. Marshall 11-106, TD. Steve Johnson and David Nelson caught TDs.",
   "qb": "Ryan Fitzpatrick: 16/26, 223 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2010-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2010-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 67,
+   "wind": 18,
+   "div": 1,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -995,7 +1214,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2010-reg-16",
   "summary": "Fitzpatrick threw 3 INTs, one tipped at the goal line, and lost 2 fumbles. Tom Brady threw 3 TD passes, 2 to Rob Gronkowski, for a 24-3 halftime lead. BenJarvus Green-Ellis 104 rush yds.",
   "qb": "Ryan Fitzpatrick: 18/37, 251 yds, 0 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2010-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2010-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 22,
+   "wind": 16,
+   "div": 1,
+   "to": 0,
+   "down": 31
+  }
  },
  {
   "src": "nflplus",
@@ -1020,7 +1247,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2010-reg-17",
   "summary": "Brian Brohm started and threw 3 INTs; Marquice Cole returned one 35 yds for a TD. Jairus Byrd's 37-yd pick-six was Buffalo's only score. Joe McKnight 32 carries, 158 yds. Ended 4-12.",
   "qb": "Brian Brohm: 10/23, 106 yds, 0 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2010-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2010-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2010%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 48,
+   "wind": 5,
+   "div": 1,
+   "to": 1,
+   "down": 31
+  }
  },
  {
   "src": "nflplus",
@@ -1047,7 +1282,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chiefs-2011-reg-1",
   "summary": "Kelvin Sheppard recovered a fumble on the opening kickoff, and Fitzpatrick hit Scott Chandler for a TD 2:41 in. Fitzpatrick threw 4 TDs, two to Chandler; Fred Jackson ran for 112.",
   "qb": "Ryan Fitzpatrick: 17/25, 208 yds, 4 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2011-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2011-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 75,
+   "wind": 0,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1073,7 +1315,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/raiders-at-bills-2011-reg-2",
   "summary": "Trailed 21-3 at half. Oakland retook the lead on a 50-yd TD with 3:50 left; Fitzpatrick answered with a 6-yd TD to David Nelson with 18 seconds left. Da'Norris Searcy picked off the final pass.",
   "qb": "Ryan Fitzpatrick: 28/46, 264 yds, 3 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2011-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2011-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 65,
+   "wind": 5,
+   "down": 18
+  }
  },
  {
   "id": "lS4H_FyeLXk",
@@ -1100,7 +1348,15 @@ window.GAMES = [
   "fr": "New England Patriots",
   "url": "https://www.nfl.com/games/patriots-at-bills-2011-reg-3",
   "summary": "Came back from 21-0. Brady threw 4 INTs, one a 27-yd pick-six by Drayton Florence. Fred Jackson's 39-yd catch set up Rian Lindell's 28-yd FG with 3 seconds left. Wes Welker 16-217.",
-  "qb": "Ryan Fitzpatrick: 27/40, 369 yds, 2 TD, 2 INT"
+  "qb": "Ryan Fitzpatrick: 27/40, 369 yds, 2 TD, 2 INT",
+  "x": {
+   "line": -7.0,
+   "temp": 78,
+   "wind": 8,
+   "div": 1,
+   "to": 4,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -1127,7 +1383,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-bengals-2011-reg-4",
   "summary": "Led 17-3 at half behind Bryan Scott's 43-yd pick-six. Dalton's 3-yd TD run tied it at 4:14, and Mike Nugent's 43-yd FG won it with 4 seconds left. A.J. Green 4-118.",
   "qb": "Ryan Fitzpatrick: 20/34, 199 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2011-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2011-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 57,
+   "wind": 13,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -1154,7 +1417,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/eagles-at-bills-2011-reg-5",
   "summary": "Mike Vick threw 4 INTs. Nick Barnett returned one 31 yds for a TD and picked off another at 2:00 to protect a 31-24 lead. Fred Jackson 111 rush yds, TD, plus 6-85 receiving.",
   "qb": "Ryan Fitzpatrick: 21/27, 193 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2011-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2011-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 74,
+   "wind": 6,
+   "to": 5,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1179,7 +1449,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-giants-2011-reg-6",
   "summary": "Tied 24-24, Fitzpatrick was intercepted at the Giants 4 by Corey Webster with 4:10 left; Lawrence Tynes' 23-yd FG won it at 1:35. Fred Jackson broke an 80-yd TD run; Ahmad Bradshaw scored three TDs.",
   "qb": "Ryan Fitzpatrick: 21/30, 244 yds, 2 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2011-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2011-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 65,
+   "wind": 15,
+   "to": 0,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -1207,7 +1484,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/redskins-at-bills-2011-reg-8",
   "summary": "Ten sacks of John Beck, 2.5 by Marcell Dareus, in a shutout. Scott Chandler caught two TD passes and Jairus Byrd picked off Beck in the end zone. Fred Jackson 120 rush yds.",
   "qb": "Ryan Fitzpatrick: 21/27, 262 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2011-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2011-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1233,7 +1515,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2011-reg-9",
   "summary": "Down 3-0 at half; Fred Jackson's fumble at the Buffalo 22 set up a LaDainian Tomlinson TD. Jackson was stuffed on 4th down at the Jets 16 early in the 4th, and New York led 27-3 before a late TD.",
   "qb": "Ryan Fitzpatrick: 15/31, 191 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2011-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2011-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 57,
+   "wind": 8,
+   "div": 1,
+   "to": 2,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -1258,7 +1548,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-cowboys-2011-reg-10",
   "summary": "Tony Romo completed 23 of 26 for 3 TDs, two to Laurent Robinson. Terence Newman picked off Fitzpatrick twice and returned one 43 yds for a TD. DeMarco Murray ran for 135.",
   "qb": "Ryan Fitzpatrick: 20/31, 146 yds, 1 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cowboys-2011-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DAL&homeTeamName=Cowboys&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cowboys-2011-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DAL&homeTeamName=Cowboys&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "to": 0,
+   "down": 37
+  }
  },
  {
   "src": "nflplus",
@@ -1282,7 +1577,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2011-reg-11",
   "summary": "Took a 3-0 lead before Miami scored 28 straight. Matt Moore threw 3 TDs and Lex Hilliard fell on a blocked punt in the end zone. No Buffalo TDs: two FGs, one from 56 yds, and a Kelvin Sheppard safety.",
   "qb": "Ryan Fitzpatrick: 20/39, 209 yds, 0 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2011-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2011-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 80,
+   "wind": 15,
+   "div": 1,
+   "to": 0,
+   "down": 29
+  }
  },
  {
   "src": "nflplus",
@@ -1308,7 +1611,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2011-reg-12",
   "summary": "Led 24-21 on a 53-yd FG with 9:51 left. Sanchez's 4th TD pass, 16 yds to Santonio Holmes with 1:09 left, won it; Buffalo's last three throws from the Jets 24 fell incomplete.",
   "qb": "Ryan Fitzpatrick: 26/39, 264 yds, 3 TD, 0 INT; 34 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2011-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2011-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -9.5,
+   "temp": 60,
+   "wind": 10,
+   "div": 1,
+   "to": 2,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -1333,7 +1644,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/titans-at-bills-2011-reg-13",
   "summary": "Chris Johnson ran for 153 and two TDs, one from 48 yds. Steve Johnson's TD catch with 3:01 left made it 23-17, but the last drive ended on a 4th-down incompletion with 17 seconds left.",
   "qb": "Ryan Fitzpatrick: 29/46, 288 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2011-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2011-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 57,
+   "wind": 18,
+   "to": 0,
+   "down": 13
+  }
  },
  {
   "src": "nflplus",
@@ -1358,7 +1676,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chargers-2011-reg-14",
   "summary": "Trailed 16-0 at half. Bryan Scott recovered a Rivers fumble in the end zone to make it 16-10, but Rivers' 2nd TD pass to Antonio Gates and a 26-yd pick-six four seconds later put it away. Fitzpatrick 13 of 34.",
   "qb": "Ryan Fitzpatrick: 13/34, 176 yds, 0 TD, 2 INT; 26 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2011-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SD&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2011-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SD&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 59,
+   "wind": 5,
+   "down": 27
+  }
  },
  {
   "src": "nflplus",
@@ -1383,7 +1707,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2011-reg-15",
   "summary": "Reggie Bush ran for 203, including a 76-yd TD four seconds after Buffalo cut it to 23-13. Fitzpatrick threw 3 INTs, two to Vontae Davis. A FG with 1:26 left made it 30-23, too late.",
   "qb": "Ryan Fitzpatrick: 31/47, 316 yds, 2 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2011-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2011-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 31,
+   "wind": 12,
+   "div": 1,
+   "to": 3,
+   "down": 17
+  }
  },
  {
   "src": "nflplus",
@@ -1411,7 +1743,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/broncos-at-bills-2011-reg-16",
   "summary": "Trailed 7-3 before Leodis McKelvin's 80-yd punt return TD. In the 4th, Jairus Byrd's 37-yd pick-six and Spencer Johnson's 17-yd fumble return TD came 19 seconds apart. Tebow threw 3 INTs; Chris Kelsay 3 sacks.",
   "qb": "Ryan Fitzpatrick: 15/27, 196 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2011-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2011-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 30,
+   "wind": 2,
+   "to": 4,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -1438,7 +1777,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2011-reg-17",
   "summary": "Led 21-0 after one quarter, then New England scored 49 straight. Fitzpatrick threw 4 INTs, two to Sterling Moore, who returned one 21 yds for a TD. Finished 6-10.",
   "qb": "Ryan Fitzpatrick: 29/46, 307 yds, 2 TD, 4 INT; 36 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2011-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2011-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2011%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -10.0,
+   "temp": 51,
+   "wind": 5,
+   "div": 1,
+   "to": 1,
+   "down": 28
+  }
  },
  {
   "src": "nflplus",
@@ -1464,7 +1811,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2012-reg-1",
   "summary": "Jeremy Kerley's 68-yd punt return TD made it 21-0 in the 2nd, and Antonio Cromartie's 40-yd pick-six opened the 3rd at 34-7. C.J. Spiller 169 rush yds, TD; Fitzpatrick threw 3 INTs.",
   "qb": "Ryan Fitzpatrick: 18/32, 195 yds, 3 TD, 3 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2012-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2012-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 74,
+   "wind": 1,
+   "div": 1,
+   "to": 1,
+   "down": 34
+  }
  },
  {
   "src": "nflplus",
@@ -1491,7 +1846,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/chiefs-at-bills-2012-reg-2",
   "summary": "Led 21-0 at half, and Leodis McKelvin's 88-yd punt return TD made it 35-3 in the 3rd. C.J. Spiller 123 rush yds, 2 TD; five sacks of Matt Cassel. First win.",
   "qb": "Ryan Fitzpatrick: 10/19, 178 yds, 2 TD, 0 INT; 34 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2012-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2012-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 66,
+   "wind": 11,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1518,7 +1880,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-browns-2012-reg-3",
   "summary": "Rain. After Cleveland cut it to 17-14, Fitzpatrick's 9-yd TD to Steve Johnson made it 24-14 with 9:12 left. Leodis McKelvin and Bryan Scott picked off Brandon Weeden in the final 4:29.",
   "qb": "Ryan Fitzpatrick: 22/35, 208 yds, 3 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2012-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2012-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 53,
+   "wind": 9,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1543,7 +1912,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2012-reg-4",
   "summary": "Led 21-7 in the 3rd, then New England scored 35 straight. Fitzpatrick threw 4 INTs, and C.J. Spiller fumbled at the NE 1 before halftime. Brandon Bolden 137 and Stevan Ridley 106 rush yds.",
   "qb": "Ryan Fitzpatrick: 22/39, 350 yds, 4 TD, 4 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2012-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2012-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 58,
+   "wind": 7,
+   "div": 1,
+   "to": 2,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -1567,7 +1944,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-49ers-2012-reg-5",
   "summary": "Rian Lindell's FG tied it 3-3 in the 2nd; San Francisco scored the last 42 points. Alex Smith 18 of 24, 303 yds, 3 TD; Michael Crabtree, Vernon Davis and Frank Gore each topped 100 yds.",
   "qb": "Ryan Fitzpatrick: 16/26, 126 yds, 0 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2012-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2012-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -10.0,
+   "temp": 62,
+   "wind": 8,
+   "to": 1,
+   "down": 42
+  }
  },
  {
   "src": "nflplus",
@@ -1595,7 +1979,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-cardinals-2012-reg-6",
   "summary": "Arizona tied it with a 61-yd FG at 1:14, then Alex Carrington blocked a 38-yd try with 2 seconds left. Jairus Byrd's 2nd INT set up Rian Lindell's 25-yd FG in OT. Five sacks, two by Mario Williams.",
   "qb": "Ryan Fitzpatrick: 18/32, 153 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2012-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2012-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -5.0,
+   "to": 2,
+   "down": 4
+  }
  },
  {
   "src": "nflplus",
@@ -1620,7 +2009,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/titans-at-bills-2012-reg-7",
   "summary": "Up 34-28, Fitzpatrick was picked at 3:03; Hasselbeck hit Nate Washington for the winning 15-yd TD with 1:08 left. Chris Johnson ran for 195, including an 83-yd TD. Brad Smith had an 89-yd kickoff return TD.",
   "qb": "Ryan Fitzpatrick: 27/35, 225 yds, 3 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2012-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2012-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "temp": 55,
+   "wind": 15,
+   "to": 0,
+   "down": 8
+  }
  },
  {
   "src": "nflplus",
@@ -1644,7 +2040,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-texans-2012-reg-9",
   "summary": "No touchdowns: Rian Lindell hit three FGs and missed from 37. Arian Foster ran for 111, Andre Johnson went 8-118, and Whitney Mercilus' strip-sack at 3:21 ended a drive at the Houston 38.",
   "qb": "Ryan Fitzpatrick: 25/38, 239 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2012-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2012-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -11.0,
+   "to": 0,
+   "down": 12
+  }
  },
  {
   "src": "nflplus",
@@ -1669,7 +2070,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2012-reg-10",
   "summary": "Down 37-31, Buffalo drove to the New England 15 before Devin McCourty intercepted Fitzpatrick in the end zone with 28 seconds left. Fred Jackson fumbled at the 1 earlier in the 4th. Fitzpatrick threw for 337.",
   "qb": "Ryan Fitzpatrick: 27/40, 337 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2012-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2012-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -13.5,
+   "temp": 60,
+   "wind": 12,
+   "div": 1,
+   "to": 0,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -1696,7 +2105,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2012-reg-11",
   "summary": "TNF. Leodis McKelvin's 79-yd punt return TD and four Rian Lindell FGs built a 19-7 halftime lead. Up 19-14, Jairus Byrd and Bryan Scott intercepted Tannehill in the last two minutes.",
   "qb": "Ryan Fitzpatrick: 17/27, 168 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2012-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2012-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 35,
+   "wind": 5,
+   "div": 1,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -1723,7 +2140,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-colts-2012-reg-12",
   "summary": "T.Y. Hilton scored on a 75-yd punt return and an 8-yd catch from Luck. Mario Williams had 3 sacks, Spiller ran for 107 and Steve Johnson went 6-106, but Buffalo managed one TD.",
   "qb": "Ryan Fitzpatrick: 17/33, 180 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2012-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2012-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -2.0,
+   "to": 2,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -1749,7 +2171,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jaguars-at-bills-2012-reg-13",
   "summary": "Rain. Fitzpatrick threw just 17 passes as Fred Jackson ran for 109 and C.J. Spiller broke a 44-yd TD run. Trailing 10-7, Buffalo scored 27 straight; Mario Williams' strip-sack at the Jacksonville 14 set up a FG before half.",
   "qb": "Ryan Fitzpatrick: 9/17, 112 yds, 2 TD, 1 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2012-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2012-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 52,
+   "wind": 17,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -1774,7 +2203,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/rams-at-bills-2012-reg-14",
   "summary": "Led 12-7 until Bradford hit Brandon Gibson for a 13-yd TD with 54 seconds left, then threw for the 2-pt. Stephon Gilmore's 62-yd INT return TD was wiped out by holding. Sacked 6 times.",
   "qb": "Ryan Fitzpatrick: 25/33, 247 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2012-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=STL&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2012-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=STL&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 37,
+   "wind": 14,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -1799,7 +2234,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/seahawks-at-bills-2012-reg-15",
   "summary": "Russell Wilson ran for 92 yds and three TDs, all before half, as Seattle led 31-17 at the break. Earl Thomas returned a Fitzpatrick INT 57 yds for a TD. Spiller 103 rush yds, TD; Steve Johnson 8-115, TD.",
   "qb": "Ryan Fitzpatrick: 21/38, 217 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2012-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2012-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "to": 0,
+   "down": 33
+  }
  },
  {
   "src": "nflplus",
@@ -1825,7 +2265,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2012-reg-16",
   "summary": "Four turnovers; Reshad Jones recovered two fumbles and intercepted Fitzpatrick at the Miami 4 with 1:20 left. Reggie Bush scored three TDs. Spiller ran for 138, including a 62-yarder.",
   "qb": "Ryan Fitzpatrick: 20/35, 240 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2012-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2012-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -5.0,
+   "temp": 73,
+   "wind": 8,
+   "div": 1,
+   "to": 0,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -1851,7 +2299,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2012-reg-17",
   "summary": "Bryan Scott's 20-yd pick-six and C.J. Spiller's 66-yd screen TD did the damage. Marcell Dareus blocked a FG, Brad Smith scored on a direct snap, and Steve Johnson went 6-111. Finished 6-10.",
   "qb": "Ryan Fitzpatrick: 12/26, 225 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2012-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2012-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2012%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 28,
+   "wind": 18,
+   "div": 1,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -1876,7 +2332,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2013-reg-1",
   "summary": "Led 21-20 until Stephen Gostkowski's 35-yd FG with 9 seconds left. Da'Norris Searcy ran a fumble back 74 yds for a TD, and Kiko Alonso recovered a Brady fumble at the Bills 1.",
   "qb": "EJ Manuel: 18/27, 150 yds, 2 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2013-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2013-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -10.0,
+   "temp": 65,
+   "wind": 11,
+   "div": 1,
+   "to": 3,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -1903,7 +2367,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/panthers-at-bills-2013-reg-2",
   "summary": "Trailed 23-17 after Graham Gano's FG at 1:42. EJ Manuel hit Steve Johnson for a 2-yd TD with 6 seconds left. Mario Williams 4.5 sacks; Johnson 8-111, TD. First win.",
   "qb": "EJ Manuel: 27/39, 296 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2013-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2013-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 65,
+   "wind": 10,
+   "to": 1,
+   "down": 8
+  }
  },
  {
   "src": "nflplus",
@@ -1930,7 +2401,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2013-reg-3",
   "summary": "Wind. Tied it 20-20 on Scott Chandler's 33-yd TD and a 2-pt pass; 65 seconds later Geno Smith hit Santonio Holmes for a 69-yd TD. Smith threw for 331; Manuel was sacked 8 times.",
   "qb": "EJ Manuel: 19/42, 243 yds, 1 TD, 0 INT; 40 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2013-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2013-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 67,
+   "wind": 24,
+   "div": 1,
+   "to": 2,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -1958,7 +2437,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/ravens-at-bills-2013-reg-4",
   "summary": "Joe Flacco threw 5 INTs. After Justin Tucker's FG cut it to 23-20 at 4:08, Kiko Alonso picked Flacco with 1:04 left, his second of the day. Aaron Williams also had 2 INTs.",
   "qb": "EJ Manuel: 10/22, 167 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2013-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2013-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -4.0,
+   "temp": 67,
+   "wind": 15,
+   "to": 5,
+   "down": 1
+  }
  },
  {
   "src": "nflplus",
@@ -1985,7 +2471,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-browns-2013-reg-5",
   "summary": "TNF. Led 24-17 in the 3rd after C.J. Spiller's 54-yd TD run. Travis Benjamin had a 79-yd punt return TD for Cleveland, and T.J. Ward returned a Jeff Tuel pass 44 yds for a TD with 1:54 left.",
   "qb": "Jeff Tuel: 8/20, 80 yds, 0 TD, 1 INT (Manuel also played)",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2013-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2013-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 75,
+   "wind": 6,
+   "to": 0,
+   "down": 13
+  }
  },
  {
   "src": "nflplus",
@@ -2011,7 +2504,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bengals-at-bills-2013-reg-6",
   "summary": "Down 24-10, Thad Lewis hit Marquise Goodwin for a 40-yd TD with 1:14 left to force OT. Mike Nugent's 43-yd FG won it for Cincinnati. Andy Dalton threw for 337 and 3 TDs.",
   "qb": "Thad Lewis: 19/32, 216 yds, 2 TD, 0 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2013-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2013-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -6.0,
+   "temp": 65,
+   "wind": 11,
+   "to": 1,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -2038,7 +2538,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2013-reg-7",
   "summary": "Trailed 21-20 until Mario Williams strip-sacked Tannehill at 2:57 and Kyle Williams recovered. Dan Carpenter's 31-yd FG with 36 seconds left won it. Nickell Robey-Coleman had a 19-yd pick-six.",
   "qb": "Thad Lewis: 21/32, 202 yds, 0 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2013-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2013-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": -6.0,
+   "temp": 87,
+   "wind": 5,
+   "div": 1,
+   "to": 3,
+   "down": 4
+  }
  },
  {
   "src": "nflplus",
@@ -2063,7 +2571,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-saints-2013-reg-8",
   "summary": "Led 10-7 in the 2nd before Brees hit Kenny Stills for a 69-yd TD. Brees threw 5 TDs on 26 of 34; Stills 3-129, 2 TD, and Jimmy Graham caught 2 TDs.",
   "qb": "Thad Lewis: 22/39, 234 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2013-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2013-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -10.5,
+   "to": 0,
+   "down": 18
+  }
  },
  {
   "src": "nflplus",
@@ -2088,7 +2601,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/chiefs-at-bills-2013-reg-9",
   "summary": "Kansas City scored two defensive TDs: Sean Smith's 100-yd INT return in the 3rd and Tamba Hali's 11-yd fumble return early in the 4th. Alex Smith threw for 124. C.J. Spiller 116 rush yds.",
   "qb": "Jeff Tuel: 18/39, 229 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2013-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2013-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "temp": 36,
+   "wind": 7,
+   "to": 0,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -2115,7 +2635,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-steelers-2013-reg-10",
   "summary": "Wind. Trailed 23-3 before EJ Manuel's 2-yd TD to Chris Gragg with 5 seconds left. Shaun Suisham kicked three FGs; Antonio Brown 6-104. Jairus Byrd returned an INT 57 yds.",
   "qb": "EJ Manuel: 22/39, 155 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2013-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2013-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 46,
+   "wind": 21,
+   "to": 1,
+   "down": 20
+  }
  },
  {
   "src": "nflplus",
@@ -2142,7 +2669,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2013-reg-11",
   "summary": "Geno Smith went 8 of 23 with 3 INTs; Da'Norris Searcy took one 32 yds for a TD and Jairus Byrd had two. Kyle Williams' strip-sack set up Frank Summers' TD in a 20-0 first half.",
   "qb": "EJ Manuel: 20/28, 245 yds, 2 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2013-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2013-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 62,
+   "wind": 14,
+   "div": 1,
+   "to": 4,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2169,7 +2704,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/falcons-at-bills-2013-reg-13",
   "summary": "Led 31-24 until Steven Jackson's TD with 1:31 left. Steve Johnson fumbled in Atlanta territory with 28 seconds left, and Scott Chandler fumbled in OT before Matt Bryant's 36-yd FG. C.J. Spiller 149 rush yds.",
   "qb": "EJ Manuel: 18/32, 210 yds, 1 TD, 0 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2013-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2013-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 5.0,
+   "to": 1,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -2195,7 +2735,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-buccaneers-2013-reg-14",
   "summary": "Bobby Rainey's 80-yd TD run came 4 seconds into the game; Rainey 127 rush yds. Manuel threw 4 INTs and was sacked 7 times, while Mike Glennon threw for just 90 yds.",
   "qb": "EJ Manuel: 18/33, 184 yds, 0 TD, 4 INT; 29 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2013-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2013-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 82,
+   "wind": 13,
+   "to": 2,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -2222,7 +2769,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jaguars-2013-reg-15",
   "summary": "Wind. Manuel's 1-yd TD pass to Frank Summers broke a 20-20 tie. Aaron Williams knocked the ball from Denard Robinson at the 1 and out of the end zone, and Stephon Gilmore picked Chad Henne in the end zone with 3:21 left.",
   "qb": "EJ Manuel: 17/24, 193 yds, 2 TD, 1 INT; 37 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2013-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2013-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "temp": 60,
+   "wind": 20,
+   "to": 4,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -2250,7 +2804,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2013-reg-16",
   "summary": "Shut out Miami. Ryan Tannehill went 10 of 27 for 82 yds and was sacked 7 times. Fred Jackson 105 rush yds, TD; Dan Carpenter 4 FGs. Jim Leonhard and Leodis McKelvin picked off Matt Moore in the 4th.",
   "qb": "Thad Lewis: 15/25, 193 yds, 0 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2013-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2013-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 41,
+   "wind": 8,
+   "div": 1,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2276,7 +2838,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2013-reg-17",
   "summary": "Rain. Dan Carpenter's FG cut it to 27-20 with 3:30 left, but LeGarrette Blount answered with a 35-yd TD run at 2:40. Blount 189 rush yds, 2 TD. Finished 6-10.",
   "qb": "Thad Lewis: 16/29, 247 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2013-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2013-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2013%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -7.5,
+   "temp": 39,
+   "wind": 8,
+   "div": 1,
+   "to": 1,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -2303,7 +2873,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-bears-2014-reg-1",
   "summary": "Robbie Gould's FG tied it with 35 seconds left. In OT, Fred Jackson broke a 38-yd run to the Chicago 1 and Dan Carpenter's 27-yd FG won it. Jay Cutler threw for 349; Corey Graham and Kyle Williams picked him off.",
   "qb": "EJ Manuel: 16/22, 173 yds, 1 TD, 1 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2014-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2014-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 74,
+   "wind": 3,
+   "to": 3,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -2329,7 +2906,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2014-reg-2",
   "summary": "C.J. Spiller answered a Miami FG with a 102-yd kickoff return TD. Dan Carpenter kicked 5 FGs; Sammy Watkins 8-117, TD. Sacked Tannehill 4 times. Moved to 2-0.",
   "qb": "EJ Manuel: 16/26, 202 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2014-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2014-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 58,
+   "wind": 4,
+   "div": 1,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2353,7 +2938,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/chargers-at-bills-2014-reg-3",
   "summary": "Wind. Philip Rivers threw two short TDs to Eddie Royal and San Diego led 20-3. EJ Manuel was called for intentional grounding in the end zone for a safety with 3:28 left. Fred Jackson 8-78, TD.",
   "qb": "EJ Manuel: 23/39, 238 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2014-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SD&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2014-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SD&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 72,
+   "wind": 24,
+   "down": 17
+  }
  },
  {
   "src": "nflplus",
@@ -2380,7 +2971,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-texans-2014-reg-4",
   "summary": "J.J. Watt intercepted EJ Manuel and went 80 yds for a TD to take the lead in the 3rd. Mike Williams' 80-yd TD catch got Buffalo within 20-17, but Randy Bullock's 3rd FG and Darryl Morris' INT at 1:14 sealed it.",
   "qb": "EJ Manuel: 21/44, 225 yds, 2 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2014-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2014-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "to": 3,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -2408,7 +3004,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-lions-2014-reg-5",
   "summary": "Trailed 14-0. Alex Henery missed three FGs for Detroit, the last from 50 with 26 seconds left, and Dan Carpenter hit from 58 with 9 seconds left to win it. Marcell Dareus had 3 of 6 sacks.",
   "qb": "Kyle Orton: 30/43, 308 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2014-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2014-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "to": 2,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -2432,7 +3033,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2014-reg-6",
   "summary": "Chris Hogan's TD and a 2-pt pass to Robert Woods made it 30-22 with 5:58 left; Brady answered with a 56-yd TD to Brandon LaFell. Brady 361 yds, 4 TDs. Buffalo lost 3 turnovers in the 2nd quarter.",
   "qb": "Kyle Orton: 24/38, 299 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2014-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2014-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 55,
+   "wind": 6,
+   "div": 1,
+   "to": 0,
+   "down": 16
+  }
  },
  {
   "src": "nflplus",
@@ -2459,7 +3068,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/vikings-at-bills-2014-reg-7",
   "summary": "Down 16-10, Orton hit Sammy Watkins for a 2-yd TD with 1 second left and the PAT won it. Watkins 9-122, 2 TDs; Leodis McKelvin 2 INTs. Buffalo overcame 4 turnovers and 6 sacks.",
   "qb": "Kyle Orton: 31/43, 283 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2014-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2014-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 41,
+   "wind": 9,
+   "to": 2,
+   "down": 6
+  }
  },
  {
   "src": "nflplus",
@@ -2487,7 +3103,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2014-reg-8",
   "summary": "Forced six turnovers; Geno Smith threw three INTs in the 1st quarter alone. Orton threw 4 TDs on 10 of 17. Sammy Watkins 3-157, TD, with a 61-yd score.",
   "qb": "Kyle Orton: 10/17, 238 yds, 4 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2014-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2014-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 59,
+   "wind": 16,
+   "div": 1,
+   "to": 6,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2514,7 +3138,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/chiefs-at-bills-2014-reg-10",
   "summary": "Led 13-3 in the 4th. Jamaal Charles broke a 39-yd TD, then Leodis McKelvin fumbled a punt and Alex Smith ran in from 8 yds. Orton's 4th-down throw to Sammy Watkins at the goal line fell incomplete with 2:31 left.",
   "qb": "Kyle Orton: 29/48, 259 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2014-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2014-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 2.0,
+   "temp": 42,
+   "wind": 10,
+   "to": 1,
+   "down": 4
+  }
  },
  {
   "src": "nflplus",
@@ -2539,7 +3170,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2014-reg-11",
   "summary": "TNF. Led 9-3 in the 3rd on three Dan Carpenter FGs. Tannehill's TD pass to Brandon Gibson put Miami ahead, then Orton was flagged for intentional grounding in the end zone for a safety. Mario Williams 3.5 sacks.",
   "qb": "Kyle Orton: 22/39, 193 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2014-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2014-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -4.0,
+   "temp": 74,
+   "wind": 4,
+   "div": 1,
+   "to": 2,
+   "down": 13
+  }
  },
  {
   "src": "nflplus",
@@ -2567,7 +3206,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2014-reg-12",
   "summary": "MNF. Anthony Dixon blocked a punt that Manny Lawson recovered in the end zone in the 3rd, and Dixon later ran 30 yds for a TD. Seven sacks; Robert Woods 9-118, TD.",
   "qb": "Kyle Orton: 24/32, 230 yds, 2 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2014-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2014-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "div": 1,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2593,7 +3238,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/browns-at-bills-2014-reg-13",
   "summary": "Trailed 3-0 at half. Chris Hogan's TD catch and, four seconds later, Jerry Hughes' 18-yd fumble return TD made it 13-3 in the 3rd. Da'Norris Searcy 2 INT; Dan Carpenter 4 FGs in the 4th.",
   "qb": "Kyle Orton: 17/31, 190 yds, 1 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2014-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2014-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 57,
+   "wind": 17,
+   "to": 3,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -2619,7 +3271,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-broncos-2014-reg-14",
   "summary": "Down 24-3 in the 3rd. Orton threw for 355 and ran in a 1-yd TD with 55 seconds left, but the onside kick failed. C.J. Anderson 3 TD runs; Manning threw 2 INTs and no TDs.",
   "qb": "Kyle Orton: 38/57, 355 yds, 1 TD, 2 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2014-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2014-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -9.0,
+   "temp": 63,
+   "wind": 3,
+   "to": 3,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -2645,7 +3304,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/packers-at-bills-2014-reg-15",
   "summary": "Rodgers went 17 of 42 with 2 INTs, both to Bacarri Rambo. Marcus Thigpen returned a punt 75 yds for a TD, and Mario Williams blocked a FG and forced a safety with 1:58 left.",
   "qb": "Kyle Orton: 14/27, 158 yds, 0 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2014-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2014-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 38,
+   "wind": 10,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -2669,7 +3335,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-raiders-2014-reg-16",
   "summary": "Down 26-17, Orton threw an INT with 2:30 left, but Sebastian Janikowski missed from 48 and Robert Woods caught a 30-yd TD at 1:18. The onside kick failed. Janikowski made four FGs.",
   "qb": "Kyle Orton: 32/49, 329 yds, 3 TD, 2 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2014-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2014-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 64,
+   "wind": 10,
+   "down": 9
+  }
  },
  {
   "src": "nflplus",
@@ -2694,7 +3366,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2014-reg-17",
   "summary": "Held New England to three Stephen Gostkowski FGs. Garoppolo's 4th-down pass fell incomplete with 58 seconds left; Brady went 8 of 16 for 80 yds. Anthony Dixon 1-yd TD. Finished 9-7.",
   "qb": "Kyle Orton: 16/23, 176 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2014-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2014-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2014%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "temp": 49,
+   "wind": 9,
+   "div": 1,
+   "to": 0,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2721,7 +3401,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/colts-at-bills-2015-reg-1",
   "summary": "Taylor's 51-yd TD to Percy Harvin with 9 seconds left in the 1st started it, and Buffalo led 23-0 in the 3rd. Taylor 14 of 19, 195 yds. Ronald Darby and Aaron Williams picked off Andrew Luck.",
   "qb": "Tyrod Taylor: 14/19, 195 yds, 1 TD, 0 INT; 41 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2015-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2015-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 56,
+   "wind": 15,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2746,7 +3433,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2015-reg-2",
   "summary": "Tom Brady threw for 466 yds and the Patriots sacked Taylor 8 times. Down 37-13, Buffalo scored three 4th-quarter TDs to get within 37-32 before a late New England FG and Logan Ryan's INT.",
   "qb": "Tyrod Taylor: 23/30, 242 yds, 3 TD, 3 INT; 43 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2015-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2015-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 2.0,
+   "temp": 62,
+   "wind": 7,
+   "div": 1,
+   "to": 2,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -2773,7 +3468,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2015-reg-3",
   "summary": "Preston Brown picked off Tannehill twice, returning one 43 yds for a TD, and Buffalo led 27-0 at half. Taylor threw 3 TDs without being sacked; Karlos Williams 110 rush yds, including a 41-yd TD.",
   "qb": "Tyrod Taylor: 21/29, 277 yds, 3 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2015-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2015-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 87,
+   "wind": 6,
+   "div": 1,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2799,7 +3502,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/giants-at-bills-2015-reg-4",
   "summary": "Dan Carpenter missed a 30-yd FG and Karlos Williams was stopped at the 1 on 4th down. After Buffalo got within 16-10, Rashad Jennings took a dump pass 51 yds for a TD. Charles Clay 9-111.",
   "qb": "Tyrod Taylor: 28/42, 274 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2015-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2015-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 60,
+   "wind": 8,
+   "to": 1,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -2824,7 +3534,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-titans-2015-reg-5",
   "summary": "Trailed 13-7 in the 4th; Chris Hogan's 46-yd catch set up his own 2-yd TD with 5:30 left, and the PAT won it. Stephon Gilmore picked off Marcus Mariota at 1:41. Taylor 76 rush yds, 22-yd TD.",
   "qb": "Tyrod Taylor: 10/17, 109 yds, 1 TD, 0 INT; 76 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2015-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2015-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 67,
+   "wind": 5,
+   "to": 1,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -2849,7 +3566,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bengals-at-bills-2015-reg-6",
   "summary": "Andy Dalton threw 3 TDs without being sacked, and the Bengals turned a 17-14 halftime lead into 34-14. Sammy Watkins caught a 22-yd TD from EJ Manuel and was ruled out on the play. Marvin Jones 9-95.",
   "qb": "EJ Manuel: 28/42, 263 yds, 1 TD, 1 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2015-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2015-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 40,
+   "wind": 4,
+   "to": 0,
+   "down": 20
+  }
  },
  {
   "src": "nflplus",
@@ -2875,7 +3599,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jaguars-2015-reg-7",
   "summary": "Jacksonville scored two defensive TDs 9 seconds apart and led 27-3. Buffalo went up 31-27 on Corey Graham's 44-yd pick-six with 5:34 left, but Blake Bortles hit Allen Hurns for a 31-yd TD with 2:25 left.",
   "qb": "EJ Manuel: 24/42, 298 yds, 2 TD, 2 INT; 38 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2015-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2015-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 48,
+   "wind": 2,
+   "to": 1,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -2902,7 +3633,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2015-reg-9",
   "summary": "Opened with a safety when Miami snapped the ball out of the end zone. Taylor went 11 of 12 for 181 yds, Sammy Watkins 8-168, TD. LeSean McCoy 112 and Karlos Williams 110 rush yds.",
   "qb": "Tyrod Taylor: 11/12, 181 yds, 1 TD, 0 INT; 44 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2015-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2015-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "temp": 49,
+   "wind": 7,
+   "div": 1,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -2929,7 +3668,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2015-reg-10",
   "summary": "TNF. Led 22-3 before Fitzpatrick's TDs to Brandon Marshall and Eric Decker made it 22-17. Bacarri Rambo forced 2 fumbles and picked off Fitzpatrick with 24 seconds left. Duke Williams scored on a kickoff fumble.",
   "qb": "Tyrod Taylor: 17/27, 158 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2015-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2015-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 60,
+   "wind": 16,
+   "div": 1,
+   "to": 4,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -2955,7 +3702,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2015-reg-11",
   "summary": "MNF. Leodis McKelvin fumbled a punt return to set up a FG and a 20-10 Patriots lead. Stephon Gilmore picked off Brady at the 2, but Buffalo only got within 20-13. Chris Hogan 6-95.",
   "qb": "Tyrod Taylor: 20/36, 233 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2015-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2015-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 29,
+   "wind": 8,
+   "div": 1,
+   "to": 1,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -2980,7 +3735,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chiefs-2015-reg-12",
   "summary": "Rain. Sammy Watkins caught 6 for 158 yds and 2 TDs as Buffalo led 16-7. Alex Smith hit Jeremy Maclin (9-160) and Travis Kelce for TDs, and Kansas City kicked three 2nd-half FGs.",
   "qb": "Tyrod Taylor: 21/38, 291 yds, 3 TD, 0 INT; 46 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2015-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2015-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -4.5,
+   "temp": 35,
+   "wind": 7,
+   "to": 0,
+   "down": 8
+  }
  },
  {
   "src": "nflplus",
@@ -3006,7 +3768,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/texans-at-bills-2015-reg-13",
   "summary": "Houston tied it 21-21 with 9:12 left; Taylor's 40-yd TD pass to Charles Clay with 2:00 left won it. Sammy Watkins 3-109; LeSean McCoy 112 rush yds. Marcus Easley picked off the final pass at the goal line.",
   "qb": "Tyrod Taylor: 11/21, 211 yds, 3 TD, 0 INT; 28 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2015-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2015-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 47,
+   "wind": 8,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3032,7 +3801,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-eagles-2015-reg-14",
   "summary": "Mike Gillislee's 19-yd TD run tied it 20-20 late in the 3rd. Caleb Sturgis' 30-yd FG with 3:30 left followed Zach Ertz's 41-yd catch, and Ed Reynolds picked off Taylor at 1:23.",
   "qb": "Tyrod Taylor: 19/36, 268 yds, 1 TD, 1 INT; 53 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-eagles-2015-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PHI&homeTeamName=Eagles&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-eagles-2015-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PHI&homeTeamName=Eagles&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 66,
+   "wind": 3,
+   "to": 1,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -3057,7 +3833,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-redskins-2015-reg-15",
   "summary": "Down 21-0 at half. Kirk Cousins threw 4 TDs and ran for another, including a 77-yarder to DeSean Jackson. Sammy Watkins 5-111, 2 TDs; Mike Gillislee 60-yd TD run.",
   "qb": "Tyrod Taylor: 16/27, 235 yds, 2 TD, 0 INT; 79 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-redskins-2015-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Redskins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-redskins-2015-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Redskins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 43,
+   "wind": 3,
+   "to": 1,
+   "down": 25
+  }
  },
  {
   "src": "nflplus",
@@ -3083,7 +3866,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/cowboys-at-bills-2015-reg-16",
   "summary": "Rain. Mike Gillislee's 50-yd TD run with 2:34 left broke open a 9-6 game, and A.J. Tarpley forced a fumble on the next kickoff. Tarpley also picked off Kellen Moore. Dallas never scored a TD.",
   "qb": "Tyrod Taylor: 13/18, 179 yds, 0 TD, 1 INT; 67 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2015-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2015-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 39,
+   "wind": 11,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -3110,7 +3900,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2015-reg-17",
   "summary": "Wind. Dan Carpenter's 42-yd FG with 3:53 left made it 22-17, and Fitzpatrick threw 4th-quarter INTs to Leodis McKelvin, Manny Lawson and A.J. Tarpley. Sammy Watkins 11-136. Finished 8-8.",
   "qb": "Tyrod Taylor: 18/28, 182 yds, 0 TD, 0 INT; 51 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2015-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2015-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2015%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 35,
+   "wind": 21,
+   "div": 1,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3136,7 +3934,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-ravens-2016-reg-1",
   "summary": "Mike Wallace's 66-yd TD catch was the only touchdown Baltimore needed. Dan Carpenter missed a 49-yd FG in the 3rd, Justin Tucker made it 13-7 with 5:42 left, and Tyrod Taylor passed for 111 yds.",
   "qb": "Tyrod Taylor: 15/22, 111 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2016-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2016-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 84,
+   "wind": 8,
+   "to": 1,
+   "down": 10
+  }
  },
  {
   "src": "nflplus",
@@ -3161,7 +3966,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2016-reg-2",
   "summary": "TNF. Nickell Robey-Coleman's 36-yd fumble return TD put Buffalo up 24-20 in the 3rd. Matt Forte answered with 3 TDs, Ryan Fitzpatrick threw for 374, and the last-play lateral died at the Buffalo 43.",
   "qb": "Tyrod Taylor: 18/30, 297 yds, 3 TD, 1 INT; 25 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2016-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2016-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 1.5,
+   "temp": 60,
+   "wind": 11,
+   "div": 1,
+   "to": 1,
+   "down": 13
+  }
  },
  {
   "src": "nflplus",
@@ -3189,7 +4002,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/cardinals-at-bills-2016-reg-3",
   "summary": "First win. Aaron Williams returned a botched Arizona FG try 53 yds for a TD, and Carson Palmer threw 4 INTs in the 4th, two to Stephon Gilmore. LeSean McCoy 110 rush yds, 2 TDs; 5 sacks.",
   "qb": "Tyrod Taylor: 14/25, 119 yds, 0 TD, 1 INT; 76 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2016-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2016-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -5.0,
+   "temp": 64,
+   "wind": 8,
+   "to": 5,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3214,7 +4034,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2016-reg-4",
   "summary": "Shut out the Patriots 16-0. Jacoby Brissett fumbled at the Buffalo 10 and Stephen Gostkowski missed from 48. Tyrod Taylor 27/39, 246 yds, TD to LeSean McCoy; Dan Carpenter 3 FGs.",
   "qb": "Tyrod Taylor: 27/39, 246 yds, 1 TD, 0 INT; 28 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2016-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2016-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 56,
+   "wind": 7,
+   "div": 1,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3241,7 +4069,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-rams-2016-reg-5",
   "summary": "Nickell Robey-Coleman's 41-yd pick-six broke a 16-16 tie in the 3rd, and his 2nd INT with 2:00 left sealed it. LeSean McCoy 150 rush yds; Lorenzo Alexander 3 sacks.",
   "qb": "Tyrod Taylor: 12/23, 124 yds, 2 TD, 0 INT; 28 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2016-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2016-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 91,
+   "wind": 5,
+   "to": 3,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -3266,7 +4101,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/49ers-at-bills-2016-reg-6",
   "summary": "Wind. LeSean McCoy 140 rush yds, 3 TDs, one on a direct snap with Tyrod Taylor lined up at WR. Up 17-13 at half, Buffalo outscored San Francisco 28-3 after it; Mike Gillislee added a 44-yd TD run.",
   "qb": "Tyrod Taylor: 16/25, 179 yds, 2 TD, 0 INT; 68 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2016-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2016-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 72,
+   "wind": 22,
+   "to": 1,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -3290,7 +4132,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2016-reg-7",
   "summary": "Led 17-6 in the 3rd, then Jay Ajayi ran for 214 and Miami scored 22 straight. Kenny Stills' 66-yd TD made it 28-17 with 2:35 left. Reggie Bush's TD and 2-pt catch with 19 seconds left got within 3; the onside kick failed.",
   "qb": "Tyrod Taylor: 14/28, 221 yds, 1 TD, 0 INT; 35 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2016-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2016-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 81,
+   "wind": 11,
+   "div": 1,
+   "to": 0,
+   "down": 11
+  }
  },
  {
   "src": "nflplus",
@@ -3315,7 +4165,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2016-reg-8",
   "summary": "Rain. Tom Brady threw for 315 and 4 TDs, including 53-yarders to Chris Hogan and Rob Gronkowski. Dan Carpenter hit the upright from 49 before the half, and Charles Clay couldn't hold a 4th-down pass in the end zone.",
   "qb": "Tyrod Taylor: 19/38, 183 yds, 0 TD, 0 INT; 48 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2016-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2016-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 49,
+   "wind": 9,
+   "div": 1,
+   "to": 0,
+   "down": 24
+  }
  },
  {
   "src": "nflplus",
@@ -3340,7 +4198,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-seahawks-2016-reg-9",
   "summary": "MNF. Down 31-25, Buffalo reached the Seattle 7 in the final minute, but Tyrod Taylor was sacked twice and his 4th-down pass to Robert Woods fell incomplete with 20 seconds left. Woods 10-162; Jimmy Graham 2 TDs.",
   "qb": "Tyrod Taylor: 27/38, 289 yds, 1 TD, 1 INT; 43 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2016-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2016-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 61,
+   "wind": 4,
+   "to": 0,
+   "down": 11
+  }
  },
  {
   "src": "nflplus",
@@ -3366,7 +4231,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-bengals-2016-reg-11",
   "summary": "Trailed 12-10 at half; Dan Carpenter's 54- and 20-yd FGs won it. Stephon Gilmore picked off Dalton twice, returning one 49 yds to the Cincinnati 3. Dalton's last pass fell incomplete with 3 seconds left.",
   "qb": "Tyrod Taylor: 19/27, 166 yds, 0 TD, 1 INT; 39 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2016-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2016-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 36,
+   "wind": 8,
+   "to": 2,
+   "down": 2
+  }
  },
  {
   "src": "nflplus",
@@ -3392,7 +4264,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jaguars-at-bills-2016-reg-12",
   "summary": "Trailing 21-20, Taylor hit Justin Hunter for a 16-yd TD with 10:52 left and LeSean McCoy ran in the 2-pt try. McCoy opened the 2nd half with a 75-yd TD run; 103 rush yds, 2 TD. Five lead changes.",
   "qb": "Tyrod Taylor: 12/18, 166 yds, 1 TD, 0 INT; 38 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2016-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2016-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 8.5,
+   "temp": 42,
+   "wind": 13,
+   "to": 0,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -3417,7 +4296,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-raiders-2016-reg-13",
   "summary": "Led 24-9 in the 3rd; Oakland scored the last 29 points, taking the lead on Derek Carr's 37-yd TD to Amari Cooper. Khalil Mack's strip-sack of Taylor with 3:29 left ended it. LeSean McCoy 130 rush yds.",
   "qb": "Tyrod Taylor: 18/35, 191 yds, 0 TD, 1 INT; 30 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2016-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2016-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=OAK&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 59,
+   "wind": 4,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -3444,7 +4329,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/steelers-at-bills-2016-reg-14",
   "summary": "Snow. Le'Veon Bell ran 38 times for 236 yds and 3 TDs. Buffalo picked off Roethlisberger 3 times but trailed 24-7; LeSean McCoy's TD with 1:28 left made it 27-20 and the onside kick went out of bounds.",
   "qb": "Tyrod Taylor: 15/25, 228 yds, 2 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2016-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2016-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 27,
+   "wind": 9,
+   "to": 3,
+   "down": 17
+  }
  },
  {
   "src": "nflplus",
@@ -3469,7 +4361,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/browns-at-bills-2016-reg-15",
   "summary": "LeSean McCoy ran for 153 yds and 2 TDs, and the defense sacked Robert Griffin III 5 times. Taylor's 19-yd TD to Charles Clay with 40 seconds left in the half made it 17-3. Back to 7-7.",
   "qb": "Tyrod Taylor: 17/24, 174 yds, 1 TD, 0 INT; 49 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2016-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2016-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 10.5,
+   "temp": 26,
+   "wind": 15,
+   "to": 0,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3496,7 +4395,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2016-reg-16",
   "summary": "Charles Clay's 7-yd TD with 1:25 left put Buffalo up 31-28, but Andrew Franks hit a 55-yd FG with 10 seconds left. Dan Carpenter missed from 45 in OT; Jay Ajayi ran for 206 and Franks won it.",
   "qb": "Tyrod Taylor: 26/39, 329 yds, 3 TD, 0 INT; 60 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2016-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2016-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "temp": 38,
+   "wind": 13,
+   "div": 1,
+   "to": 1,
+   "down": 14
+  }
  },
  {
   "src": "nflplus",
@@ -3521,7 +4428,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2016-reg-17",
   "summary": "Down 23-3, Doug Middleton recovered a Nick Folk kickoff at the goal line for a Jets TD. EJ Manuel and Cardale Jones threw for 182 combined; Bilal Powell 122 rush yds. Finished 7-9.",
   "qb": "EJ Manuel: 9/20, 86 yds, 0 TD, 0 INT (Jones also played)",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2016-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2016-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2016%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 42,
+   "wind": 11,
+   "div": 1,
+   "to": 0,
+   "down": 27
+  }
  },
  {
   "src": "nflplus",
@@ -3548,7 +4463,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/jets-at-bills-2017-reg-1",
   "summary": "Josh McCown's 1-yd TD run cut it to 14-12 in the 3rd; Mike Tolbert answered with a 1-yd TD early in the 4th. Jordan Poyer and Micah Hyde then picked off McCown. LeSean McCoy 110 rush yds.",
   "qb": "Tyrod Taylor: 16/28, 224 yds, 2 TD, 1 INT; 38 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2017-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2017-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 65,
+   "wind": 6,
+   "div": 1,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3572,7 +4495,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-panthers-2017-reg-2",
   "summary": "Sacked Cam Newton 6 times, Jerry Hughes twice, but scored only a Steven Hauschka FG. Down 9-3, Tyrod Taylor's 4th-down pass to Zay Jones from the Carolina 33 fell incomplete with 14 seconds left.",
   "qb": "Tyrod Taylor: 17/25, 125 yds, 0 TD, 0 INT; 55 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2017-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2017-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": -6.5,
+   "temp": 83,
+   "wind": 5,
+   "to": 0,
+   "down": 6
+  }
  },
  {
   "src": "nflplus",
@@ -3599,7 +4529,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/broncos-at-bills-2017-reg-3",
   "summary": "Steven Hauschka hit 4 FGs, including a 55-yarder with 6 seconds left in the half to tie it 13-13. Charles Clay's 6-yd TD catch made it 19-16 in the 3rd, and E.J. Gaines and Tre'Davious White picked off Trevor Siemian.",
   "qb": "Tyrod Taylor: 20/26, 213 yds, 2 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2017-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2017-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 83,
+   "wind": 5,
+   "to": 2,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -3625,7 +4562,12 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-falcons-2017-reg-4",
   "summary": "Steven Hauschka hit from 56 yds with 4:48 left to retake the lead, then from 55 after Micah Hyde's 2nd INT. Tre'Davious White ran a Jerry Hughes strip-sack 52 yds for a TD. Charles Clay 5-112.",
   "qb": "Tyrod Taylor: 12/20, 182 yds, 1 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2017-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2017-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -8.0,
+   "to": 3,
+   "down": 3
+  }
  },
  {
   "src": "nflplus",
@@ -3652,7 +4594,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-bengals-2017-reg-5",
   "summary": "Rain. A.J. Green 7-189 with a 77-yd TD. Buffalo forced three turnovers and led 13-10 after three, but Joe Mixon's TD retook it and George Iloka picked off Tyrod Taylor with 2:22 left. Taylor sacked 6 times.",
   "qb": "Tyrod Taylor: 20/37, 166 yds, 1 TD, 1 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2017-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2017-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 63,
+   "wind": 10,
+   "to": 3,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -3678,7 +4627,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/buccaneers-at-bills-2017-reg-7",
   "summary": "Trailed 27-20 with 3:20 left. LeSean McCoy's 7-yd TD run tied it, Tre'Davious White stripped Adam Humphries and recovered at the Tampa Bay 33, and Steven Hauschka's 30-yd FG won it with 18 seconds left.",
   "qb": "Tyrod Taylor: 20/33, 268 yds, 1 TD, 0 INT; 53 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2017-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2017-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 74,
+   "wind": 9,
+   "to": 3,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -3705,7 +4661,13 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/raiders-at-bills-2017-reg-8",
   "summary": "Rain. Matt Milano's 40-yd fumble return TD with 41 seconds left in the half broke a 7-7 tie, and Milano later forced a punt-return fumble. Four takeaways. LeSean McCoy 151 rush yds, including a 48-yd TD run.",
   "qb": "Tyrod Taylor: 20/27, 165 yds, 1 TD, 0 INT; rush TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2017-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2017-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=OAK&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 42,
+   "wind": 7,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -3729,7 +4691,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jets-2017-reg-9",
   "summary": "TNF. Sacked 7 times and lost three fumbles. Trailed 34-7 before Tyrod Taylor's 26-yd TD pass to Deonte Thompson and 1-yd TD run late. Matt Forte ran for 2 TDs; Bilal Powell broke a 51-yd run.",
   "qb": "Tyrod Taylor: 29/40, 285 yds, 2 TD, 0 INT; 35 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2017-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2017-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 68,
+   "wind": 11,
+   "div": 1,
+   "to": 0,
+   "down": 27
+  }
  },
  {
   "src": "nflplus",
@@ -3754,7 +4724,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/saints-at-bills-2017-reg-10",
   "summary": "Led 3-0 on Steven Hauschka's opening FG, then gave up 47 straight points. Mark Ingram 131 rush yds, 3 TDs; Alvin Kamara 106. Drew Brees ran one in on a 7-yd scramble. Tyrod Taylor 9/18, 56 yds.",
   "qb": "Tyrod Taylor: 9/18, 56 yds, 0 TD, 1 INT; 27 rush yds (Peterman also played)",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2017-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2017-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -2.0,
+   "temp": 42,
+   "wind": 2,
+   "to": 1,
+   "down": 44
+  }
  },
  {
   "src": "nflplus",
@@ -3779,7 +4756,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chargers-2017-reg-11",
   "summary": "Nathan Peterman threw 5 INTs in the first half, the first a 59-yd pick-six by Korey Toomer, and Buffalo trailed 37-7 at half. Keenan Allen 12-159, 2 TDs. LeSean McCoy 114 rush yds, TD.",
   "qb": "Tyrod Taylor: 15/25, 158 yds, 1 TD, 0 INT; 38 rush yds, TD (Peterman also played)",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2017-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2017-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 76,
+   "wind": 6,
+   "to": 0,
+   "down": 37
+  }
  },
  {
   "src": "nflplus",
@@ -3805,7 +4789,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-chiefs-2017-reg-12",
   "summary": "Held Kansas City to 10. Alex Smith's 4th-down pass to Tyreek Hill fell incomplete at 2:54, and Tre'Davious White's 63-yd INT return at 1:25 ended it. Steven Hauschka 3 FGs, including a 56-yarder before half.",
   "qb": "Tyrod Taylor: 19/29, 183 yds, 1 TD, 0 INT; 27 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2017-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2017-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -8.5,
+   "temp": 62,
+   "wind": 9,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3830,7 +4821,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/patriots-at-bills-2017-reg-13",
   "summary": "Tyrod Taylor was picked off by Eric Lee at the New England 1 in the 1st, and Buffalo managed only one FG. Rob Gronkowski 9-147; Rex Burkhead ran for 2 TDs in the 3rd. Taylor 9/18, 65 yds.",
   "qb": "Tyrod Taylor: 9/18, 65 yds, 0 TD, 1 INT; 32 rush yds (Peterman also played)",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2017-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2017-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -7.5,
+   "temp": 48,
+   "wind": 13,
+   "div": 1,
+   "to": 1,
+   "down": 20
+  }
  },
  {
   "id": "wuwstYEhAwc",
@@ -3856,7 +4855,14 @@ window.GAMES = [
   "fr": "Indianapolis Colts",
   "url": "https://www.nfl.com/games/colts-at-bills-2017-reg-14",
   "summary": "Snow. Jack Doyle's TD tied it 7-7 with 1:20 left, and Adam Vinatieri's 43-yd FG try went wide left with 6 seconds left. LeSean McCoy's 21-yd TD run won it in OT; McCoy 32 carries, 156 yds.",
-  "qb": "Nathan Peterman: 4/9, 36 yds, 1 TD, 0 INT"
+  "qb": "Nathan Peterman: 4/9, 36 yds, 1 TD, 0 INT",
+  "x": {
+   "line": 3.5,
+   "temp": 32,
+   "wind": 15,
+   "to": 0,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3884,7 +4890,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/dolphins-at-bills-2017-reg-15",
   "summary": "Miami kicked a FG with 43 seconds left and recovered the onside kick down 24-16, but Tre'Davious White intercepted Jay Cutler on the next play. Jordan Poyer and Shareece Wright also picked off Cutler.",
   "qb": "Tyrod Taylor: 17/29, 224 yds, 1 TD, 0 INT; 42 rush yds, TD",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2017-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2017-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 22,
+   "wind": 8,
+   "div": 1,
+   "to": 3,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3910,7 +4924,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-patriots-2017-reg-16",
   "summary": "Jordan Poyer's 19-yd pick-six of Tom Brady made it 10-3, and Buffalo led 16-13 in the 3rd. Down 23-16, Steven Hauschka missed a 50-yd FG early in the 4th. Dion Lewis 129 rush yds; Tyrod Taylor sacked 6 times.",
   "qb": "Tyrod Taylor: 21/38, 281 yds, 0 TD, 0 INT",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2017-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2017-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -11.0,
+   "temp": 35,
+   "wind": 7,
+   "div": 1,
+   "to": 1,
+   "down": 21
+  }
  },
  {
   "src": "nflplus",
@@ -3936,7 +4958,15 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-dolphins-2017-reg-17",
   "summary": "Kyle Williams, reported in as eligible, ran in a 1-yd TD in the 3rd for a 19-0 lead. Miami closed to 22-16 with 2:00 left; Jordan Poyer intercepted David Fales with 56 seconds left. Finished 9-7.",
   "qb": "Tyrod Taylor: 19/27, 204 yds, 1 TD, 0 INT; 35 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2017-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2017-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 71,
+   "wind": 9,
+   "div": 1,
+   "to": 1,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -3960,7 +4990,14 @@ window.GAMES = [
   "url": "https://www.nfl.com/games/bills-at-jaguars-2017-post-1",
   "summary": "Wild Card loss. Blake Bortles' 1-yd TD pass to Ben Koyack late in the 3rd broke a 3-3 tie. Nathan Peterman, in for Tyrod Taylor, was picked off by Jalen Ramsey with 32 seconds left. Season over.",
   "qb": "Tyrod Taylor: 17/37, 134 yds, 0 TD, 1 INT; 27 rush yds",
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2017-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2017-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2017%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": -8.5,
+   "temp": 53,
+   "wind": 18,
+   "to": 0,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -3987,7 +5024,16 @@ window.GAMES = [
    "id": "zG5E6b5YXRw",
    "secs": 342
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2018-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2018-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -7.5,
+   "temp": 61,
+   "wind": 12,
+   "to": 1,
+   "down": 44,
+   "atd": 0,
+   "ayds": 100
+  }
  },
  {
   "src": "nflplus",
@@ -4015,7 +5061,16 @@ window.GAMES = [
    "id": "MvRkva4Ru6M",
    "secs": 687
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2018-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2018-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": -7.5,
+   "temp": 83,
+   "wind": 6,
+   "to": 0,
+   "down": 25,
+   "atd": 1,
+   "ayds": 247
+  }
  },
  {
   "src": "nflplus",
@@ -4044,7 +5099,14 @@ window.GAMES = [
    "id": "nlMZ45b1cJY",
    "secs": 513
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2018-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2018-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": -16.5,
+   "to": 3,
+   "down": 0,
+   "atd": 3,
+   "ayds": 235
+  }
  },
  {
   "src": "nflplus",
@@ -4073,7 +5135,16 @@ window.GAMES = [
    "id": "K3QT_Q9yg-U",
    "secs": 577
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2018-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-packers-2018-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=GB&homeTeamName=Packers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -8.5,
+   "temp": 49,
+   "wind": 9,
+   "to": 2,
+   "down": 22,
+   "atd": 0,
+   "ayds": 170
+  }
  },
  {
   "src": "nflplus",
@@ -4102,7 +5173,16 @@ window.GAMES = [
    "id": "EBGwzystiEU",
    "secs": 489
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2018-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2018-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -6.0,
+   "temp": 62,
+   "wind": 8,
+   "to": 3,
+   "down": 2,
+   "atd": 1,
+   "ayds": 101
+  }
  },
  {
   "src": "nflplus",
@@ -4134,7 +5214,14 @@ window.GAMES = [
    "id": "BR6PqD7nKws",
    "secs": 699
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2018-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2018-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -10.5,
+   "to": 3,
+   "down": 10,
+   "atd": 0,
+   "ayds": 104
+  }
  },
  {
   "src": "nflplus",
@@ -4163,7 +5250,12 @@ window.GAMES = [
    "id": "o0gd9Ytg4cY",
    "secs": 521
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2018-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2018-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "to": 0,
+   "down": 32
+  }
  },
  {
   "src": "nflplus",
@@ -4192,7 +5284,15 @@ window.GAMES = [
    "id": "9jOzY38Wq3s",
    "secs": 717
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2018-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2018-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": -13.5,
+   "temp": 46,
+   "wind": 16,
+   "div": 1,
+   "to": 0,
+   "down": 19
+  }
  },
  {
   "src": "nflplus",
@@ -4221,7 +5321,14 @@ window.GAMES = [
    "id": "wN7q0UaxrnQ",
    "secs": 610
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2018-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2018-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -10.5,
+   "temp": 49,
+   "wind": 12,
+   "to": 1,
+   "down": 32
+  }
  },
  {
   "src": "nflplus",
@@ -4252,7 +5359,15 @@ window.GAMES = [
    "id": "91PkPb7vJxQ",
    "secs": 501
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2018-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2018-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -6.5,
+   "temp": 46,
+   "wind": 10,
+   "div": 1,
+   "to": 2,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -4282,7 +5397,16 @@ window.GAMES = [
    "id": "QAFpklao8Ac",
    "secs": 604
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2018-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2018-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 44,
+   "wind": 12,
+   "to": 2,
+   "down": 0,
+   "atd": 2,
+   "ayds": 259
+  }
  },
  {
   "src": "nflplus",
@@ -4311,7 +5435,17 @@ window.GAMES = [
    "id": "3N0uYyMYT5g",
    "secs": 545
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2018-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2018-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 86,
+   "wind": 15,
+   "div": 1,
+   "to": 1,
+   "down": 8,
+   "atd": 2,
+   "ayds": 366
+  }
  },
  {
   "src": "nflplus",
@@ -4340,7 +5474,17 @@ window.GAMES = [
    "id": "Qh6TMav8txc",
    "secs": 820
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2018-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2018-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "temp": 31,
+   "wind": 12,
+   "div": 1,
+   "to": 2,
+   "down": 4,
+   "atd": 1,
+   "ayds": 307
+  }
  },
  {
   "src": "nflplus",
@@ -4369,7 +5513,16 @@ window.GAMES = [
    "id": "xVzhNpw3Eio",
    "secs": 520
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2018-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2018-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 39,
+   "wind": 7,
+   "to": 0,
+   "down": 6,
+   "atd": 2,
+   "ayds": 220
+  }
  },
  {
   "src": "nflplus",
@@ -4399,7 +5552,17 @@ window.GAMES = [
    "id": "mSA_H7EFMgQ",
    "secs": 618
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2018-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2018-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -14.0,
+   "temp": 40,
+   "wind": 12,
+   "div": 1,
+   "to": 3,
+   "down": 18,
+   "atd": 1,
+   "ayds": 247
+  }
  },
  {
   "src": "nflplus",
@@ -4430,7 +5593,17 @@ window.GAMES = [
    "id": "RQVqViCqBYA",
    "secs": 431
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2018-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2018-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2018%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 33,
+   "wind": 9,
+   "div": 1,
+   "to": 4,
+   "down": 0,
+   "atd": 5,
+   "ayds": 319
+  }
  },
  {
   "src": "nflplus",
@@ -4459,7 +5632,17 @@ window.GAMES = [
    "id": "oCZk9D7pcmA",
    "secs": 597
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2019-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2019-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 77,
+   "wind": 6,
+   "div": 1,
+   "to": 1,
+   "down": 16,
+   "atd": 2,
+   "ayds": 292
+  }
  },
  {
   "src": "nflplus",
@@ -4490,7 +5673,16 @@ window.GAMES = [
    "id": "KavGZDEgjog",
    "secs": 595
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2019-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-giants-2019-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYG&homeTeamName=Giants&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 79,
+   "wind": 5,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 274
+  }
  },
  {
   "src": "nflplus",
@@ -4520,7 +5712,16 @@ window.GAMES = [
    "id": "QJCiobVLuKI",
    "secs": 705
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2019-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2019-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 83,
+   "wind": 13,
+   "to": 4,
+   "down": 3,
+   "atd": 1,
+   "ayds": 289
+  }
  },
  {
   "src": "nflplus",
@@ -4550,7 +5751,17 @@ window.GAMES = [
    "id": "cjbLae9Wsfg",
    "secs": 804
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2019-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2019-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 58,
+   "wind": 10,
+   "div": 1,
+   "to": 1,
+   "down": 13,
+   "atd": 1,
+   "ayds": 179
+  }
  },
  {
   "src": "nflplus",
@@ -4580,7 +5791,16 @@ window.GAMES = [
    "id": "dpqPzJ4tosM",
    "secs": 645
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2019-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2019-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 77,
+   "wind": 13,
+   "to": 0,
+   "down": 0,
+   "atd": 2,
+   "ayds": 246
+  }
  },
  {
   "src": "nflplus",
@@ -4610,7 +5830,17 @@ window.GAMES = [
    "id": "BsqBfYVtt2A",
    "secs": 511
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2019-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2019-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 17.0,
+   "temp": 65,
+   "wind": 7,
+   "div": 1,
+   "to": 2,
+   "down": 5,
+   "atd": 2,
+   "ayds": 234
+  }
  },
  {
   "src": "nflplus",
@@ -4638,7 +5868,16 @@ window.GAMES = [
    "id": "aP2SwXULebg",
    "secs": 575
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2019-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2019-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 54,
+   "wind": 23,
+   "to": 1,
+   "down": 18,
+   "atd": 2,
+   "ayds": 214
+  }
  },
  {
   "src": "nflplus",
@@ -4667,7 +5906,16 @@ window.GAMES = [
    "id": "0jZJ71hZmgI",
    "secs": 668
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2019-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fredskins-at-bills-2019-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Redskins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 10.5,
+   "temp": 42,
+   "wind": 18,
+   "to": 0,
+   "down": 0,
+   "atd": 2,
+   "ayds": 172
+  }
  },
  {
   "src": "nflplus",
@@ -4696,7 +5944,16 @@ window.GAMES = [
    "id": "7Uv9sYiEscU",
    "secs": 769
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2019-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2019-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 50,
+   "wind": 10,
+   "to": 0,
+   "down": 6,
+   "atd": 2,
+   "ayds": 294
+  }
  },
  {
   "src": "nflplus",
@@ -4725,7 +5982,17 @@ window.GAMES = [
    "id": "xyK9zmFBSsM",
    "secs": 540
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2019-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2019-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 62,
+   "wind": 13,
+   "div": 1,
+   "to": 1,
+   "down": 0,
+   "atd": 4,
+   "ayds": 312
+  }
  },
  {
   "src": "nflplus",
@@ -4756,7 +6023,16 @@ window.GAMES = [
    "id": "vYAxuLqcMy8",
    "secs": 434
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2019-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2019-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 40,
+   "wind": 17,
+   "to": 1,
+   "down": 0,
+   "atd": 2,
+   "ayds": 241
+  }
  },
  {
   "id": "zRl3W7xWTUs",
@@ -4787,6 +6063,13 @@ window.GAMES = [
   "hl": {
    "id": "hmVut-6Acp4",
    "secs": 782
+  },
+  "x": {
+   "line": -6.5,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 274
   }
  },
  {
@@ -4816,7 +6099,16 @@ window.GAMES = [
    "id": "0u_nrju8Ohw",
    "secs": 564
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2019-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2019-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -6.5,
+   "temp": 43,
+   "wind": 18,
+   "to": 1,
+   "down": 15,
+   "atd": 1,
+   "ayds": 155
+  }
  },
  {
   "src": "nflplus",
@@ -4848,7 +6140,16 @@ window.GAMES = [
    "id": "M96905O7H_8",
    "secs": 659
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2019-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2019-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 31,
+   "wind": 6,
+   "to": 5,
+   "down": 3,
+   "atd": 2,
+   "ayds": 167
+  }
  },
  {
   "src": "nflplus",
@@ -4877,7 +6178,17 @@ window.GAMES = [
    "id": "y2BldpOYW_0",
    "secs": 734
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2019-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2019-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -7.0,
+   "temp": 33,
+   "wind": 2,
+   "div": 1,
+   "to": 1,
+   "down": 7,
+   "atd": 2,
+   "ayds": 251
+  }
  },
  {
   "src": "nflplus",
@@ -4907,7 +6218,17 @@ window.GAMES = [
    "id": "B64ZvK45lr0",
    "secs": 465
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2019-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2019-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -1.5,
+   "temp": 43,
+   "wind": 7,
+   "div": 1,
+   "to": 1,
+   "down": 10,
+   "atd": 0,
+   "ayds": 5
+  }
  },
  {
   "src": "nflplus",
@@ -4937,7 +6258,14 @@ window.GAMES = [
    "id": "OiSv4ReZj7A",
    "secs": 1091
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2019-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2019-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2019%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "to": 1,
+   "down": 3,
+   "atd": 1,
+   "ayds": 356
+  }
  },
  {
   "src": "nflplus",
@@ -4966,7 +6294,17 @@ window.GAMES = [
    "id": "U-EvIfO1TRA",
    "secs": 774
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2020-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2020-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 67,
+   "wind": 15,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 3,
+   "ayds": 369
+  }
  },
  {
   "src": "nflplus",
@@ -4995,7 +6333,17 @@ window.GAMES = [
    "id": "17JpOLg3FbY",
    "secs": 761
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2020-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2020-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 90,
+   "wind": 5,
+   "div": 1,
+   "to": 0,
+   "down": 3,
+   "atd": 4,
+   "ayds": 434
+  }
  },
  {
   "src": "nflplus",
@@ -5026,7 +6374,16 @@ window.GAMES = [
    "id": "ylRLV_SsXNA",
    "secs": 866
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2020-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LA&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Frams-at-bills-2020-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LA&awayTeamName=Rams&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 1.5,
+   "temp": 79,
+   "wind": 16,
+   "to": 2,
+   "down": 4,
+   "atd": 5,
+   "ayds": 319
+  }
  },
  {
   "src": "nflplus",
@@ -5055,7 +6412,14 @@ window.GAMES = [
    "id": "Px6DGYx7DK0",
    "secs": 626
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2020-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2020-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 2,
+   "down": 0,
+   "atd": 3,
+   "ayds": 287
+  }
  },
  {
   "src": "nflplus",
@@ -5084,7 +6448,16 @@ window.GAMES = [
    "id": "cXzlc-iKfEQ",
    "secs": 901
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2020-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2020-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 73,
+   "wind": 3,
+   "to": 0,
+   "down": 26,
+   "atd": 2,
+   "ayds": 281
+  }
  },
  {
   "src": "nflplus",
@@ -5112,7 +6485,16 @@ window.GAMES = [
    "id": "Hq73Ql_MrGY",
    "secs": 920
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2020-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2020-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": -5.5,
+   "temp": 51,
+   "wind": 6,
+   "to": 1,
+   "down": 13,
+   "atd": 2,
+   "ayds": 164
+  }
  },
  {
   "src": "nflplus",
@@ -5142,7 +6524,17 @@ window.GAMES = [
    "id": "efCEnvvPCdQ",
    "secs": 834
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2020-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2020-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 9.5,
+   "temp": 52,
+   "wind": 8,
+   "div": 1,
+   "to": 2,
+   "down": 10,
+   "atd": 0,
+   "ayds": 368
+  }
  },
  {
   "src": "nflplus",
@@ -5172,7 +6564,17 @@ window.GAMES = [
    "id": "9OyEi0MHIIw",
    "secs": 608
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2020-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2020-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "temp": 41,
+   "wind": 17,
+   "div": 1,
+   "to": 1,
+   "down": 0,
+   "atd": 1,
+   "ayds": 177
+  }
  },
  {
   "src": "nflplus",
@@ -5203,7 +6605,16 @@ window.GAMES = [
    "id": "OuFp_eDls54",
    "secs": 949
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2020-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fseahawks-at-bills-2020-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SEA&awayTeamName=Seahawks&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 69,
+   "wind": 4,
+   "to": 4,
+   "down": 0,
+   "atd": 4,
+   "ayds": 429
+  }
  },
  {
   "src": "nflplus",
@@ -5232,7 +6643,14 @@ window.GAMES = [
    "id": "VQsemjPaCjU",
    "secs": 842
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2020-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-cardinals-2020-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ARI&homeTeamName=Cardinals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "to": 2,
+   "down": 3,
+   "atd": 3,
+   "ayds": 322
+  }
  },
  {
   "src": "nflplus",
@@ -5262,7 +6680,16 @@ window.GAMES = [
    "id": "lFZo7oIMlsw",
    "secs": 771
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2020-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2020-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "temp": 48,
+   "wind": 7,
+   "to": 1,
+   "down": 0,
+   "atd": 2,
+   "ayds": 189
+  }
  },
  {
   "src": "nflplus",
@@ -5293,7 +6720,14 @@ window.GAMES = [
    "id": "HBsOYvCTsH0",
    "secs": 811
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2020-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-49ers-2020-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SF&homeTeamName=49ers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": -1.5,
+   "to": 2,
+   "down": 7,
+   "atd": 4,
+   "ayds": 386
+  }
  },
  {
   "src": "nflplus",
@@ -5324,7 +6758,16 @@ window.GAMES = [
    "id": "S0eIKWFgIT0",
    "secs": 657
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2020-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2020-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 2.0,
+   "temp": 35,
+   "wind": 11,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 266
+  }
  },
  {
   "src": "nflplus",
@@ -5353,7 +6796,16 @@ window.GAMES = [
    "id": "JzveW8IUKcU",
    "secs": 769
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2020-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2020-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 47,
+   "wind": 24,
+   "to": 1,
+   "down": 0,
+   "atd": 4,
+   "ayds": 392
+  }
  },
  {
   "src": "nflplus",
@@ -5382,7 +6834,17 @@ window.GAMES = [
    "id": "zki-HDVDhc8",
    "secs": 479
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2020-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2020-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 41,
+   "wind": 4,
+   "div": 1,
+   "to": 0,
+   "down": 3,
+   "atd": 4,
+   "ayds": 355
+  }
  },
  {
   "src": "nflplus",
@@ -5414,7 +6876,17 @@ window.GAMES = [
    "id": "9szcmHGXdJk",
    "secs": 667
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2020-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2020-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 35,
+   "wind": 1,
+   "div": 1,
+   "to": 4,
+   "down": 3,
+   "atd": 3,
+   "ayds": 227
+  }
  },
  {
   "src": "nflplus",
@@ -5442,7 +6914,16 @@ window.GAMES = [
    "id": "zHpKu-LFD64",
    "secs": 745
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2020-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2020-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 34,
+   "wind": 6,
+   "to": 0,
+   "down": 3,
+   "atd": 3,
+   "ayds": 378
+  }
  },
  {
   "src": "nflplus",
@@ -5472,7 +6953,16 @@ window.GAMES = [
    "id": "jdw2LwLAMas",
    "secs": 670
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2020-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2020-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+2&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 34,
+   "wind": 13,
+   "to": 1,
+   "down": 0,
+   "atd": 1,
+   "ayds": 209
+  }
  },
  {
   "src": "nflplus",
@@ -5500,7 +6990,16 @@ window.GAMES = [
    "id": "_FojDFDN99U",
    "secs": 708
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2020-post-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2020-post-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2020%3APOST+3&upsellType=replay-card",
+  "x": {
+   "line": -3.0,
+   "temp": 40,
+   "wind": 7,
+   "to": 1,
+   "down": 23,
+   "atd": 2,
+   "ayds": 375
+  }
  },
  {
   "src": "nflplus",
@@ -5529,7 +7028,16 @@ window.GAMES = [
    "id": "1eAqi8fwzD8",
    "secs": 791
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2021-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2021-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 73,
+   "wind": 17,
+   "to": 0,
+   "down": 10,
+   "atd": 1,
+   "ayds": 314
+  }
  },
  {
   "src": "nflplus",
@@ -5561,7 +7069,17 @@ window.GAMES = [
    "id": "kyiRCLREpmU",
    "secs": 665
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2021-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2021-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 89,
+   "wind": 7,
+   "div": 1,
+   "to": 3,
+   "down": 0,
+   "atd": 2,
+   "ayds": 214
+  }
  },
  {
   "src": "nflplus",
@@ -5593,7 +7111,16 @@ window.GAMES = [
    "id": "quV0TIKAf14",
    "secs": 726
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffootball-team-at-bills-2021-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Football+Team&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffootball-team-at-bills-2021-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=WAS&awayTeamName=Football+Team&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 67,
+   "wind": 21,
+   "to": 3,
+   "down": 0,
+   "atd": 5,
+   "ayds": 367
+  }
  },
  {
   "src": "nflplus",
@@ -5625,7 +7152,16 @@ window.GAMES = [
    "id": "88h-jaMN_tE",
    "secs": 597
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2021-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftexans-at-bills-2021-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=HOU&awayTeamName=Texans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 19.0,
+   "temp": 67,
+   "wind": 12,
+   "to": 5,
+   "down": 0,
+   "atd": 2,
+   "ayds": 289
+  }
  },
  {
   "src": "nflplus",
@@ -5656,7 +7192,16 @@ window.GAMES = [
    "id": "yxiOnaTUows",
    "secs": 1004
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2021-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2021-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 76,
+   "wind": 0,
+   "to": 4,
+   "down": 3,
+   "atd": 4,
+   "ayds": 374
+  }
  },
  {
   "src": "nflplus",
@@ -5685,7 +7230,16 @@ window.GAMES = [
    "id": "-HJeSs2XquQ",
    "secs": 775
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2021-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-titans-2021-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TEN&homeTeamName=Titans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 66,
+   "wind": 6,
+   "to": 1,
+   "down": 4,
+   "atd": 3,
+   "ayds": 379
+  }
  },
  {
   "src": "nflplus",
@@ -5714,7 +7268,17 @@ window.GAMES = [
    "id": "9xmB74NFIik",
    "secs": 722
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2021-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2021-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 15.0,
+   "temp": 54,
+   "wind": 9,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 3,
+   "ayds": 304
+  }
  },
  {
   "src": "nflplus",
@@ -5742,7 +7306,16 @@ window.GAMES = [
    "id": "AaaDe6Z5vOM",
    "secs": 777
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2021-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2021-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 14.5,
+   "temp": 59,
+   "wind": 16,
+   "to": 1,
+   "down": 3,
+   "atd": 0,
+   "ayds": 314
+  }
  },
  {
   "src": "nflplus",
@@ -5774,7 +7347,17 @@ window.GAMES = [
    "id": "QBBlkCmfY2Y",
    "secs": 676
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2021-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2021-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 13.0,
+   "temp": 47,
+   "wind": 4,
+   "div": 1,
+   "to": 5,
+   "down": 0,
+   "atd": 2,
+   "ayds": 369
+  }
  },
  {
   "src": "nflplus",
@@ -5804,7 +7387,16 @@ window.GAMES = [
    "id": "eHYp8Rok82M",
    "secs": 769
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2021-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcolts-at-bills-2021-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=IND&awayTeamName=Colts&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 49,
+   "wind": 12,
+   "to": 0,
+   "down": 31,
+   "atd": 2,
+   "ayds": 227
+  }
  },
  {
   "src": "nflplus",
@@ -5835,7 +7427,14 @@ window.GAMES = [
    "id": "O6-na2b4RYU",
    "secs": 763
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2021-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-saints-2021-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NO&homeTeamName=Saints&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "to": 1,
+   "down": 0,
+   "atd": 4,
+   "ayds": 303
+  }
  },
  {
   "src": "nflplus",
@@ -5863,7 +7462,17 @@ window.GAMES = [
    "id": "XGYL-2zZdyY",
    "secs": 710
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 36,
+   "wind": 27,
+   "div": 1,
+   "to": 1,
+   "down": 8,
+   "atd": 1,
+   "ayds": 184
+  }
  },
  {
   "src": "nflplus",
@@ -5891,7 +7500,16 @@ window.GAMES = [
    "id": "2JRXRHDBkJE",
    "secs": 974
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2021-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-buccaneers-2021-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=TB&homeTeamName=Buccaneers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -3.5,
+   "temp": 82,
+   "wind": 4,
+   "to": 0,
+   "down": 21,
+   "atd": 3,
+   "ayds": 417
+  }
  },
  {
   "src": "nflplus",
@@ -5922,7 +7540,16 @@ window.GAMES = [
    "id": "gtn_gGGn204",
    "secs": 735
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2021-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpanthers-at-bills-2021-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CAR&awayTeamName=Panthers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 14.0,
+   "temp": 30,
+   "wind": 8,
+   "to": 1,
+   "down": 0,
+   "atd": 3,
+   "ayds": 234
+  }
  },
  {
   "src": "nflplus",
@@ -5951,7 +7578,17 @@ window.GAMES = [
    "id": "JnK20rOEaic",
    "secs": 879
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2021-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2021-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "temp": 38,
+   "wind": 13,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 3,
+   "ayds": 378
+  }
  },
  {
   "src": "nflplus",
@@ -5980,7 +7617,16 @@ window.GAMES = [
    "id": "bnMWh2CIz0Y",
    "secs": 874
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2021-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ffalcons-at-bills-2021-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ATL&awayTeamName=Falcons&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 14.0,
+   "temp": 26,
+   "wind": 11,
+   "to": 1,
+   "down": 2,
+   "atd": 2,
+   "ayds": 201
+  }
  },
  {
   "src": "nflplus",
@@ -6011,7 +7657,17 @@ window.GAMES = [
    "id": "pxjMOaV7I9k",
    "secs": 783
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2021-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+18&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2021-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3AREG+18&upsellType=replay-card",
+  "x": {
+   "line": 16.0,
+   "temp": 36,
+   "wind": 19,
+   "div": 1,
+   "to": 0,
+   "down": 0,
+   "atd": 2,
+   "ayds": 302
+  }
  },
  {
   "src": "nflplus",
@@ -6042,7 +7698,17 @@ window.GAMES = [
    "id": "VyDQdswNNK8",
    "secs": 842
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2021-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2021%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "temp": 7,
+   "wind": 8,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 5,
+   "ayds": 374
+  }
  },
  {
   "id": "KgxGVUlKv7E",
@@ -6071,6 +7737,15 @@ window.GAMES = [
   "hl": {
    "id": "n1dp2ZKi0cc",
    "secs": 1040
+  },
+  "x": {
+   "line": -2.5,
+   "temp": 35,
+   "wind": 6,
+   "to": 0,
+   "down": 9,
+   "atd": 4,
+   "ayds": 397
   }
  },
  {
@@ -6103,7 +7778,14 @@ window.GAMES = [
    "id": "eWPijiN3vGU",
    "secs": 691
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2022-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-rams-2022-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LA&homeTeamName=Rams&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "to": 3,
+   "down": 0,
+   "atd": 4,
+   "ayds": 353
+  }
  },
  {
   "src": "nflplus",
@@ -6134,7 +7816,14 @@ window.GAMES = [
    "id": "XDvsaZHpt50",
    "secs": 562
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2022-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2022-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "to": 4,
+   "down": 0,
+   "atd": 4,
+   "ayds": 327
+  }
  },
  {
   "src": "nflplus",
@@ -6162,7 +7851,15 @@ window.GAMES = [
    "id": "gUvHlA1-JWQ",
    "secs": 812
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2022-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2022-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "div": 1,
+   "to": 0,
+   "down": 4,
+   "atd": 2,
+   "ayds": 447
+  }
  },
  {
   "src": "nflplus",
@@ -6191,7 +7888,14 @@ window.GAMES = [
    "id": "a_xvUuFHotQ",
    "secs": 720
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2022-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2022-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 2,
+   "down": 17,
+   "atd": 2,
+   "ayds": 283
+  }
  },
  {
   "src": "nflplus",
@@ -6220,7 +7924,14 @@ window.GAMES = [
    "id": "OhgPS3s1TO8",
    "secs": 711
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2022-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2022-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 14.0,
+   "to": 2,
+   "down": 0,
+   "atd": 4,
+   "ayds": 466
+  }
  },
  {
   "src": "nflplus",
@@ -6252,7 +7963,14 @@ window.GAMES = [
    "id": "iWJO6oiV7NI",
    "secs": 958
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2022-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2022-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "to": 2,
+   "down": 4,
+   "atd": 3,
+   "ayds": 361
+  }
  },
  {
   "src": "nflplus",
@@ -6282,7 +8000,14 @@ window.GAMES = [
    "id": "1WwBq42po14",
    "secs": 802
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2022-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpackers-at-bills-2022-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=GB&awayTeamName=Packers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 10.5,
+   "to": 1,
+   "down": 0,
+   "atd": 2,
+   "ayds": 267
+  }
  },
  {
   "src": "nflplus",
@@ -6310,7 +8035,17 @@ window.GAMES = [
    "id": "-mMjBSavIzk",
    "secs": 849
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2022-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2022-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 11.0,
+   "temp": 69,
+   "wind": 17,
+   "div": 1,
+   "to": 1,
+   "down": 3,
+   "atd": 2,
+   "ayds": 291
+  }
  },
  {
   "src": "nflplus",
@@ -6341,7 +8076,16 @@ window.GAMES = [
    "id": "Fg8T_xuOvPA",
    "secs": 1211
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2022-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fvikings-at-bills-2022-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIN&awayTeamName=Vikings&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 38,
+   "wind": 11,
+   "to": 2,
+   "down": 7,
+   "atd": 1,
+   "ayds": 414
+  }
  },
  {
   "src": "nflplus",
@@ -6370,7 +8114,14 @@ window.GAMES = [
    "id": "WcVZO752ujI",
    "secs": 995
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2022-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbrowns-at-bills-2022-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CLE&awayTeamName=Browns&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "to": 1,
+   "down": 7,
+   "atd": 1,
+   "ayds": 204
+  }
  },
  {
   "src": "nflplus",
@@ -6398,7 +8149,14 @@ window.GAMES = [
    "id": "hROU2VNy6Vk",
    "secs": 961
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2022-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-lions-2022-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DET&homeTeamName=Lions&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "to": 2,
+   "down": 7,
+   "atd": 3,
+   "ayds": 331
+  }
  },
  {
   "src": "nflplus",
@@ -6427,7 +8185,17 @@ window.GAMES = [
    "id": "QVNULUu4xrs",
    "secs": 606
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2022-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2022-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "temp": 35,
+   "wind": 2,
+   "div": 1,
+   "to": 0,
+   "down": 4,
+   "atd": 2,
+   "ayds": 243
+  }
  },
  {
   "src": "nflplus",
@@ -6456,7 +8224,17 @@ window.GAMES = [
    "id": "3Qs7lyDvtqI",
    "secs": 603
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2022-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2022-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "temp": 36,
+   "wind": 11,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 2,
+   "ayds": 194
+  }
  },
  {
   "src": "nflplus",
@@ -6484,7 +8262,17 @@ window.GAMES = [
    "id": "KiIiJMS4Yo0",
    "secs": 919
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 29,
+   "wind": 4,
+   "div": 1,
+   "to": 0,
+   "down": 8,
+   "atd": 4,
+   "ayds": 381
+  }
  },
  {
   "src": "nflplus",
@@ -6514,7 +8302,16 @@ window.GAMES = [
    "id": "Ww_T5edZeKQ",
    "secs": 783
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2022-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bears-2022-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CHI&homeTeamName=Bears&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 8.0,
+   "temp": 7,
+   "wind": 17,
+   "to": 2,
+   "down": 7,
+   "atd": 3,
+   "ayds": 213
+  }
  },
  {
   "src": "nflplus",
@@ -6570,7 +8367,17 @@ window.GAMES = [
    "id": "8AefVowMiaQ",
    "secs": 815
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2022-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+18&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2022-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3AREG+18&upsellType=replay-card",
+  "x": {
+   "line": 8.0,
+   "temp": 30,
+   "wind": 6,
+   "div": 1,
+   "to": 3,
+   "down": 3,
+   "atd": 3,
+   "ayds": 270
+  }
  },
  {
   "src": "nflplus",
@@ -6602,7 +8409,17 @@ window.GAMES = [
    "id": "wBxAMoJw_Rw",
    "secs": 986
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2022-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": 14.0,
+   "temp": 27,
+   "wind": 4,
+   "div": 1,
+   "to": 2,
+   "down": 4,
+   "atd": 3,
+   "ayds": 372
+  }
  },
  {
   "src": "nflplus",
@@ -6630,7 +8447,16 @@ window.GAMES = [
    "id": "BDPOZjNE8iI",
    "secs": 851
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2022-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbengals-at-bills-2022-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CIN&awayTeamName=Bengals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2022%3APOST+2&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 32,
+   "wind": 4,
+   "to": 0,
+   "down": 17,
+   "atd": 1,
+   "ayds": 290
+  }
  },
  {
   "src": "nflplus",
@@ -6660,7 +8486,15 @@ window.GAMES = [
    "id": "Zk8DnHKqBRg",
    "secs": 788
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2023-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2023-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "div": 1,
+   "to": 1,
+   "down": 6,
+   "atd": 1,
+   "ayds": 272
+  }
  },
  {
   "src": "nflplus",
@@ -6691,7 +8525,14 @@ window.GAMES = [
    "id": "UdDHY5AUAKg",
    "secs": 663
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2023-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LV&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fraiders-at-bills-2023-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LV&awayTeamName=Raiders&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "to": 3,
+   "down": 7,
+   "atd": 3,
+   "ayds": 281
+  }
  },
  {
   "src": "nflplus",
@@ -6723,7 +8564,16 @@ window.GAMES = [
    "id": "nXkyPkOEA0E",
    "secs": 692
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-commanders-2023-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Commanders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-commanders-2023-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=WAS&homeTeamName=Commanders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 65,
+   "wind": 1,
+   "to": 5,
+   "down": 0,
+   "atd": 2,
+   "ayds": 264
+  }
  },
  {
   "src": "nflplus",
@@ -6753,7 +8603,17 @@ window.GAMES = [
    "id": "oX-Szmb3Ils",
    "secs": 714
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2023-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2023-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 70,
+   "wind": 2,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 5,
+   "ayds": 337
+  }
  },
  {
   "src": "nflplus",
@@ -6783,7 +8643,14 @@ window.GAMES = [
    "id": "_Yp6Sq30eJA",
    "secs": 726
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2023-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2023-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "to": 2,
+   "down": 12,
+   "atd": 3,
+   "ayds": 373
+  }
  },
  {
   "src": "nflplus",
@@ -6812,7 +8679,16 @@ window.GAMES = [
    "id": "XSXvxJOpapc",
    "secs": 775
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2023-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fgiants-at-bills-2023-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYG&awayTeamName=Giants&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 15.5,
+   "temp": 46,
+   "wind": 7,
+   "to": 0,
+   "down": 6,
+   "atd": 2,
+   "ayds": 180
+  }
  },
  {
   "src": "nflplus",
@@ -6841,7 +8717,17 @@ window.GAMES = [
    "id": "JjxdKGOwYr0",
    "secs": 803
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2023-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2023-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 55,
+   "wind": 13,
+   "div": 1,
+   "to": 1,
+   "down": 12,
+   "atd": 3,
+   "ayds": 282
+  }
  },
  {
   "src": "nflplus",
@@ -6870,7 +8756,16 @@ window.GAMES = [
    "id": "XuSrkkdZjkQ",
    "secs": 741
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2023-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2023-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "temp": 66,
+   "wind": 10,
+   "to": 0,
+   "down": 0,
+   "atd": 3,
+   "ayds": 365
+  }
  },
  {
   "src": "nflplus",
@@ -6898,7 +8793,16 @@ window.GAMES = [
    "id": "vgbwUSb3q8k",
    "secs": 784
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2023-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-bengals-2023-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CIN&homeTeamName=Bengals&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": -1.5,
+   "temp": 51,
+   "wind": 5,
+   "to": 0,
+   "down": 14,
+   "atd": 2,
+   "ayds": 302
+  }
  },
  {
   "src": "nflplus",
@@ -6927,7 +8831,16 @@ window.GAMES = [
    "id": "88CVD5a9OpQ",
    "secs": 866
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2023-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2023-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 49,
+   "wind": 10,
+   "to": 1,
+   "down": 9,
+   "atd": 2,
+   "ayds": 190
+  }
  },
  {
   "src": "nflplus",
@@ -6958,7 +8871,17 @@ window.GAMES = [
    "id": "1IdXSsK6IPo",
    "secs": 708
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2023-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2023-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 8.0,
+   "temp": 40,
+   "wind": 9,
+   "div": 1,
+   "to": 4,
+   "down": 0,
+   "atd": 3,
+   "ayds": 290
+  }
  },
  {
   "id": "CSx-hbOD-dg",
@@ -6989,6 +8912,15 @@ window.GAMES = [
   "hl": {
    "id": "RbplX6ELLaQ",
    "secs": 1030
+  },
+  "x": {
+   "line": -2.5,
+   "temp": 47,
+   "wind": 6,
+   "to": 2,
+   "down": 7,
+   "atd": 4,
+   "ayds": 420
   }
  },
  {
@@ -7018,7 +8950,16 @@ window.GAMES = [
    "id": "aYvAakypELE",
    "secs": 946
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2023-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+14&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chiefs-2023-reg-14&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=KC&homeTeamName=Chiefs&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+14&upsellType=replay-card",
+  "x": {
+   "line": -2.0,
+   "temp": 45,
+   "wind": 5,
+   "to": 2,
+   "down": 0,
+   "atd": 2,
+   "ayds": 265
+  }
  },
  {
   "src": "nflplus",
@@ -7048,7 +8989,16 @@ window.GAMES = [
    "id": "qc7PxMEPP5M",
    "secs": 724
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2023-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcowboys-at-bills-2023-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DAL&awayTeamName=Cowboys&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 2.0,
+   "temp": 48,
+   "wind": 9,
+   "to": 1,
+   "down": 0,
+   "atd": 2,
+   "ayds": 118
+  }
  },
  {
   "src": "nflplus",
@@ -7078,7 +9028,14 @@ window.GAMES = [
    "id": "vqiGrrmpL34",
    "secs": 769
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2023-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-chargers-2023-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LAC&homeTeamName=Chargers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 13.0,
+   "to": 0,
+   "down": 10,
+   "atd": 3,
+   "ayds": 252
+  }
  },
  {
   "src": "nflplus",
@@ -7110,7 +9067,17 @@ window.GAMES = [
    "id": "6SGIF0At2yg",
    "secs": 778
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2023-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2023-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 15.0,
+   "temp": 35,
+   "wind": 4,
+   "div": 1,
+   "to": 4,
+   "down": 7,
+   "atd": 2,
+   "ayds": 213
+  }
  },
  {
   "id": "c1dcPID8Rxg",
@@ -7139,6 +9106,16 @@ window.GAMES = [
   "hl": {
    "id": "5kHYGN4IOzg",
    "secs": 857
+  },
+  "x": {
+   "line": 2.5,
+   "temp": 63,
+   "wind": 6,
+   "div": 1,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 426
   }
  },
  {
@@ -7169,7 +9146,16 @@ window.GAMES = [
    "id": "9_4Ybszo0lk",
    "secs": 804
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2023-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsteelers-at-bills-2023-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PIT&awayTeamName=Steelers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "temp": 17,
+   "wind": 10,
+   "to": 2,
+   "down": 0,
+   "atd": 4,
+   "ayds": 277
+  }
  },
  {
   "src": "nflplus",
@@ -7197,7 +9183,16 @@ window.GAMES = [
    "id": "Clj_Bdf6toA",
    "secs": 860
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2023-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2023-post-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2023%3APOST+2&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 25,
+   "wind": 11,
+   "to": 1,
+   "down": 3,
+   "atd": 3,
+   "ayds": 258
+  }
  },
  {
   "src": "nflplus",
@@ -7227,7 +9222,16 @@ window.GAMES = [
    "id": "XlSupuCMM4Q",
    "secs": 795
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2024-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fcardinals-at-bills-2024-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=ARI&awayTeamName=Cardinals&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 61,
+   "wind": 20,
+   "to": 1,
+   "down": 14,
+   "atd": 4,
+   "ayds": 271
+  }
  },
  {
   "src": "nflplus",
@@ -7258,7 +9262,17 @@ window.GAMES = [
    "id": "CCI3XPFjqn8",
    "secs": 668
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2024-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2024-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 86,
+   "wind": 3,
+   "div": 1,
+   "to": 3,
+   "down": 0,
+   "atd": 1,
+   "ayds": 141
+  }
  },
  {
   "src": "nflplus",
@@ -7287,7 +9301,16 @@ window.GAMES = [
    "id": "06I2wsBWe5U",
    "secs": 744
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2024-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjaguars-at-bills-2024-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=JAX&awayTeamName=Jaguars&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 4.0,
+   "temp": 68,
+   "wind": 5,
+   "to": 2,
+   "down": 0,
+   "atd": 4,
+   "ayds": 307
+  }
  },
  {
   "src": "nflplus",
@@ -7315,7 +9338,16 @@ window.GAMES = [
    "id": "drNw6IAsK5E",
    "secs": 716
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2024-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-ravens-2024-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=BAL&homeTeamName=Ravens&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": -2.5,
+   "temp": 68,
+   "wind": 8,
+   "to": 1,
+   "down": 25,
+   "atd": 0,
+   "ayds": 201
+  }
  },
  {
   "src": "nflplus",
@@ -7345,7 +9377,14 @@ window.GAMES = [
    "id": "yeVMkqh_rwE",
    "secs": 770
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2024-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2024-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": -1.0,
+   "to": 2,
+   "down": 17,
+   "atd": 1,
+   "ayds": 185
+  }
  },
  {
   "src": "nflplus",
@@ -7375,7 +9414,17 @@ window.GAMES = [
    "id": "wAa9tGUdTM4",
    "secs": 755
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2024-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2024-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 1.0,
+   "temp": 49,
+   "wind": 14,
+   "div": 1,
+   "to": 1,
+   "down": 3,
+   "atd": 3,
+   "ayds": 233
+  }
  },
  {
   "src": "nflplus",
@@ -7405,7 +9454,16 @@ window.GAMES = [
    "id": "kc7tZxwKadU",
    "secs": 670
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2024-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+7&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Ftitans-at-bills-2024-reg-7&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TEN&awayTeamName=Titans&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+7&upsellType=replay-card",
+  "x": {
+   "line": 9.5,
+   "temp": 66,
+   "wind": 12,
+   "to": 2,
+   "down": 10,
+   "atd": 2,
+   "ayds": 324
+  }
  },
  {
   "src": "nflplus",
@@ -7435,7 +9493,16 @@ window.GAMES = [
    "id": "P1VGmink1X0",
    "secs": 711
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2024-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-seahawks-2024-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=SEA&homeTeamName=Seahawks&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 55,
+   "wind": 14,
+   "to": 2,
+   "down": 0,
+   "atd": 2,
+   "ayds": 308
+  }
  },
  {
   "id": "iIlNNJy1VJw",
@@ -7464,6 +9531,16 @@ window.GAMES = [
   "hl": {
    "id": "w9E1Cy0RokQ",
    "secs": 849
+  },
+  "x": {
+   "line": 6.5,
+   "temp": 54,
+   "wind": 9,
+   "div": 1,
+   "to": 1,
+   "down": 7,
+   "atd": 3,
+   "ayds": 242
   }
  },
  {
@@ -7496,7 +9573,14 @@ window.GAMES = [
    "id": "M0hCwOqL5_A",
    "secs": 831
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2024-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-colts-2024-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=IND&homeTeamName=Colts&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 4.5,
+   "to": 4,
+   "down": 3,
+   "atd": 1,
+   "ayds": 330
+  }
  },
  {
   "src": "nflplus",
@@ -7527,7 +9611,16 @@ window.GAMES = [
    "id": "Miiu7KT2328",
    "secs": 834
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2024-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2024-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 50,
+   "wind": 3,
+   "to": 2,
+   "down": 1,
+   "atd": 2,
+   "ayds": 317
+  }
  },
  {
   "src": "nflplus",
@@ -7556,7 +9649,16 @@ window.GAMES = [
    "id": "XrOIYYT8e94",
    "secs": 826
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2024-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2F49ers-at-bills-2024-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=SF&awayTeamName=49ers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 6.5,
+   "temp": 28,
+   "wind": 11,
+   "to": 3,
+   "down": 3,
+   "atd": 4,
+   "ayds": 166
+  }
  },
  {
   "id": "xaLPZvkWSsU",
@@ -7583,6 +9685,13 @@ window.GAMES = [
   "hl": {
    "id": "S1ELXcwu-wc",
    "secs": 905
+  },
+  "x": {
+   "line": 3.5,
+   "to": 0,
+   "down": 17,
+   "atd": 6,
+   "ayds": 424
   }
  },
  {
@@ -7613,6 +9722,13 @@ window.GAMES = [
   "hl": {
    "id": "Qa0mNmToOSA",
    "secs": 1202
+  },
+  "x": {
+   "line": -2.5,
+   "to": 1,
+   "down": 0,
+   "atd": 4,
+   "ayds": 430
   }
  },
  {
@@ -7642,7 +9758,17 @@ window.GAMES = [
    "id": "XSjfrXwcrdw",
    "secs": 950
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2024-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2024-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 14.0,
+   "temp": 14,
+   "wind": 2,
+   "div": 1,
+   "to": 3,
+   "down": 14,
+   "atd": 1,
+   "ayds": 184
+  }
  },
  {
   "src": "nflplus",
@@ -7673,7 +9799,17 @@ window.GAMES = [
    "id": "2BgmVqaBj0M",
    "secs": 880
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2024-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2024-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 10.0,
+   "temp": 54,
+   "wind": 15,
+   "div": 1,
+   "to": 3,
+   "down": 0,
+   "atd": 3,
+   "ayds": 199
+  }
  },
  {
   "src": "nflplus",
@@ -7702,7 +9838,15 @@ window.GAMES = [
    "id": "sDE_C1_TY0I",
    "secs": 608
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2024-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+18&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2024-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3AREG+18&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 33,
+   "wind": 14,
+   "div": 1,
+   "to": 1,
+   "down": 7
+  }
  },
  {
   "src": "nflplus",
@@ -7731,7 +9875,16 @@ window.GAMES = [
    "id": "wlRhI-wY0C0",
    "secs": 783
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2024-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbroncos-at-bills-2024-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DEN&awayTeamName=Broncos&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2024%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 32,
+   "wind": 10,
+   "to": 0,
+   "down": 7,
+   "atd": 2,
+   "ayds": 318
+  }
  },
  {
   "id": "-p4F0l0Bw8w",
@@ -7761,6 +9914,15 @@ window.GAMES = [
   "hl": {
    "id": "C9Ate21AHKs",
    "secs": 759
+  },
+  "x": {
+   "line": -1.5,
+   "temp": 19,
+   "wind": 4,
+   "to": 3,
+   "down": 7,
+   "atd": 2,
+   "ayds": 147
   }
  },
  {
@@ -7790,6 +9952,15 @@ window.GAMES = [
   "hl": {
    "id": "4DAFwo8dvEc",
    "secs": 985
+  },
+  "x": {
+   "line": -1.5,
+   "temp": 31,
+   "wind": 8,
+   "to": 1,
+   "down": 11,
+   "atd": 2,
+   "ayds": 276
   }
  },
  {
@@ -7819,6 +9990,15 @@ window.GAMES = [
   "hl": {
    "id": "37U_cW0OByc",
    "secs": 1277
+  },
+  "x": {
+   "line": -1.5,
+   "temp": 58,
+   "wind": 8,
+   "to": 1,
+   "down": 15,
+   "atd": 4,
+   "ayds": 424
   }
  },
  {
@@ -7848,7 +10028,17 @@ window.GAMES = [
    "id": "VUUAjfWorNc",
    "secs": 628
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2025-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2025-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 80,
+   "wind": 3,
+   "div": 1,
+   "to": 1,
+   "down": 0,
+   "atd": 0,
+   "ayds": 207
+  }
  },
  {
   "src": "nflplus",
@@ -7878,7 +10068,17 @@ window.GAMES = [
    "id": "ctvBmmLkC1k",
    "secs": 1010
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2025-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2025-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 12.5,
+   "temp": 68,
+   "wind": 7,
+   "div": 1,
+   "to": 1,
+   "down": 7,
+   "atd": 3,
+   "ayds": 238
+  }
  },
  {
   "src": "nflplus",
@@ -7908,7 +10108,16 @@ window.GAMES = [
    "id": "jxZLukUcBDM",
    "secs": 891
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2025-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fsaints-at-bills-2025-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NO&awayTeamName=Saints&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 15.5,
+   "temp": 73,
+   "wind": 7,
+   "to": 1,
+   "down": 0,
+   "atd": 3,
+   "ayds": 254
+  }
  },
  {
   "src": "nflplus",
@@ -7936,7 +10145,17 @@ window.GAMES = [
    "id": "hFfx8yGw34Q",
    "secs": 1230
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2025-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+5&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2025-reg-5&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+5&upsellType=replay-card",
+  "x": {
+   "line": 7.5,
+   "temp": 66,
+   "wind": 3,
+   "div": 1,
+   "to": 1,
+   "down": 10,
+   "atd": 2,
+   "ayds": 306
+  }
  },
  {
   "src": "nflplus",
@@ -7965,7 +10184,14 @@ window.GAMES = [
    "id": "7igpt0dW1Uw",
    "secs": 1133
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2025-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-falcons-2025-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=ATL&homeTeamName=Falcons&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 3.5,
+   "to": 0,
+   "down": 14,
+   "atd": 2,
+   "ayds": 222
+  }
  },
  {
   "src": "nflplus",
@@ -7995,7 +10221,16 @@ window.GAMES = [
    "id": "wuJGt_Z81sI",
    "secs": 710
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2025-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-panthers-2025-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CAR&homeTeamName=Panthers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 63,
+   "wind": 9,
+   "to": 3,
+   "down": 0,
+   "atd": 3,
+   "ayds": 170
+  }
  },
  {
   "id": "4gxq8Na22nA",
@@ -8025,6 +10260,15 @@ window.GAMES = [
   "hl": {
    "id": "G9SIgQo88zg",
    "secs": 984
+  },
+  "x": {
+   "line": -2.5,
+   "temp": 54,
+   "wind": 6,
+   "to": 1,
+   "down": 3,
+   "atd": 3,
+   "ayds": 292
   }
  },
  {
@@ -8056,7 +10300,17 @@ window.GAMES = [
    "id": "F7LaFBcpJvM",
    "secs": 735
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2025-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-dolphins-2025-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIA&homeTeamName=Dolphins&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 8.5,
+   "temp": 84,
+   "wind": 6,
+   "div": 1,
+   "to": 2,
+   "down": 17,
+   "atd": 2,
+   "ayds": 337
+  }
  },
  {
   "src": "nflplus",
@@ -8086,7 +10340,16 @@ window.GAMES = [
    "id": "CpxkriQh6DM",
    "secs": 1098
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2025-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbuccaneers-at-bills-2025-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=TB&awayTeamName=Buccaneers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 6.0,
+   "temp": 38,
+   "wind": 20,
+   "to": 2,
+   "down": 5,
+   "atd": 6,
+   "ayds": 357
+  }
  },
  {
   "src": "nflplus",
@@ -8115,7 +10378,14 @@ window.GAMES = [
    "id": "nwWQvs4NlJA",
    "secs": 1101
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2025-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2025-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "to": 0,
+   "down": 7,
+   "atd": 0,
+   "ayds": 273
+  }
  },
  {
   "src": "nflplus",
@@ -8144,7 +10414,16 @@ window.GAMES = [
    "id": "nOkuO7Yat90",
    "secs": 757
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2025-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+13&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-steelers-2025-reg-13&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=PIT&homeTeamName=Steelers&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+13&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 34,
+   "wind": 16,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 161
+  }
  },
  {
   "id": "8QPDsrpMh9o",
@@ -8174,6 +10453,15 @@ window.GAMES = [
   "hl": {
    "id": "7n3i-a6pJtM",
    "secs": 954
+  },
+  "x": {
+   "line": 6.0,
+   "temp": 31,
+   "wind": 12,
+   "to": 2,
+   "down": 11,
+   "atd": 4,
+   "ayds": 329
   }
  },
  {
@@ -8206,7 +10494,17 @@ window.GAMES = [
    "id": "ayjLNfBRZ1I",
    "secs": 783
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2025-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-patriots-2025-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NE&homeTeamName=Patriots&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 2.5,
+   "temp": 32,
+   "wind": 6,
+   "div": 1,
+   "to": 1,
+   "down": 21,
+   "atd": 3,
+   "ayds": 241
+  }
  },
  {
   "src": "nflplus",
@@ -8237,7 +10535,16 @@ window.GAMES = [
    "id": "aJNfBaKhus4",
    "secs": 920
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2025-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-browns-2025-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=CLE&homeTeamName=Browns&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 10.5,
+   "temp": 25,
+   "wind": 16,
+   "to": 2,
+   "down": 7,
+   "atd": 0,
+   "ayds": 147
+  }
  },
  {
   "src": "nflplus",
@@ -8266,7 +10573,16 @@ window.GAMES = [
    "id": "HetvEG7ndGQ",
    "secs": 722
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2025-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+17&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Feagles-at-bills-2025-reg-17&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=PHI&awayTeamName=Eagles&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+17&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "temp": 38,
+   "wind": 6,
+   "to": 0,
+   "down": 13,
+   "atd": 2,
+   "ayds": 289
+  }
  },
  {
   "src": "nflplus",
@@ -8296,7 +10612,15 @@ window.GAMES = [
    "id": "ZzMyyUsDgx0",
    "secs": 735
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2025-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+18&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fjets-at-bills-2025-reg-18&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NYJ&awayTeamName=Jets&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3AREG+18&upsellType=replay-card",
+  "x": {
+   "line": 12.5,
+   "temp": 27,
+   "wind": 13,
+   "div": 1,
+   "to": 0,
+   "down": 0
+  }
  },
  {
   "src": "nflplus",
@@ -8327,7 +10651,16 @@ window.GAMES = [
    "id": "OZrEboMLou4",
    "secs": 1034
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2025-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3APOST+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jaguars-2025-post-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=JAX&homeTeamName=Jaguars&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2025%3APOST+1&upsellType=replay-card",
+  "x": {
+   "line": -1.5,
+   "temp": 62,
+   "wind": 6,
+   "to": 2,
+   "down": 4,
+   "atd": 3,
+   "ayds": 306
+  }
  },
  {
   "id": "JMZDdob8W8s",
@@ -8357,6 +10690,15 @@ window.GAMES = [
   "hl": {
    "id": "VqXRI7Mag3E",
    "secs": 1125
+  },
+  "x": {
+   "line": -1.5,
+   "temp": 36,
+   "wind": 5,
+   "to": 1,
+   "down": 13,
+   "atd": 3,
+   "ayds": 349
   }
  },
  {
@@ -8387,7 +10729,14 @@ window.GAMES = [
    "id": "X3AZfHgZXFE",
    "secs": 886
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2026-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+1&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-texans-2026-reg-1&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=HOU&homeTeamName=Texans&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+1&upsellType=replay-card",
+  "x": {
+   "line": 1.5,
+   "to": 2,
+   "down": 4,
+   "atd": 4,
+   "ayds": 357
+  }
  },
  {
   "src": "nflplus",
@@ -8417,7 +10766,16 @@ window.GAMES = [
    "id": "ULjOfKcZl4o",
    "secs": 913
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2026-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+2&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Flions-at-bills-2026-reg-2&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=DET&awayTeamName=Lions&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+2&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "temp": 67,
+   "wind": 4,
+   "to": 0,
+   "down": 0,
+   "atd": 5,
+   "ayds": 317
+  }
  },
  {
   "src": "nflplus",
@@ -8448,7 +10806,16 @@ window.GAMES = [
    "id": "v__pg6qIYL4",
    "secs": 919
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2026-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+3&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchargers-at-bills-2026-reg-3&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=LAC&awayTeamName=Chargers&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+3&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 68,
+   "wind": 12,
+   "to": 1,
+   "down": 10,
+   "atd": 2,
+   "ayds": 226
+  }
  },
  {
   "src": "nflplus",
@@ -8478,7 +10845,17 @@ window.GAMES = [
    "id": "Z5zAM_GLGI0",
    "secs": 901
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2026-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+4&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fpatriots-at-bills-2026-reg-4&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=NE&awayTeamName=Patriots&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+4&upsellType=replay-card",
+  "x": {
+   "line": 7.0,
+   "temp": 69,
+   "wind": 11,
+   "div": 1,
+   "to": 2,
+   "down": 7,
+   "atd": 2,
+   "ayds": 257
+  }
  },
  {
   "id": "7TyuCc1VfUw",
@@ -8508,6 +10885,13 @@ window.GAMES = [
   "hl": {
    "id": "GP9zR_SKRr0",
    "secs": 1345
+  },
+  "x": {
+   "line": -3.5,
+   "to": 0,
+   "down": 1,
+   "atd": 2,
+   "ayds": 331
   }
  },
  {
@@ -8538,7 +10922,14 @@ window.GAMES = [
    "id": "JCwv4Mrkdd8",
    "secs": 909
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2026-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+6&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-raiders-2026-reg-6&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=LV&homeTeamName=Raiders&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+6&upsellType=replay-card",
+  "x": {
+   "line": 5.5,
+   "to": 1,
+   "down": 4,
+   "atd": 2,
+   "ayds": 256
+  }
  },
  {
   "src": "nflplus",
@@ -8568,7 +10959,14 @@ window.GAMES = [
    "id": "3xMS3qL2KwY",
    "secs": 1019
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2026-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+8&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fravens-at-bills-2026-reg-8&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BAL&awayTeamName=Ravens&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+8&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 3,
+   "down": 0,
+   "atd": 3,
+   "ayds": 319
+  }
  },
  {
   "src": "nflplus",
@@ -8599,7 +10997,14 @@ window.GAMES = [
    "id": "2_ruHrqYSI4",
    "secs": 997
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2026-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+9&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-vikings-2026-reg-9&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=MIN&homeTeamName=Vikings&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+9&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 3,
+   "down": 0,
+   "atd": 1,
+   "ayds": 249
+  }
  },
  {
   "src": "nflplus",
@@ -8630,7 +11035,15 @@ window.GAMES = [
    "id": "Ix5ccUgKSh4",
    "secs": 979
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2026-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+10&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-jets-2026-reg-10&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=NYJ&homeTeamName=Jets&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+10&upsellType=replay-card",
+  "x": {
+   "line": 8.5,
+   "div": 1,
+   "to": 2,
+   "down": 0,
+   "atd": 3,
+   "ayds": 201
+  }
  },
  {
   "src": "nflplus",
@@ -8661,7 +11074,15 @@ window.GAMES = [
    "id": "F69kepglAY0",
    "secs": 919
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2026-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+11&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fdolphins-at-bills-2026-reg-11&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=MIA&awayTeamName=Dolphins&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+11&upsellType=replay-card",
+  "x": {
+   "line": 16.5,
+   "div": 1,
+   "to": 1,
+   "down": 0,
+   "atd": 1,
+   "ayds": 304
+  }
  },
  {
   "src": "nflplus",
@@ -8689,7 +11110,14 @@ window.GAMES = [
    "id": "WDYynoHb2Bs",
    "secs": 780
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2026-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+12&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fchiefs-at-bills-2026-reg-12&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=KC&awayTeamName=Chiefs&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+12&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 0,
+   "down": 3,
+   "atd": 0,
+   "ayds": 124
+  }
  },
  {
   "id": "3f6nuoB9228",
@@ -8716,6 +11144,14 @@ window.GAMES = [
   "hl": {
    "id": "i4tYnf3BbyY",
    "secs": 838
+  },
+  "x": {
+   "line": 8.5,
+   "div": 1,
+   "to": 0,
+   "down": 13,
+   "atd": 2,
+   "ayds": 287
   }
  },
  {
@@ -8744,6 +11180,13 @@ window.GAMES = [
   "hl": {
    "id": "sQO1lJJYIYc",
    "secs": 1202
+  },
+  "x": {
+   "line": 2.5,
+   "to": 0,
+   "down": 17,
+   "atd": 5,
+   "ayds": 305
   }
  },
  {
@@ -8774,7 +11217,14 @@ window.GAMES = [
    "id": "V1hrKd8DQQU",
    "secs": 1242
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2026-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+15&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbears-at-bills-2026-reg-15&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=CHI&awayTeamName=Bears&homeTeamAbbr=BUF&homeTeamName=Bills&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+15&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 0,
+   "down": 14,
+   "atd": 4,
+   "ayds": 343
+  }
  },
  {
   "src": "nflplus",
@@ -8803,7 +11253,14 @@ window.GAMES = [
    "id": "TXUpESg0_fE",
    "secs": 914
   },
-  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2026-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+16&upsellType=replay-card"
+  "plus": "https://id.nfl.com/select-subscription?redirecturl=https%3A%2F%2Fwww.nfl.com%2Fgames%2Fbills-at-broncos-2026-reg-16&signinpages=checkout&signuppages=checkout%2Cfavoriteteam&awayTeamAbbr=BUF&awayTeamName=Bills&homeTeamAbbr=DEN&homeTeamName=Broncos&p=ps-ry-cd-gc&upsellLocation=nfl.com%3Anfl-plus%3Areplay%3A2026%3AREG+16&upsellType=replay-card",
+  "x": {
+   "line": 3.0,
+   "to": 1,
+   "down": 7,
+   "atd": 3,
+   "ayds": 316
+  }
  }
 ];
 window.UPCOMING = [

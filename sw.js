@@ -1,6 +1,6 @@
 // Offline support for the installed app. Network first, so new games show up right away;
 // the cached copy is used only when the network is unavailable. Videos and thumbnails are not cached.
-const CACHE = "brv-v14";
+const CACHE = "brv-v15";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "games.js", "collections.js", "manifest.webmanifest",
                "assets/bills-logo.png", "assets/icon-192.png"];
 
