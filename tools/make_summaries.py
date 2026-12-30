@@ -4,8 +4,9 @@ Rows already in the CSV are never changed (hand-written summaries win). Missing 
   * Josh Allen era (2018+)   -> Era "Allen"   (Allen Line = his stat line, or "Did not play")
   * 2009-2017 and classics   -> Era "Earlier" (QB Line = Bills starter's stat line)
 
-Summaries for 2009+ games are written from nflverse play-by-play and weekly stats, so every fact is in the data:
-the decisive score, comebacks/blown leads, halftime score, top Bills performers, opposing stars and the record.
+Summaries for 2009+ games are written by tools/story.py from nflverse play-by-play (win probability finds the
+turning play, comebacks and blown leads) plus ESPN's free game summary for context (opponent record, streaks,
+clinched spots). No API key is needed. If that fails, the simpler template below (summary()) is used.
 Pre-2009 classics (no play-by-play) use the short hand-written notes in CLASSICS below.
 
 Usage:  python tools/make_summaries.py      (then python tools/build_games.py)
@@ -19,6 +20,7 @@ SHEET = os.path.join(ROOT, "tools", "summaries.csv")
 COLS = ["Era", "Season", "Week", "Opponent", "Home/Away", "Result", "Bills Pts", "Opp Pts", "Allen Line", "QB Line", "Summary"]
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 os.makedirs(CACHE, exist_ok=True)
+import story                                   # tools/story.py: the win-probability story writer
 
 def fetch(url, name, max_age_h=None):
     """Download once into tools/.cache; re-download when older than max_age_h (data that still changes)."""
@@ -286,7 +288,20 @@ for g in sched:
     if not pbp.get(g["game_id"]) or not any(s["team"] == "BUF" for s in stats.get(g["game_id"], [])):
         print("waiting for play-by-play/stats:", g["gameday"], g["away_team"], "at", g["home_team"], file=sys.stderr)
         continue                                   # nflverse posts these the morning after; next run picks it up
-    text = summary(g, record[season])
+    text = ""
+    try:                                                  # story from win probability + ESPN context (tools/story.py)
+        espn = None
+        if g.get("espn"):
+            try:
+                ep = fetch(f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event={g['espn']}",
+                           f"espn_{g['espn']}.json", FRESH_H if season == CURRENT else None)
+                espn = json.load(open(ep, encoding="utf-8"))
+            except Exception as e:                        # ESPN is optional context: carry on without it
+                print("no ESPN summary for", g["gameday"], e, file=sys.stderr)
+        text = story.story_summary(g, pbp.get(g["game_id"], []), stats.get(g["game_id"], []), names, nick, espn)
+    except Exception as e:
+        print("story writer failed for", g["gameday"], repr(e), file=sys.stderr)
+    text = text or summary(g, record[season])
     ha = "Neutral" if g["location"] == "Neutral" else "Home" if home else "Away"
     qb, q = qb_line(stats.get(g["game_id"], []), name_too=season < 2018)
     if season >= 2018:
