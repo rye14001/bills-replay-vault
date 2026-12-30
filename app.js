@@ -290,9 +290,9 @@
       const opp = `<img loading="lazy" alt="${esc(g.oppShort)}" src="assets/teams/${esc(g.logo)}.png">`;
       return `
         <button type="button" class="thumb matchup mine-thumb ${g.result}" data-play="${esc(g.key)}" aria-label="Watch full game: ${esc(g.title)}">
-          <span class="mu-team">${away ? bills : opp}<b>${away ? g.bills : g.them}</b></span>
+          <span class="mu-team">${away ? bills : opp}</span>
           <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
-          <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
+          <span class="mu-team">${away ? opp : bills}</span>
           ${PLAY}<span class="badge free">FREE FULL GAME</span>
         </button>`;
     }
@@ -310,9 +310,9 @@
     const Tag = p.url ? "a" : "div";
     return `
         <${Tag} class="thumb matchup ${g.result}" ${p.url ? `href="${p.url}" target="_blank" rel="noopener" aria-label="${esc(g.title)} replay on NFL+"` : ""}>
-          <span class="mu-team">${away ? bills : opp}<b>${away ? g.bills : g.them}</b></span>
+          <span class="mu-team">${away ? bills : opp}</span>
           <span class="mu-at">${g.loc === "neutral" ? "vs" : "@"}</span>
-          <span class="mu-team">${away ? opp : bills}<b>${away ? g.them : g.bills}</b></span>
+          <span class="mu-team">${away ? opp : bills}</span>
           ${p.kind === "plus" ? `<span class="badge plus">NFL+</span>` : ""}
         </${Tag}>`;
   }
@@ -325,12 +325,12 @@
           </div>`;
   }
 
-  // Up to two side-by-side buttons: the free video(s) first, then the NFL+ full game.
+  // Up to two side-by-side buttons, always in the same places: highlights on the left, the full game on the right.
   function buttons(g) {
     const b = [];
+    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" data-yt="${esc(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
     if (g.mine) b.push(`<button type="button" class="btn btn-free" data-play="${esc(g.key)}"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></button>`);
     if (g.src === "youtube" && !g.mine) b.push(`<a class="btn btn-free" href="${yt(g.id)}" data-yt="${esc(g.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Full game <small>free</small></span></a>`);
-    if (g.hl) b.push(`<a class="btn btn-hl" href="${yt(g.hl.id)}" data-yt="${esc(g.hl.id)}" target="_blank" rel="noopener"><svg class="btn-ico" width="11" height="12" viewBox="0 0 20 22" aria-hidden="true"><path d="M0 0l20 11L0 22z" fill="currentColor"/></svg><span class="lbl">Highlights <small>${fmtSecs(g.hl.secs)}</small></span></a>`);
     if (!g.free && g.plus) b.push(`<a class="btn btn-plus" href="${g.plus}" target="_blank" rel="noopener"><span>Full game</span><span class="plus-tag">NFL+</span></a>`);
     return `<div class="btn-row">${b.join("")}</div>`;
   }
@@ -342,6 +342,15 @@
       <button type="button" class="mine fav" data-k="${esc(g.key)}" aria-pressed="${favs.has(g.key)}" aria-label="Favorite" title="Favorite">${STAR}</button>
       <button type="button" class="mine link" data-k="${esc(g.key)}" aria-label="Copy link to this game" title="Copy link to this game">${LINK}</button></span>`;
   const boxLink = g => g.url ? `<a class="alt-link box" href="${esc(g.url)}" target="_blank" rel="noopener">Box score and stats on NFL.com ↗</a>` : "";
+
+  // The card meta skips what the card already shows: the season when it matches the date's year
+  // (the card sits under that season), and the opponent when the title names it.
+  function cardMeta(g) {
+    const parts = [fmtDate(g.date)];
+    if (String(g.season) !== g.date.slice(0, 4)) parts.push(`${g.season} season`);
+    if (!g.title.includes(g.oppShort)) parts.push(`${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}`);
+    return parts.join(" · ");
+  }
 
   function card(g, i) {
     const p = primary(g);
@@ -357,7 +366,7 @@
             <div class="tags"><span class="${tagCls}">${esc(g.label)}</span><span class="tag">${LOC[g.loc]}</span>${mineBtns(g)}</div>
             <h3>${esc(g.title)}</h3>
             ${scoreRow(g)}
-            <p class="meta">${fmtDate(g.date)} · ${g.season} season · ${g.loc === "away" ? "at" : "vs."} ${esc(g.opp)}</p>
+            <p class="meta">${cardMeta(g)}</p>
             ${g.players.length ? `<p class="players">Key players: ${players}</p>` : ""}
             <div class="actions">${buttons(g)}</div>
           </div>
@@ -548,7 +557,7 @@
   // ---- next game: countdown to the next Bills kickoff (games.js UPCOMING) ----
   const nextEl = $("next");
   const HOUR = 36e5;
-  let nextTimer = 0;
+  let nextTimer = 0, lastNext = "";
   function renderNext() {
     const now = Date.now();
     const u = (window.UPCOMING || []).find(x => Date.parse(x.kick) + 4 * HOUR > now);
@@ -565,12 +574,13 @@
       const part = (v, l) => `<span><b>${String(v).padStart(2, "0")}</b>${l}</span>`;
       cd = (d ? part(d, "d") : "") + part(h, "h") + part(m, "m") + (d ? "" : part(sec, "s"));
     }
-    nextEl.innerHTML = `
+    const html = `
       <div class="nx-teams">${away ? bills : opp}<span>${u.loc === "neutral" ? "vs" : "@"}</span>${away ? opp : bills}</div>
       <div class="nx-text"><span class="nx-lbl">Next game · ${esc(u.label)}</span>
         <b>Bills ${away ? "at" : "vs."} ${esc(u.oppShort)}</b>
         <span class="nx-when">${esc(when)}${u.timeTbd ? " · time TBD" : ""}${u.stadium ? ` · ${esc(u.stadium)}` : ""}</span></div>
       <div class="nx-cd" aria-label="${live ? "Live now" : "Countdown to kickoff"}">${cd}</div>`;
+    if (html !== lastNext) { nextEl.innerHTML = html; lastNext = html; }
     nextEl.hidden = false;
   }
   renderNext();
@@ -596,6 +606,40 @@
     if (refocus) fab.focus({ preventScroll: true });
   }
   fab.addEventListener("click", openSheet);
+  // It sits over the cards, so it gets out of the way while you scroll down and comes back when you scroll up.
+  let lastY = scrollY, fabTick = false;
+  addEventListener("scroll", () => {
+    if (fabTick) return; fabTick = true;
+    requestAnimationFrame(() => {
+      const y = scrollY, nearEnd = innerHeight + y > document.documentElement.scrollHeight - 120;
+      if (Math.abs(y - lastY) > 6) { fab.classList.toggle("away", y > lastY && y > 200 && !nearEnd); lastY = y; }
+      fabTick = false;
+    });
+  }, { passive: true });
+  // Drag the sheet's top bar down to close it; a short drag springs back.
+  const sheetHead = sheet.querySelector(".sheet-head");
+  let drag = null;
+  sheetHead.addEventListener("pointerdown", e => {
+    if (!sheet.classList.contains("open") || e.target.closest("button")) return;
+    drag = { y: e.clientY, t: performance.now(), dy: 0 };
+    try { sheetHead.setPointerCapture(e.pointerId); } catch {}
+    sheet.style.transition = "none";
+  });
+  sheetHead.addEventListener("pointermove", e => {
+    if (!drag) return;
+    drag.dy = Math.max(0, e.clientY - drag.y);
+    sheet.style.transform = `translateY(${drag.dy}px)`;
+  });
+  const endDrag = () => {
+    if (!drag) return;
+    const speed = drag.dy / Math.max(1, performance.now() - drag.t);   // px per ms
+    const close = drag.dy > Math.min(120, sheet.offsetHeight * 0.25) || speed > 0.6;
+    drag = null;
+    sheet.style.transition = ""; sheet.style.transform = "";        // the CSS transition carries it from here
+    if (close) closeSheet();
+  };
+  sheetHead.addEventListener("pointerup", endDrag);
+  sheetHead.addEventListener("pointercancel", endDrag);
   $("sheet-close").addEventListener("click", () => closeSheet());
   backdrop.addEventListener("click", () => closeSheet());
   $("sheet-apply").addEventListener("click", () => { closeSheet(); el.count.scrollIntoView({ behavior: "smooth", block: "start" }); });
