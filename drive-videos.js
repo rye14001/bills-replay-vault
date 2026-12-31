@@ -2,11 +2,11 @@
 // To add a game, drop its video into the folder; to remove one, take it out of the folder.
 // Entries in videos.js win over these for the same date.
 window.DRIVE_VIDEOS = {
-  "2026-12-25": { drive: "https://drive.google.com/file/d/11vky12P-QiqMBa7UK1BaNKADFN0tBRxG/view", file: "bills-at-broncos-2026-reg-16.mp4", game: "Bills at Broncos (Week 16)" },
-  "2026-12-19": { drive: "https://drive.google.com/file/d/1QTyjUcPAATh3Fx-ksPUs1C1sHkUK_R3N/view", file: "bears-at-bills-2026-reg-15.mp4", game: "Bills vs. Bears (Week 15)" },
-  "2026-11-26": { drive: "https://drive.google.com/file/d/1S4ty6_ZY9w9XPbTM9wNsAhQnrXRQdaSo/view", file: "chiefs-at-bills-2026-reg-12.mp4", game: "Bills vs. Chiefs (Week 12)" },
-  "2026-09-17": { drive: "https://drive.google.com/file/d/1L_5jusPf7ZZQaGnfCxcm6rZpqq-vHR1r/view", file: "lions-at-bills-2026-reg-2.mp4", game: "Bills vs. Lions (Week 2)" },
-  "2026-09-13": { drive: "https://drive.google.com/file/d/1GVXnf4AGDvnrB9hcbztcTPU5dNwCNiYu/view", file: "bills-at-texans-2026-reg-1.mp4", game: "Bills at Texans (Week 1)" },
-  "2024-12-01": { drive: "https://drive.google.com/file/d/1-RFa56hMb6cRJOb9w1CUxcvvbz_X6Few/view", file: "49ers-at-bills-2024-reg-13.mp4", game: "Bills vs. 49ers (Week 13)" },
+  "2026-12-25": { drive: "https://drive.google.com/file/d/1zLHGJY6s68cA4zzxk0vSAsRN80sjIvj2/view", file: "bills-at-broncos-2026-reg-16.mp4", game: "Bills at Broncos (Week 16)" },
+  "2026-12-19": { drive: "https://drive.google.com/file/d/1Xz0xH0qAqYIT7CAyXtVukw0aSCaSMuh6/view", file: "bears-at-bills-2026-reg-15.mp4", game: "Bills vs. Bears (Week 15)" },
+  "2026-11-26": { drive: "https://drive.google.com/file/d/1SHpOInXxUtKqPQWLBbA4Jn9FtVyJztlv/view", file: "chiefs-at-bills-2026-reg-12.mp4", game: "Bills vs. Chiefs (Week 12)" },
+  "2026-09-17": { drive: "https://drive.google.com/file/d/1gdizVqLSjWZC81s2jgQaAfxwgh54eQze/view", file: "lions-at-bills-2026-reg-2.mp4", game: "Bills vs. Lions (Week 2)" },
+  "2026-09-13": { drive: "https://drive.google.com/file/d/1vmPhNnFEKaFlCz-SxzhdG3D02JTEhwNO/view", file: "bills-at-texans-2026-reg-1.mp4", game: "Bills at Texans (Week 1)" },
+  "2024-12-01": { drive: "https://drive.google.com/file/d/1elPhixua_uVOHGJ1LC0VlWcKpkiHzkdz/view", file: "49ers-at-bills-2024-reg-13.mp4", game: "Bills vs. 49ers (Week 13)" },
   "2022-01-15": { drive: "https://drive.google.com/file/d/1gYon05n6xSmMNpkFMM8iASPvEnIIcB-g/view", file: "patriots-at-bills-2021-post-1.mp4", game: "Bills vs. Patriots (AFC Wild Card)" },
 };
