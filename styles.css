@@ -415,6 +415,10 @@ button.btn { font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; 
 .m-video { overflow: hidden; }
 .m-drive { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; transform: scale(1.02); }
 .m-video { position: relative; }
+/* Drive's player has its own pop-out button in its top-right corner (inside Google's frame, so it can't be styled or removed).
+   Give our close button its own strip above the video so the two never stack. */
+.m-box.has-drive { padding-top: 52px; }
+.m-box.has-drive .m-x { top: 7px; background: rgba(255,255,255,0.08); }
 .m-video .mu-team img { width: clamp(80px, 14vw, 128px); height: clamp(80px, 14vw, 128px); }
 .m-video .mu-team b { font-size: clamp(26px, 4vw, 40px); }
 .m-body { padding: 16px 20px 20px; display: flex; flex-direction: column; gap: 10px; }
@@ -477,6 +481,12 @@ html.modal-lock { overflow: hidden; }
   .tool { flex: 1 1 0; min-width: 0; justify-content: center; gap: 5px; padding: 9px 4px; font-size: 12.5px; white-space: nowrap; }
   .modal { width: 100vw; max-width: 100vw; max-height: 100dvh; height: 100dvh; margin: 0; border-radius: 0; border: 0; }
   .m-box { max-height: 100dvh; }
+  .m-box.has-drive { padding-top: calc(env(safe-area-inset-top) + 52px); }
+  .m-box.has-drive .m-x { top: calc(env(safe-area-inset-top) + 7px); right: 12px; width: 40px; height: 40px; }
+  /* Drive's phone controls (volume, captions, speed, settings, fullscreen) need more room than a 16:9 box gives them,
+     so the frame gets extra height and no overscan; the picture letterboxes and the control bar fits in full. */
+  .has-drive .m-video { aspect-ratio: auto; height: min(calc(56.25vw + 76px), 62dvh); }
+  .has-drive .m-drive { transform: none; }
   .m-body h2 { font-size: 19px; }
   /* filters move into a bottom sheet opened by a floating button */
   main { padding-bottom: 96px; }

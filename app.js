@@ -535,6 +535,7 @@
       ? `<iframe class="m-drive" src="https://drive.google.com/file/d/${encodeURIComponent(g.mine.id)}/preview" title="Full game: ${esc(g.title)}"
            allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
       : thumb(g, primary(g));
+    modal.querySelector(".m-box").classList.toggle("has-drive", !!g.mine);   // close button moves off Drive's player
     $("m-close").focus({ preventScroll: true });
     state.game = g.key; updateURL();
   }
