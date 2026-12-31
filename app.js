@@ -517,7 +517,7 @@
 
   // ---- game details dialog (Surprise me, ?game= links). Videos open on YouTube: the NFL blocks playing them on other sites. ----
   const modal = $("modal"), mVideo = $("m-video"), mBody = $("m-body");
-  let modalGame = null;
+  let modalGame = null, backStep = false;
   function openGame(g) {
     if (!g) return;
     modalGame = g;
@@ -530,13 +530,17 @@
       ${g.summary ? `<p class="summary">${esc(g.summary)}</p>` : ""}
       <div class="actions">${buttons(g)}</div>
       ${g.url ? `<p class="m-links">${boxLink(g)}</p>` : ""}`;
-    if (!modal.open) { modal.showModal(); document.documentElement.classList.add("modal-lock"); }
+    if (!modal.open) {
+      modal.showModal(); document.documentElement.classList.add("modal-lock");
+      // An extra history step, so the phone's back button / swipe-back closes the player instead of leaving the site.
+      if (!backStep) { history.pushState(null, "", location.href); backStep = true; }
+    }
     mVideo.innerHTML = g.mine                                           // your Drive video plays here, in Google Drive's player
       ? `<iframe class="m-drive" src="https://drive.google.com/file/d/${encodeURIComponent(g.mine.id)}/preview" title="Full game: ${esc(g.title)}"
            allow="autoplay; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
       : thumb(g, primary(g));
-    modal.querySelector(".m-box").classList.toggle("has-drive", !!g.mine);   // close button moves off Drive's player
-    $("m-close").focus({ preventScroll: true });
+    modal.querySelector(".m-box").classList.toggle("has-drive", !!g.mine);
+    modal.querySelector(".m-box").focus({ preventScroll: true });
     state.game = g.key; updateURL();
   }
   modal.addEventListener("click", e => {
@@ -544,16 +548,22 @@
     const m = e.target.closest(".mine");
     if (m) mineClick(m);
   });
-  // Stop any playing video the moment the window closes (the close event can arrive a beat later).
-  function closeModal() { modal.close(); mVideo.innerHTML = ""; }
-  $("m-close").addEventListener("click", closeModal);
-  modal.addEventListener("cancel", () => { mVideo.innerHTML = ""; });   // Esc
-  modal.addEventListener("close", () => {
-    if (modal.open) return;                // reopened before this (async) event fired: keep the new game
+  // Stop any playing video the moment the window closes, and tidy up right away (the close event can arrive late, or not at all).
+  function closeModal() { modal.close(); afterClose(); }
+  function afterClose() {
+    if (modal.open) return;                // reopened before a late close event: keep the new game
     mVideo.innerHTML = ""; modalGame = null;
     document.documentElement.classList.remove("modal-lock");
     delete state.game; updateURL();
+    if (backStep) { backStep = false; history.back(); }      // closed by tap-off or Esc: drop the extra history step
+  }
+  // Back button / swipe-back: close the player (its history step is already used up).
+  window.addEventListener("popstate", () => {
+    backStep = false;
+    if (modal.open) closeModal(); else updateURL();
   });
+  modal.addEventListener("cancel", e => { e.preventDefault(); closeModal(); });   // Esc
+  modal.addEventListener("close", afterClose);
 
   // ---- next game: countdown to the next Bills kickoff (games.js UPCOMING) ----
   const nextEl = $("next");
