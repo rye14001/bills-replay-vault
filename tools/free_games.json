@@ -506,5 +506,20 @@
    "Josh Allen"
   ],
   "dur": "2:15:59"
+ },
+ {
+  "id": "9N0sX1FnXaU",
+  "date": "2026-12-25",
+  "season": 2026,
+  "type": "regular",
+  "label": "Week 16",
+  "loc": "away",
+  "title": "Bills at Broncos",
+  "opp": "Denver Broncos",
+  "oppShort": "Broncos",
+  "bills": 24,
+  "them": 20,
+  "players": [],
+  "dur": "2:09:02"
  }
 ]
